@@ -103,6 +103,21 @@ textarea{width:100%;font:inherit;color:var(--ink);background:var(--soft);border:
 textarea:focus{outline:2px solid var(--blue);outline-offset:1px}.docta{font:13px/1.55 ui-monospace,Menlo,Consolas,monospace}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chip{border:1px solid var(--line);background:var(--soft);border-radius:99px;padding:6px 11px;font-size:12px;font-weight:600;color:var(--blue)}.chip.q{color:var(--amber-ink);background:var(--amber);border-color:var(--amber)}
 nav#nav button{font-size:10.5px}
+
+.seg{display:flex;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:3px;gap:3px}.seg button{flex:1;border:0;background:none;border-radius:9px;padding:9px;font-weight:700;color:var(--muted)}.seg button.on{background:var(--navy2);color:#fff}
+.btn.big{width:100%;padding:18px;font-size:17px}.btn.endb{width:100%;margin-top:14px;padding:16px;background:var(--bad);color:#fff;font-size:16px}
+.live{border-color:var(--bad);border-width:2px}.lvh{display:flex;align-items:center;gap:10px;margin-bottom:8px}.lvh b{flex:1}.tmr{font:700 20px ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}.dot{width:12px;height:12px;border-radius:50%;background:var(--bad);animation:bl 1.2s infinite}
+@keyframes bl{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.dot{animation:none}}
+.tx{max-height:180px;overflow-y:auto;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:10px 0 4px}.tx p{margin:4px 0;font-size:14px}.tx small{color:var(--muted);font-family:ui-monospace,monospace}
+.its p{margin:6px 0;font-size:14px}.gpsb{font-size:12px;font-weight:700;padding:5px 10px;border-radius:99px;background:rgba(220,63,58,.14);color:var(--bad);display:inline-block}.gpsb.ok{background:rgba(22,161,99,.16);color:var(--good)}.gpsb.ko{background:rgba(220,63,58,.18)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th2{position:relative;border:0;padding:0;border-radius:12px;overflow:hidden;aspect-ratio:1;background:var(--soft)}.th2 img{width:100%;height:100%;object-fit:cover;display:block}.th2 span{position:absolute;left:0;right:0;bottom:0;background:rgba(6,26,94,.7);color:#fff;font-size:11px;padding:3px 6px;text-align:left}
+.mv img,.mv video{width:100%;border-radius:12px;max-height:46vh;object-fit:contain;background:#000}.meta p{margin:4px 0;font-size:13px;word-break:break-word}.meta b{display:inline-block;min-width:112px;color:var(--muted)}.meta code{font-size:12px}
+#cam{position:fixed;inset:0;z-index:90;background:#000;color:#fff}#cam video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctop{position:absolute;top:0;left:0;right:0;padding:calc(12px + env(safe-area-inset-top,0px)) 14px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;background:linear-gradient(#000a,#0000)}
+.cx{width:42px;height:42px;border-radius:50%;border:0;background:#0009;color:#fff;font-size:26px}.cmsg{position:absolute;left:14px;right:14px;top:calc(70px + env(safe-area-inset-top,0px));font-size:13px;background:#061A5Ecc;border-radius:10px;padding:8px 12px}.cmsg.bad{background:#DC3F3Af0}
+.cbot{position:absolute;left:0;right:0;bottom:0;padding:14px 14px calc(18px + env(safe-area-inset-bottom,0px));background:linear-gradient(#0000,#000b);display:grid;gap:14px;justify-items:center}
+.cmode{display:flex;gap:6px;background:#0008;border-radius:99px;padding:4px}.cmode button{border:0;background:none;color:#fff;padding:7px 18px;border-radius:99px;font-weight:700}.cmode button.on{background:var(--amber);color:var(--amber-ink)}
+.crow{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:360px}.shut{width:72px;height:72px;border-radius:50%;border:5px solid #fff;background:#ffffff33}.shut.rec{background:var(--bad);border-color:#fff}.flip{width:46px;height:46px;border-radius:50%;border:0;background:#0009;color:#fff;font-size:22px}#crec{min-width:46px;color:#ff8a85;font-weight:700}
 </style>
 <div id="app">
   <header class="top"><img src="data:image/webp;base64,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" alt=""><div class="t"><small>PILOTIA</small><b id="ptitle"></b></div><button class="lb" id="licb" data-act="pay"></button></header>
@@ -314,7 +329,7 @@ function tryCode(c){ const L = S.lic, d = new Date(), ym = d.getFullYear() * 100
   if(String(c).trim() === codeFor(L.id, ym)){ L.act = { ym, code: String(c).trim() }; save(); return true; } return false; }
 
 /* ---------- état de l'interface ---------- */
-let view = 'home', sheet = null, installEvt = null, R = null, A = null, toastT = null;
+let view = 'home', tview = 'list', sheet = null, installEvt = null, R = null, A = null, toastT = null;
 function recompute(){ const P = cur(); R = schedule(P); A = analyse(P, R); }
 function toast(m){ const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 2400); }
 
@@ -324,9 +339,10 @@ const icons = {
   gantt: '<svg viewBox="0 0 24 24"><path d="M3 5h10v3H3zM8 11h13v3H8zM5 17h9v3H5z"/></svg>',
   risks: '<svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg>',
   docs: '<svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>',
+  field: '<svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>',
   more: '<svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>'
 };
-const NAV = [['home','Accueil'],['tasks','Tâches'],['gantt','Gantt'],['risks','Risques'],['docs','Docs'],['more','Plus']];
+const NAV = [['home','Accueil'],['tasks','Tâches'],['risks','Risques'],['field','Terrain'],['docs','Docs'],['more','Plus']];
 
 function render(){
   const lic = licState();
@@ -339,9 +355,9 @@ function render(){
   lb.textContent = lic.mode === 'active' ? 'Licence active' : lic.mode === 'trial' ? 'Essai · ' + Math.max(1, Math.ceil(lic.left / 3600000)) + ' h' : 'Verrouillé';
   $('#lock').hidden = lic.mode !== 'locked';
   if(lic.mode === 'locked') renderLock();
-  const V = { home: vHome, tasks: vTasks, gantt: vGantt, risks: vRisks, docs: vDocs, more: vMore }[view];
+  const V = { home: vHome, tasks: vTasksWrap, risks: vRisks, field: vTerrain, docs: vDocs, more: vMore }[view];
   $('#main').innerHTML = V(P);
-  if(view === 'gantt'){ const sc = $('.gscroll'); if(sc && !sc.dataset.done){ sc.scrollLeft = Math.max(0, R.stat * GX - 190); sc.dataset.done = 1; } }
+  if(view === 'tasks' && tview === 'gantt'){ const sc = $('.gscroll'); if(sc && !sc.dataset.done){ sc.scrollLeft = Math.max(0, R.stat * GX - 190); sc.dataset.done = 1; } }
   if(sheet) renderSheet(); else $('#sheet').hidden = true;
 }
 
@@ -384,6 +400,11 @@ function vHome(P){
 }
 
 /* ---------- Tâches ---------- */
+function vTasksWrap(P){
+  const seg = `<div class="seg"><button data-act="tv" data-v="list" class="${tview === 'list' ? 'on' : ''}">Liste</button><button data-act="tv" data-v="gantt" class="${tview === 'gantt' ? 'on' : ''}">Gantt</button></div>`;
+  if(tview === 'gantt') return seg + vGantt(P);
+  return seg + '<button class="btn sm ghost" data-act="assist" style="justify-self:start">Assistant de planification</button>' + vTasks(P);
+}
 function vTasks(P){
   if(!R.n) return `<div class="empty"><h2>Aucune tâche</h2><p>Touchez le bouton + pour créer la première.</p></div><button class="fab" data-act="addTask" aria-label="Ajouter une tâche">+</button>`;
   return `<div class="list">${P.tasks.map((t, i) => {
@@ -715,7 +736,7 @@ function renderSheet(){
       ${field('c_code', 'Code d\'activation du mois', '', 'text', 'inputmode="numeric" maxlength="6" autocomplete="off"')}
       <div class="btns"><button class="btn" data-act="applyCode">Activer</button><button class="btn ghost" data-act="close">Fermer</button></div>`;
   }
-  { const x = renderDocSheets(sh, P); if(x) h = x; }
+  { const x = renderDocSheets(sh, P) || renderFieldSheets(sh, P); if(x) h = x; }
   sh.innerHTML = '<div class="shb" data-act="close"></div><div class="shp" role="dialog" aria-modal="true">' + h + '</div>'; sh.hidden = false;
 }
 function renderLock(){
@@ -784,18 +805,325 @@ document.addEventListener('click', e => {
   else if(a === 'docDel'){ P.docs = (P.docs || []).filter(x => x.id !== sheet.id); save(); sheet = null; render(); toast('Document supprimé'); }
   else if(a === 'docCopy'){ const t = val('d_text'); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Texte copié'), () => toast('Copie impossible ici')); }
   else if(a === 'docShare'){ const t = val('d_text'); if(navigator.share) navigator.share({ title: val('d_name'), text: t }).catch(() => {}); else (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Texte copié'), () => toast('Partage indisponible')); }
-  else if(a === 'docDl'){ const t = val('d_text'), n = (val('d_name') || 'document').replace(/[^A-Za-z0-9À-ÿ _-]/g, '').trim() || 'document';
-    download(n + '.doc', '<html><head><meta charset="utf-8"></head><body style="font-family:Arial,sans-serif;font-size:12pt"><div style="white-space:pre-wrap">' + esc(t) + '</div></body></html>', 'application/msword'); }
+  else if(a === 'docDl'){ wordDownload(); }
   else if(a === 'install'){ if(installEvt){ installEvt.prompt(); installEvt = null; } }
 });
 document.addEventListener('change', e => { if(e.target.id === 'imp'){ const f = e.target.files[0]; if(!f) return; const r = new FileReader(); r.onload = () => { try { const o = JSON.parse(r.result); if(!o.projects || !o.projects.length) throw 0; const lic = S.lic; S = o; S.lic = lic; if(!S.projects.find(p => p.id === S.cur)) S.cur = S.projects[0].id; save(); render(); toast('Sauvegarde restaurée'); } catch(x){ toast('Fichier non valide'); } }; r.readAsText(f); } });
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if(view === 'more') render(); });
 window.addEventListener('keydown', e => { if(e.key === 'Escape' && sheet){ sheet = null; render(); } });
 
+/* ================= TERRAIN : séances, caméra authentifiée, galerie, assistant ================= */
+S.media = S.media || []; S.live = S.live || null;
+const pad2 = n => String(n).padStart(2, '0');
+const fdt = ts => { const d = new Date(ts); return pad2(d.getDate()) + '/' + pad2(d.getMonth() + 1) + '/' + d.getFullYear() + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes()) + ':' + pad2(d.getSeconds()); };
+const fhm = ts => { const d = new Date(ts); return pad2(d.getHours()) + ':' + pad2(d.getMinutes()); };
+const fdur = ms => { const m = Math.round(ms / 60000); return m >= 60 ? Math.floor(m / 60) + ' h ' + pad2(m % 60) + ' min' : Math.max(1, m) + ' min'; };
+const fcoord = (la, lo) => la.toFixed(5) + ', ' + lo.toFixed(5);
+let fview = 'seances';
+
+/* ---- stockage des médias (IndexedDB) ---- */
+let _db = null;
+function idb(){ return _db || (_db = new Promise((ok, ko) => { const r = indexedDB.open('pilotia-media', 1); r.onupgradeneeded = () => r.result.createObjectStore('m', { keyPath: 'id' }); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); })); }
+async function putMedia(id, blob){ const d = await idb(); return new Promise((ok, ko) => { const t = d.transaction('m', 'readwrite'); t.objectStore('m').put({ id, blob }); t.oncomplete = ok; t.onerror = () => ko(t.error); }); }
+async function getMedia(id){ const d = await idb(); return new Promise((ok, ko) => { const r = d.transaction('m').objectStore('m').get(id); r.onsuccess = () => ok(r.result ? r.result.blob : null); r.onerror = () => ko(r.error); }); }
+async function delMedia(id){ const d = await idb(); return new Promise(ok => { const t = d.transaction('m', 'readwrite'); t.objectStore('m').delete(id); t.oncomplete = ok; }); }
+async function sha256(blob, meta){
+  const a = await blob.arrayBuffer(), m = new TextEncoder().encode(meta), u = new Uint8Array(a.byteLength + m.length);
+  u.set(new Uint8Array(a), 0); u.set(m, a.byteLength);
+  const h = await crypto.subtle.digest('SHA-256', u); return Array.from(new Uint8Array(h)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+const metaStr = m => ['PILOTIA', m.ts, m.lat.toFixed(6), m.lon.toFixed(6), m.kind].join('|');
+
+/* ---- GPS ---- */
+const GPS = { pos: null, id: null, err: '' };
+function gpsStart(){
+  if(GPS.id !== null || !navigator.geolocation) { if(!navigator.geolocation) GPS.err = 'GPS indisponible sur cet appareil'; return; }
+  GPS.id = navigator.geolocation.watchPosition(p => { GPS.pos = p; GPS.err = ''; gpsPaint(); }, e => { GPS.err = e.code === 1 ? 'Autorisez la position (GPS) pour PILOTIA' : 'Position introuvable, sortez à l\'air libre'; gpsPaint(); }, { enableHighAccuracy: true, maximumAge: 5000, timeout: 20000 });
+}
+function gpsStop(){ if(GPS.id !== null){ navigator.geolocation.clearWatch(GPS.id); GPS.id = null; } }
+function gpsLabel(){ if(GPS.pos) return 'GPS ' + fcoord(GPS.pos.coords.latitude, GPS.pos.coords.longitude) + ' (±' + Math.round(GPS.pos.coords.accuracy) + ' m)'; return GPS.err || 'Recherche du GPS…'; }
+function gpsPaint(){ document.querySelectorAll('.gpsb').forEach(e => { e.textContent = gpsLabel(); e.classList.toggle('ok', !!GPS.pos); e.classList.toggle('ko', !GPS.pos && !!GPS.err); }); }
+function freshFix(){
+  return new Promise((ok, ko) => {
+    if(!navigator.geolocation) return ko('GPS indisponible : photo refusée');
+    navigator.geolocation.getCurrentPosition(p => {
+      const skew = Math.abs(Date.now() - p.timestamp);
+      if(skew > 120000) return ko('L\'heure de l\'appareil est incorrecte (écart avec le GPS). Corrigez-la : photo refusée.');
+      GPS.pos = p; gpsPaint(); ok(p);
+    }, e => ko(e.code === 1 ? 'Position (GPS) refusée : autorisez-la, sinon aucune photo n\'est acceptée.' : 'Pas de position GPS : photo refusée.'), { enableHighAccuracy: true, maximumAge: 10000, timeout: 12000 });
+  });
+}
+
+/* ---- caméra authentifiée ---- */
+const CAM = { stream: null, mode: 'photo', rec: null, chunks: [], iv: null, facing: 'environment', t0: 0, busy: false };
+const camEl = () => document.getElementById('cam');
+function stampLines(p, ts){
+  const P = cur();
+  return ['PILOTIA · ' + P.name, fdt(ts) + ' · GPS ' + fcoord(p.coords.latitude, p.coords.longitude) + ' (±' + Math.round(p.coords.accuracy) + ' m)'];
+}
+function drawStamp(ctx, w, h, lines){
+  const fs = Math.max(14, Math.round(Math.min(w, h) * 0.034)), bh = fs * 2 * 1.45 + fs * 0.6;
+  ctx.fillStyle = 'rgba(6,26,94,.72)'; ctx.fillRect(0, h - bh, w, bh);
+  ctx.fillStyle = '#FFA81C'; ctx.fillRect(0, h - bh, Math.max(6, fs * 0.3), bh);
+  ctx.textBaseline = 'top'; ctx.font = 'bold ' + fs + 'px system-ui,Arial'; ctx.fillStyle = '#FFFFFF'; ctx.fillText(lines[0], fs * 0.8, h - bh + fs * 0.35);
+  ctx.font = fs + 'px system-ui,Arial'; ctx.fillStyle = '#E6EEFF'; ctx.fillText(lines[1], fs * 0.8, h - bh + fs * 0.35 + fs * 1.45);
+}
+async function openCam(){
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){ toast('Caméra indisponible ici. Ouvrez PILOTIA installée sur votre téléphone.'); return; }
+  gpsStart();
+  let d = camEl(); if(!d){ d = document.createElement('div'); d.id = 'cam'; document.body.appendChild(d); }
+  d.innerHTML = `<video id="cv" playsinline muted autoplay></video>
+    <div class="ctop"><span class="gpsb">${esc(gpsLabel())}</span><button class="cx" data-act="camClose" aria-label="Fermer">×</button></div>
+    <div class="cmsg" id="cmsg">Seules les photos et vidéos prises ici, avec GPS, date et heure, sont acceptées.</div>
+    <div class="cbot"><div class="cmode"><button data-act="camMode" data-m="photo" class="on" id="mph">Photo</button><button data-act="camMode" data-m="video" id="mvi">Vidéo</button></div>
+    <div class="crow"><span id="crec"></span><button class="shut" id="shut" data-act="camShoot" aria-label="Déclencher"></button><button class="flip" data-act="camFlip" aria-label="Changer de caméra">↺</button></div></div>`;
+  try { await startStream(); } catch(e){ camEl().remove(); toast(e && e.name === 'NotAllowedError' ? 'Autorisez la caméra pour PILOTIA' : 'Caméra introuvable'); return; }
+  gpsPaint();
+}
+async function startStream(){
+  if(CAM.stream) CAM.stream.getTracks().forEach(t => t.stop());
+  const base = { video: { facingMode: { ideal: CAM.facing }, width: { ideal: 1920 }, height: { ideal: 1080 } } };
+  try { CAM.stream = await navigator.mediaDevices.getUserMedia(Object.assign({ audio: true }, base)); }
+  catch(e){ CAM.stream = await navigator.mediaDevices.getUserMedia(base); }
+  const v = document.getElementById('cv'); v.srcObject = CAM.stream; await v.play().catch(() => {});
+}
+function closeCam(){
+  clearInterval(CAM.iv); if(CAM.rec && CAM.rec.state !== 'inactive'){ CAM.rec.onstop = null; try { CAM.rec.stop(); } catch(e){} } CAM.rec = null;
+  if(CAM.stream){ CAM.stream.getTracks().forEach(t => t.stop()); CAM.stream = null; }
+  const d = camEl(); if(d) d.remove(); if(!S.live) gpsStop(); render();
+}
+function camMsg(t, bad){ const m = document.getElementById('cmsg'); if(m){ m.textContent = t; m.classList.toggle('bad', !!bad); } }
+async function savePhotoVideo(blob, kind, p, ts, extra){
+  const id = 'm' + uid() + uid(), meta = Object.assign({ id, pid: cur().id, sid: S.live ? S.live.id : null, kind, ts, lat: p.coords.latitude, lon: p.coords.longitude, acc: Math.round(p.coords.accuracy), mime: blob.type, size: blob.size }, extra);
+  meta.hash = await sha256(blob, metaStr(meta));
+  await putMedia(id, blob); S.media.push(meta); if(S.live) S.live.media.push(id); save(); return meta;
+}
+async function shoot(){
+  if(CAM.busy) return; CAM.busy = true;
+  try {
+    const v = document.getElementById('cv'); if(!v || !v.videoWidth) throw 'La caméra démarre, patientez';
+    const p = await freshFix(), ts = Date.now();
+    const sc = Math.min(1, 1600 / Math.max(v.videoWidth, v.videoHeight)), w = Math.round(v.videoWidth * sc), h = Math.round(v.videoHeight * sc);
+    const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); x.drawImage(v, 0, 0, w, h); drawStamp(x, w, h, stampLines(p, ts));
+    const blob = await new Promise(ok => c.toBlob(ok, 'image/jpeg', 0.86));
+    const th = document.createElement('canvas'); th.width = 120; th.height = Math.round(120 * h / w); th.getContext('2d').drawImage(c, 0, 0, th.width, th.height);
+    await savePhotoVideo(blob, 'photo', p, ts, { w, h, th: th.toDataURL('image/jpeg', 0.6) });
+    camMsg('Photo authentifiée enregistrée ✓');
+  } catch(e){ camMsg(typeof e === 'string' ? e : 'Photo refusée', true); }
+  CAM.busy = false;
+}
+async function recToggle(){
+  if(CAM.rec && CAM.rec.state === 'recording'){ CAM.rec.stop(); return; }
+  try {
+    const v = document.getElementById('cv'); if(!v || !v.videoWidth) throw 'La caméra démarre, patientez';
+    if(typeof MediaRecorder === 'undefined') throw 'Enregistrement vidéo non pris en charge ici';
+    let p = await freshFix(), ts0 = Date.now();
+    const sc = Math.min(1, 1280 / Math.max(v.videoWidth, v.videoHeight)), w = Math.round(v.videoWidth * sc), h = Math.round(v.videoHeight * sc);
+    const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d');
+    const draw = () => { x.drawImage(v, 0, 0, w, h); drawStamp(x, w, h, stampLines(GPS.pos || p, Date.now())); };
+    draw(); const th = document.createElement('canvas'); th.width = 120; th.height = Math.round(120 * h / w); th.getContext('2d').drawImage(c, 0, 0, th.width, th.height); const thumb = th.toDataURL('image/jpeg', 0.6);
+    clearInterval(CAM.iv); CAM.iv = setInterval(draw, 40);
+    const cs = c.captureStream(25); const at = CAM.stream.getAudioTracks()[0]; if(at) cs.addTrack(at);
+    const mt = ['video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm', 'video/mp4'].find(t => MediaRecorder.isTypeSupported(t));
+    CAM.chunks = []; CAM.rec = new MediaRecorder(cs, mt ? { mimeType: mt, videoBitsPerSecond: 1500000 } : {}); CAM.t0 = ts0;
+    CAM.rec.ondataavailable = e => { if(e.data && e.data.size) CAM.chunks.push(e.data); };
+    CAM.rec.onstop = async () => {
+      clearInterval(CAM.iv); const el = document.getElementById('shut'); if(el) el.classList.remove('rec'); const cr = document.getElementById('crec'); if(cr) cr.textContent = '';
+      try { const blob = new Blob(CAM.chunks, { type: CAM.rec.mimeType || 'video/webm' }); await savePhotoVideo(blob, 'video', p, ts0, { w, h, th: thumb, dur: Math.round((Date.now() - ts0) / 1000) }); camMsg('Vidéo authentifiée enregistrée ✓'); } catch(e){ camMsg('Vidéo non enregistrée', true); }
+    };
+    CAM.rec.start(1000); document.getElementById('shut').classList.add('rec');
+    const tick = setInterval(() => { const cr = document.getElementById('crec'); if(!cr || !CAM.rec || CAM.rec.state !== 'recording'){ clearInterval(tick); return; } const s = Math.round((Date.now() - ts0) / 1000); cr.textContent = '● ' + pad2(Math.floor(s / 60)) + ':' + pad2(s % 60); if(s >= 120) CAM.rec.stop(); }, 500);
+  } catch(e){ camMsg(typeof e === 'string' ? e : 'Vidéo refusée', true); }
+}
+
+/* ---- reconnaissance vocale (transcription en direct) ---- */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let rec = null, recWant = false;
+function micStart(){
+  if(!SR){ toast('Transcription vocale non disponible sur ce navigateur (utilisez Chrome sur Android)'); return false; }
+  recWant = true; if(S.live){ S.live.mic = true; save(); }
+  rec = new SR(); rec.lang = 'fr-FR'; rec.continuous = true; rec.interimResults = true;
+  rec.onresult = e => { let interim = ''; for(let i = e.resultIndex; i < e.results.length; i++){ const r = e.results[i]; if(r.isFinal){ addTx(r[0].transcript.trim()); } else interim += r[0].transcript; } const el = document.getElementById('lv_int'); if(el) el.textContent = interim; };
+  rec.onerror = e => { if(e.error === 'not-allowed' || e.error === 'service-not-allowed'){ recWant = false; if(S.live) S.live.mic = false; toast('Autorisez le micro pour la transcription'); render(); } };
+  rec.onend = () => { if(recWant && S.live) setTimeout(() => { try { rec.start(); } catch(e){} }, 250); };
+  try { rec.start(); } catch(e){} return true;
+}
+function micStop(){ recWant = false; if(S.live){ S.live.mic = false; save(); } if(rec){ try { rec.stop(); } catch(e){} rec = null; } }
+function addTx(text){
+  if(!text || !S.live) return; const t = Date.now() - S.live.start; S.live.tx.push({ t, text }); save();
+  const box = document.getElementById('lv_tx'); if(box){ box.insertAdjacentHTML('beforeend', '<p><small>' + pad2(Math.floor(t / 60000)) + ':' + pad2(Math.floor(t / 1000) % 60) + '</small> ' + esc(text) + '</p>'); box.scrollTop = box.scrollHeight; }
+}
+
+/* ---- rédaction automatique du rapport ---- */
+const STOP = new Set('le la les un une des de du d l et en à au aux ce ces cet cette que qui quoi dont où pour par sur sous dans avec sans est sont été être a ont avait il elle ils elles on nous vous je tu me te se leur leurs ne pas plus très mais ou donc or ni car si comme aussi alors fait faire cela ça c qu s y n m t bien voilà donc là ok oui non'.split(' '));
+function cap(s){ s = s.trim(); return s.charAt(0).toUpperCase() + s.slice(1) + (/[.!?]$/.test(s) ? '' : '.'); }
+function summarize(units, k){
+  if(units.length <= k) return units.map(cap);
+  const f = {}; units.forEach(u => u.toLowerCase().split(/[^a-zà-ÿ0-9]+/).forEach(w => { if(w.length > 3 && !STOP.has(w)) f[w] = (f[w] || 0) + 1; }));
+  const sc = units.map((u, i) => { const ws = u.toLowerCase().split(/[^a-zà-ÿ0-9]+/).filter(w => w.length > 3 && !STOP.has(w)); return { i, s: ws.reduce((a, w) => a + f[w], 0) / Math.sqrt(ws.length + 3) }; });
+  return sc.sort((a, b) => b.s - a.s).slice(0, k).sort((a, b) => a.i - b.i).map(o => cap(units[o.i]));
+}
+const RX = { dec: /(décid|décision|il est convenu|convenu|approuv|adopté|nous retenons|a été retenu)/i, act: /(\bdoit\b|doivent|devra|devront|il faut|à faire|\baction\b|chargé|responsable|d'ici|avant le|prévoir|veiller|s'assurer|assurer)/i, obs: /(constat|observ|défaut|fissure|retard|problème|anomalie|manque|conforme|sécurité|risque|dégât|fuite)/i };
+function buildSeanceReport(P, s){
+  const o = S.org, ok = R && R.n > 0, vars = docVars(P);
+  const units = []; s.tx.forEach(x => x.text.split(/(?<=[.!?])\s+/).forEach(u => { if(u.trim().length > 12) units.push(u.trim()); }));
+  const uniq = a => a.filter((x, i) => a.findIndex(y => y.toLowerCase() === x.toLowerCase()) === i);
+  const tagged = k => s.items.filter(i => i.k === k).map(i => i.text);
+  const decisions = uniq(tagged('decision').concat(units.filter(u => RX.dec.test(u)).map(cap)));
+  const actions = uniq(tagged('action').concat(units.filter(u => RX.act.test(u) && !RX.dec.test(u)).map(cap)));
+  const used = new Set(decisions.concat(actions).map(x => x.toLowerCase()));
+  const notes = uniq(tagged('note').concat(tagged('constat')).concat(s.type === 'Visite de chantier' ? units.filter(u => RX.obs.test(u)).map(cap) : [])).filter(x => !used.has(x.toLowerCase()));
+  const L = [];
+  const ttl = s.type === 'Réunion' ? 'COMPTE RENDU DE RÉUNION' : s.type === 'Visite de chantier' ? 'RAPPORT DE VISITE DE CHANTIER' : s.type === 'Réception' ? 'PROCÈS-VERBAL DE RÉCEPTION' : 'RAPPORT DE SÉANCE';
+  if(o.nom) L.push(o.nom, '');
+  L.push(ttl, 'Projet : ' + P.name, 'Objet : ' + (s.title || s.type), 'Date : ' + longDate(new Date(s.start)),
+    'Début : ' + fhm(s.start) + ' — Fin : ' + fhm(s.end) + ' — Durée : ' + fdur(s.end - s.start),
+    'Lieu (GPS) : ' + (s.lat !== undefined ? fcoord(s.lat, s.lon) + ' (±' + s.acc + ' m)' : 'non relevé'),
+    'Participants : ' + (s.participants || 'non renseignés'), 'Rédigé par : ' + vars.chef_projet, '');
+  let n = 1; const H = t => L.push(n++ + '. ' + t);
+  const sum = summarize(units, 4);
+  H('RÉSUMÉ'); if(sum.length) sum.forEach(x => L.push('- ' + x)); else L.push('- Aucun enregistrement vocal : complétez ce résumé.'); L.push('');
+  if(s.type === 'Visite de chantier'){ H('CONSTATS ET OBSERVATIONS'); (notes.length ? notes : ['Aucun constat enregistré.']).forEach(x => L.push('- ' + x)); L.push(''); }
+  H('DÉCISIONS'); (decisions.length ? decisions : ['Aucune décision enregistrée.']).forEach(x => L.push('- ' + x)); L.push('');
+  H('ACTIONS À MENER'); (actions.length ? actions : ['Aucune action enregistrée.']).forEach(x => L.push('- ' + x)); L.push('');
+  if(s.type !== 'Visite de chantier' && notes.length){ H('NOTES'); notes.forEach(x => L.push('- ' + x)); L.push(''); }
+  if(ok){ H('ÉTAT D\'AVANCEMENT DU PROJET'); L.push('Avancement global : ' + vars.avancement + ' % — SPI ' + vars.spi + ' — CPI ' + vars.cpi, 'Fin prévue : ' + vars.fin_prevue + ' (planifiée : ' + vars.fin_plan + ')', 'Tâches en retard :', vars.taches_en_retard, ''); }
+  const ms = s.media.map(id => S.media.find(m => m.id === id)).filter(Boolean);
+  H('PHOTOS ET VIDÉOS AUTHENTIFIÉES'); if(ms.length){ ms.forEach((m, i) => L.push('Média ' + (i + 1) + ' — ' + (m.kind === 'photo' ? 'photo' : 'vidéo') + ' du ' + fdt(m.ts) + ' — GPS ' + fcoord(m.lat, m.lon) + ' (±' + m.acc + ' m) — empreinte ' + m.hash.slice(0, 12))); } else L.push('Aucun média.'); L.push('');
+  if(s.tx.length){ H('TRANSCRIPTION INTÉGRALE'); s.tx.forEach(x => L.push('[' + pad2(Math.floor(x.t / 60000)) + ':' + pad2(Math.floor(x.t / 1000) % 60) + '] ' + x.text)); L.push(''); }
+  L.push('Fait à ' + vars.ville + ', le ' + vars.date, vars.chef_projet);
+  return L.join('\n');
+}
+async function wordDownload(){
+  const text = val('d_text'), nm = (val('d_name') || 'document').replace(/[^A-Za-z0-9À-ÿ _-]/g, '').trim() || 'document';
+  let h = '<html><head><meta charset="utf-8"><style>body{font-family:Arial,sans-serif;font-size:11pt;color:#111}h1{color:#061A5E;font-size:18pt;border-bottom:3px solid #FFA81C;padding-bottom:4px}h2{color:#0C2C94;font-size:13pt;margin:16px 0 4px}p{margin:3px 0}li{margin:2px 0}figure{margin:10px 0;page-break-inside:avoid}figcaption{font-size:9pt;color:#444}.f{font-size:8pt;color:#666;border-top:1px solid #ccc;margin-top:24px;padding-top:4px}</style></head><body>';
+  const lines = text.split('\n'); let first = true, inList = false;
+  lines.forEach(l => {
+    const isH = /^\d+\. [A-ZÉÈÀÂÊÎÔÛÇ\' ’]{4,}$/.test(l.trim()), isT = first && /^[A-ZÉÈÀ ’']{8,}$/.test(l.trim());
+    if(inList && !l.startsWith('- ')){ h += '</ul>'; inList = false; }
+    if(isT){ h += '<h1>' + esc(l) + '</h1>'; first = false; return; } if(l.trim()) first = false;
+    if(isH) h += '<h2>' + esc(l) + '</h2>'; else if(l.startsWith('- ')){ if(!inList){ h += '<ul>'; inList = true; } h += '<li>' + esc(l.slice(2)) + '</li>'; } else h += l.trim() ? '<p>' + esc(l) + '</p>' : '';
+  });
+  if(inList) h += '</ul>';
+  const ids = (sheet && sheet.media) || [];
+  if(ids.length){ h += '<h2>Annexe photographique authentifiée</h2>';
+    for(let k = 0; k < ids.length; k++){ const m = S.media.find(x => x.id === ids[k]); if(!m) continue;
+      const cap = 'Média ' + (k + 1) + ' — ' + fdt(m.ts) + ' — GPS ' + fcoord(m.lat, m.lon) + ' (±' + m.acc + ' m) — empreinte ' + m.hash.slice(0, 16);
+      if(m.kind === 'photo'){ const b = await getMedia(m.id); if(b){ const url = await new Promise(ok => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(b); }); h += '<figure><img src="' + url + '" width="520"><figcaption>' + esc(cap) + '</figcaption></figure>'; } }
+      else h += '<p><i>' + esc(cap) + ' (vidéo : consultable dans PILOTIA)</i></p>'; } }
+  h += '<p class="f">Document généré par PILOTIA — ' + fdt(Date.now()) + '</p></body></html>';
+  download(nm + '.doc', h, 'application/msword');
+}
+
+/* ---- Assistant de planification ---- */
+const PLANS = {
+  'Construction / bâtiment': [['Études et plans', 10, []], ['Permis de construire', 15, [0]], ['Appel d\'offres travaux', 15, [1]], ['Installation de chantier', 5, [2]], ['Terrassement et fondations', 15, [3]], ['Gros œuvre', 30, [4]], ['Toiture et charpente', 12, [5]], ['Électricité et plomberie', 15, [5]], ['Menuiserie et finitions', 20, [6, 7]], ['Essais et contrôles', 5, [8]], ['Réception provisoire', 0, [9]], ['Levée des réserves', 10, [10]], ['Réception définitive', 0, [11]]],
+  'Informatique / logiciel': [['Cadrage et expression du besoin', 8, []], ['Spécifications', 10, [0]], ['Conception', 12, [1]], ['Développement lot 1', 20, [2]], ['Développement lot 2', 20, [2]], ['Tests', 10, [3, 4]], ['Recette utilisateur', 7, [5]], ['Formation des utilisateurs', 5, [6]], ['Mise en production', 2, [7]], ['Mise en service (jalon)', 0, [8]], ['Suivi après déploiement', 10, [9]]],
+  'Événement': [['Objectifs et budget', 3, []], ['Choix du lieu', 7, [0]], ['Invitations et communication', 10, [0]], ['Prestataires (traiteur, sono)', 10, [1]], ['Programme et intervenants', 10, [0]], ['Logistique et sécurité', 8, [3, 4]], ['Répétition générale', 2, [5]], ['Jour J', 1, [6]], ['Démontage', 1, [7]], ['Bilan et remerciements', 3, [8]]],
+  'Formation': [['Analyse des besoins', 5, []], ['Conception du programme', 8, [0]], ['Préparation des supports', 10, [1]], ['Inscription des participants', 10, [1]], ['Sessions de formation', 10, [2, 3]], ['Évaluation des acquis', 3, [4]], ['Rapport final', 4, [5]]],
+  'Projet communautaire / ONG': [['Diagnostic participatif', 10, []], ['Plan d\'action', 7, [0]], ['Mobilisation des partenaires', 10, [1]], ['Recrutement de l\'équipe', 15, [1]], ['Mise en œuvre : activité 1', 30, [2, 3]], ['Mise en œuvre : activité 2', 30, [4]], ['Suivi-évaluation', 10, [5]], ['Rapport narratif et financier', 10, [6]], ['Clôture du projet', 0, [7]]],
+  'Marché public': [['Rédaction du dossier d\'appel d\'offres', 15, []], ['Validation et publication', 10, [0]], ['Dépôt des offres', 21, [1]], ['Ouverture et évaluation', 10, [2]], ['Attribution et notification', 7, [3]], ['Signature du contrat', 7, [4]], ['Exécution du marché', 60, [5]], ['Réception', 5, [6]], ['Paiement du solde', 10, [7]]]
+};
+function genPlan(type, scale, budget, replace){
+  const P = cur(), src = PLANS[type], ids = src.map(() => uid());
+  const wsum = src.reduce((a, t) => a + (t[1] ? Math.max(1, Math.round(t[1] * scale)) : 0), 0);
+  const tasks = src.map((t, i) => { const d = t[1] ? Math.max(1, Math.round(t[1] * scale)) : 0;
+    return { id: ids[i], name: t[0], dur: d || 1, ms: d === 0, preds: t[2].map(j => ({ id: ids[j], type: 'FS', lag: 0 })), pct: 0, cost: budget && d ? Math.round(budget * d / wsum / 1000) * 1000 : 0, ac: 0, resp: '', snet: '' }; });
+  P.tasks = replace ? tasks : P.tasks.concat(tasks);
+}
+
+/* ---- vues ---- */
+function vTerrain(P){
+  const seg = `<div class="seg"><button data-act="fv" data-v="seances" class="${fview === 'seances' ? 'on' : ''}">Séances</button><button data-act="fv" data-v="galerie" class="${fview === 'galerie' ? 'on' : ''}">Galerie</button></div>`;
+  if(fview === 'galerie') return seg + vGalerie(P);
+  const L = S.live;
+  if(L && L.pid === P.id){
+    const el = Date.now() - L.start, nm = L.type.toLowerCase();
+    const kinds = L.type === 'Visite de chantier' ? [['constat', 'Constat'], ['decision', 'Décision'], ['action', 'Action']] : [['note', 'Note'], ['decision', 'Décision'], ['action', 'Action']];
+    return seg + `<section class="card live"><div class="lvh"><span class="dot"></span><b>${esc(L.title || L.type)} en cours</b><span id="lv_timer" class="tmr">${pad2(Math.floor(el / 3600000))}:${pad2(Math.floor(el / 60000) % 60)}:${pad2(Math.floor(el / 1000) % 60)}</span></div>
+      <div class="gpsb ${GPS.pos ? 'ok' : ''}">${esc(gpsLabel())}</div>
+      <div id="lv_tx" class="tx">${L.tx.map(x => `<p><small>${pad2(Math.floor(x.t / 60000))}:${pad2(Math.floor(x.t / 1000) % 60)}</small> ${esc(x.text)}</p>`).join('') || '<p class="muted">La transcription apparaît ici quand vous parlez.</p>'}</div><p id="lv_int" class="muted"></p>
+      <div class="btns"><button class="btn sm ${L.mic ? '' : 'ghost'}" data-act="lvMic">${L.mic ? '● Micro actif' : 'Activer le micro'}</button><button class="btn sm ghost" data-act="camOpen">Photo / vidéo</button></div>
+      <label class="fl" for="lv_note" style="margin-top:12px"><span>Ajouter un point écrit</span><input id="lv_note" autocomplete="off" placeholder="Ex : Le ferraillage de la dalle est conforme"></label>
+      <div class="btns" style="margin-top:8px">${kinds.map(k => `<button class="btn sm ghost" data-act="lvAdd" data-k="${k[0]}">+ ${k[1]}</button>`).join('')}</div>
+      ${L.items.length ? '<div class="its">' + L.items.map(i => `<p><em class="tg">${esc(i.k)}</em> ${esc(i.text)}</p>`).join('') + '</div>' : ''}
+      <p class="muted">${L.media.length} photo(s) ou vidéo(s) authentifiée(s) dans cette séance.</p>
+      <button class="btn endb" data-act="lvEnd">Fin de la ${esc(nm)}</button></section>`;
+  }
+  const past = (P.seances || []).slice().reverse();
+  const types = ['Réunion', 'Visite de chantier', 'Réception', 'Autre séance'];
+  const st = fvState;
+  return seg + `<section class="card"><h3>Démarrer une séance</h3><p class="muted">Un seul bouton au début, un seul à la fin : le rapport se rédige tout seul.</p>
+    <label class="fl" for="n_type" style="margin-top:10px"><span>Type de séance</span><select id="n_type">${types.map(t => `<option ${st.type === t ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+    ${field('n_title', 'Objet (ex. Réunion de lancement)', st.title)}${field('n_part', 'Participants (facultatif)', st.part)}
+    <div class="btns"><button class="btn big" data-act="lvStart" id="lvs">Début de la séance</button></div></section>
+    <section class="card"><h3>Rapports de séances <em>${past.length}</em></h3>${past.length ? past.map(s => `<button class="row" data-act="seOpen" data-id="${s.id}"><b>${esc(s.title || s.type)}</b><span>${esc(fdt(s.start).slice(0, 10))}</span></button>`).join('') : '<p class="muted">Aucune séance pour ce projet.</p>'}</section>`;
+}
+const fvState = { type: 'Réunion', title: '', part: '' };
+function vGalerie(P){
+  const ms = S.media.filter(m => m.pid === P.id).slice().reverse();
+  return `<section class="card"><h3>Galerie authentifiée <em>${ms.length}</em></h3><p class="muted">Seules les photos et vidéos prises dans PILOTIA sont acceptées. Chacune porte le nom de l'application, la date, l'heure et la position GPS. Les images de la galerie du téléphone sont refusées.</p>
+    <div class="btns"><button class="btn" data-act="camOpen">Prendre une photo / vidéo</button></div></section>
+    ${ms.length ? '<div class="gal">' + ms.map(m => `<button class="th2" data-act="mOpen" data-id="${m.id}" aria-label="Ouvrir"><img src="${m.th}" alt=""><span>${m.kind === 'video' ? '▶ ' + (m.dur || 0) + ' s' : fhm(m.ts)}</span></button>`).join('') + '</div>' : '<div class="empty"><h2>Aucun média</h2><p>Prenez une photo : elle sera horodatée et géolocalisée automatiquement.</p></div>'}`;
+}
+function renderFieldSheets(sh, P){
+  if(!sheet) return null;
+  if(sheet.k === 'assist'){
+    return `<h2>Assistant de planification</h2><p class="muted">Choisissez votre type de projet : PILOTIA propose les tâches habituelles, enchaînées dans le bon ordre. Vous ajustez ensuite.</p>
+      <label class="fl" for="as_type"><span>Type de projet</span><select id="as_type">${Object.keys(PLANS).map(k => `<option>${k}</option>`).join('')}</select></label>
+      <div class="two"><label class="fl" for="as_sc"><span>Ampleur du projet</span><select id="as_sc"><option value="0.5">Petit (durées ×0,5)</option><option value="1" selected>Moyen</option><option value="2">Grand (durées ×2)</option></select></label>${field('as_bud', 'Budget total (facultatif)', '', 'number', 'min="0" inputmode="numeric"')}</div>
+      ${P.tasks.length ? '<label class="fl" for="as_rep"><span>Tâches existantes</span><select id="as_rep"><option value="0">Les conserver et ajouter</option><option value="1">Les remplacer</option></select></label>' : ''}
+      <div class="btns"><button class="btn" data-act="asGo">Générer les tâches</button><button class="btn ghost" data-act="close">Annuler</button></div>`;
+  }
+  if(sheet.k === 'media'){
+    const m = S.media.find(x => x.id === sheet.id); if(!m) return '<h2>Média introuvable</h2>';
+    setTimeout(async () => { const b = await getMedia(m.id), box = document.getElementById('mv'); if(!box) return; if(!b){ box.textContent = 'Fichier absent de cet appareil.'; return; } const u = URL.createObjectURL(b); box.innerHTML = m.kind === 'photo' ? '<img src="' + u + '" alt="">' : '<video src="' + u + '" controls playsinline></video>'; }, 0);
+    return `<h2>${m.kind === 'photo' ? 'Photo' : 'Vidéo'} authentifiée</h2><div id="mv" class="mv">Chargement…</div>
+      <div class="meta"><p><b>Date et heure</b> ${esc(fdt(m.ts))}</p><p><b>Position GPS</b> ${esc(fcoord(m.lat, m.lon))} (±${m.acc} m)</p><p><b>Application</b> PILOTIA</p><p><b>Empreinte</b> <code>${esc(m.hash.slice(0, 24))}…</code></p><p id="mver" class="muted"></p></div>
+      <div class="btns"><button class="btn" data-act="mVerify" data-id="${m.id}">Vérifier l'authenticité</button><button class="btn ghost" data-act="mSave" data-id="${m.id}">Télécharger</button><button class="btn ghost danger" data-act="mDel" data-id="${m.id}">Supprimer</button><button class="btn ghost" data-act="close">Fermer</button></div>`;
+  }
+  return null;
+}
+
+/* ---- actions ---- */
+document.addEventListener('click', async e => {
+  const el = e.target.closest('[data-act]'); if(!el) return; const a = el.dataset.act, P = cur();
+  if(a === 'fv'){ fview = el.dataset.v; render(); }
+  else if(a === 'tv'){ tview = el.dataset.v; render(); }
+  else if(a === 'assist'){ sheet = { k: 'assist' }; render(); }
+  else if(a === 'asGo'){ genPlan(val('as_type'), +val('as_sc') || 1, +val('as_bud') || 0, val('as_rep') === '1'); save(); sheet = null; tview = 'list'; render(); toast('Tâches générées : ajustez-les à votre projet'); }
+  else if(a === 'lvStart'){
+    fvState.type = val('n_type'); fvState.title = val('n_title').trim(); fvState.part = val('n_part').trim();
+    S.live = { id: uid(), pid: P.id, type: fvState.type === 'Autre séance' ? 'Séance' : fvState.type, title: fvState.title, participants: fvState.part, start: Date.now(), tx: [], items: [], media: [], mic: false };
+    gpsStart(); save(); render(); setTimeout(() => { if(GPS.pos && S.live){ S.live.lat = GPS.pos.coords.latitude; S.live.lon = GPS.pos.coords.longitude; S.live.acc = Math.round(GPS.pos.coords.accuracy); save(); } }, 6000);
+    micStart(); render();
+  }
+  else if(a === 'lvMic'){ if(S.live && S.live.mic) micStop(); else micStart(); render(); }
+  else if(a === 'lvAdd'){ const t = val('lv_note').trim(); if(!t){ toast('Écrivez d\'abord le point'); return; } S.live.items.push({ k: el.dataset.k, text: t, t: Date.now() - S.live.start }); save(); render(); }
+  else if(a === 'lvEnd'){
+    if(!el.dataset.sure){ el.dataset.sure = 1; el.textContent = 'Confirmer la fin et générer le rapport'; return; }
+    const L = S.live; micStop(); if(L.lat === undefined && GPS.pos){ L.lat = GPS.pos.coords.latitude; L.lon = GPS.pos.coords.longitude; L.acc = Math.round(GPS.pos.coords.accuracy); }
+    L.end = Date.now(); gpsStop(); S.live = null; P.seances = P.seances || []; L.text = buildSeanceReport(P, L); P.seances.push(L); save();
+    sheet = { k: 'doc', id: null, sid: L.id, media: L.media.slice(), name: (L.title || L.type) + ' · ' + P.name, text: L.text }; render();
+  }
+  else if(a === 'seOpen'){ const s = (P.seances || []).find(x => x.id === el.dataset.id); if(s){ sheet = { k: 'doc', id: null, sid: s.id, media: s.media.slice(), name: (s.title || s.type) + ' · ' + P.name, text: s.text }; render(); } }
+  else if(a === 'camOpen'){ openCam(); }
+  else if(a === 'camClose'){ closeCam(); }
+  else if(a === 'camMode'){ CAM.mode = el.dataset.m; document.getElementById('mph').classList.toggle('on', CAM.mode === 'photo'); document.getElementById('mvi').classList.toggle('on', CAM.mode === 'video'); }
+  else if(a === 'camShoot'){ if(CAM.mode === 'photo') shoot(); else recToggle(); }
+  else if(a === 'camFlip'){ CAM.facing = CAM.facing === 'environment' ? 'user' : 'environment'; try { await startStream(); } catch(x){ camMsg('Caméra indisponible', true); } }
+  else if(a === 'mOpen'){ sheet = { k: 'media', id: el.dataset.id }; render(); }
+  else if(a === 'mVerify'){ const m = S.media.find(x => x.id === el.dataset.id), b = await getMedia(m.id), out = document.getElementById('mver'); if(!b){ out.textContent = 'Fichier absent.'; return; } const h = await sha256(b, metaStr(m)); out.innerHTML = h === m.hash ? '<b class="g">✓ Authentique : le fichier n\'a pas été modifié depuis sa capture.</b>' : '<b class="r">✗ ALTÉRÉ : le fichier ne correspond plus à sa capture.</b>'; }
+  else if(a === 'mSave'){ const m = S.media.find(x => x.id === el.dataset.id), b = await getMedia(m.id); if(b){ try { const u = URL.createObjectURL(b), l = document.createElement('a'); l.href = u; l.download = 'PILOTIA-' + fdt(m.ts).replace(/[^0-9]/g, '') + (m.kind === 'photo' ? '.jpg' : '.webm'); document.body.appendChild(l); l.click(); l.remove(); } catch(x){ toast('Téléchargement indisponible ici'); } } }
+  else if(a === 'mDel'){ if(!el.dataset.sure){ el.dataset.sure = 1; el.textContent = 'Confirmer la suppression'; return; } await delMedia(el.dataset.id); S.media = S.media.filter(x => x.id !== el.dataset.id); save(); sheet = null; render(); toast('Média supprimé'); }
+});
+window.addEventListener('input', e => { if(['n_type', 'n_title', 'n_part'].includes(e.target.id)){ fvState.type = val('n_type') || fvState.type; fvState.title = val('n_title'); fvState.part = val('n_part'); } });
+setInterval(() => { const t = document.getElementById('lv_timer'); if(t && S.live){ const el = Date.now() - S.live.start; t.textContent = pad2(Math.floor(el / 3600000)) + ':' + pad2(Math.floor(el / 60000) % 60) + ':' + pad2(Math.floor(el / 1000) % 60); } }, 1000);
+if(S.live){ gpsStart(); }
+
 licInit();
 render();
 setTimeout(() => { const s = $('#splash'); if(s){ s.classList.add('out'); setTimeout(() => s.remove(), 450); } }, 1100);
-setInterval(() => { S.lic.seen = Math.max(S.lic.seen || 0, Date.now()); save(); if(!sheet && view !== 'gantt' && !document.activeElement.matches('input,select')) render(); }, 60000);
+setInterval(() => { S.lic.seen = Math.max(S.lic.seen || 0, Date.now()); save(); if(!sheet && !(view === 'tasks' && tview === 'gantt') && !S.live && !document.activeElement.matches('input,select')) render(); }, 60000);
 try { if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {}); } catch(e){}
 
 </script>
