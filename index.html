@@ -96,6 +96,13 @@ input:focus,select:focus,button:focus-visible,.btn:focus-visible{outline:2px sol
 
 .payn{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}.payn div{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}.payn small{display:block;color:var(--muted);font-size:11px;font-weight:600}.payn b{font-size:14px;user-select:all}
 #lock .payn div{background:rgba(255,255,255,.1);border-color:#4d6bc4}#lock .payn small{color:#B9C6EA}
+
+.tplr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-top:1px solid var(--line)}.tplr:first-of-type{border-top:0}.tplr b{display:block}.tplr small{color:var(--muted);font-size:12px}
+.tb{display:flex;gap:6px;flex:none}.tb .btn{padding:8px 12px}
+textarea{width:100%;font:inherit;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:11px 12px;min-width:0;resize:vertical}
+textarea:focus{outline:2px solid var(--blue);outline-offset:1px}.docta{font:13px/1.55 ui-monospace,Menlo,Consolas,monospace}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{border:1px solid var(--line);background:var(--soft);border-radius:99px;padding:6px 11px;font-size:12px;font-weight:600;color:var(--blue)}.chip.q{color:var(--amber-ink);background:var(--amber);border-color:var(--amber)}
+nav#nav button{font-size:10.5px}
 </style>
 <div id="app">
   <header class="top"><img src="data:image/webp;base64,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" alt=""><div class="t"><small>PILOTIA</small><b id="ptitle"></b></div><button class="lb" id="licb" data-act="pay"></button></header>
@@ -285,7 +292,7 @@ function emptyProject(name){ return { id: uid(), name: name || 'Nouveau projet',
 
 let S = load();
 if(!S){ const d = demoProject(); S = { projects: [d], cur: d.id, lic: {} }; save(); }
-S.lic = S.lic || {};
+S.lic = S.lic || {}; S.templates = S.templates || []; S.org = S.org || { nom: '', adresse: '', ville: '', tel: '', email: '', tva: 19.25 };
 const cur = () => S.projects.find(p => p.id === S.cur) || S.projects[0];
 
 /* ---------- licence ---------- */
@@ -316,9 +323,10 @@ const icons = {
   tasks: '<svg viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></svg>',
   gantt: '<svg viewBox="0 0 24 24"><path d="M3 5h10v3H3zM8 11h13v3H8zM5 17h9v3H5z"/></svg>',
   risks: '<svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg>',
+  docs: '<svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>',
   more: '<svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>'
 };
-const NAV = [['home','Accueil'],['tasks','Tâches'],['gantt','Gantt'],['risks','Risques'],['more','Plus']];
+const NAV = [['home','Accueil'],['tasks','Tâches'],['gantt','Gantt'],['risks','Risques'],['docs','Docs'],['more','Plus']];
 
 function render(){
   const lic = licState();
@@ -331,7 +339,7 @@ function render(){
   lb.textContent = lic.mode === 'active' ? 'Licence active' : lic.mode === 'trial' ? 'Essai · ' + Math.max(1, Math.ceil(lic.left / 3600000)) + ' h' : 'Verrouillé';
   $('#lock').hidden = lic.mode !== 'locked';
   if(lic.mode === 'locked') renderLock();
-  const V = { home: vHome, tasks: vTasks, gantt: vGantt, risks: vRisks, more: vMore }[view];
+  const V = { home: vHome, tasks: vTasks, gantt: vGantt, risks: vRisks, docs: vDocs, more: vMore }[view];
   $('#main').innerHTML = V(P);
   if(view === 'gantt'){ const sc = $('.gscroll'); if(sc && !sc.dataset.done){ sc.scrollLeft = Math.max(0, R.stat * GX - 190); sc.dataset.done = 1; } }
   if(sheet) renderSheet(); else $('#sheet').hidden = true;
@@ -450,6 +458,218 @@ function vMore(P){
    <p class="foot">PILOTIA · Vos projets, notre intelligence<br>Inspiré des bonnes pratiques du PMI (CPM, valeur acquise). PMI et PMBOK sont des marques de Project Management Institute, Inc., qui n'est pas affilié à PILOTIA.</p>`;
 }
 
+
+/* ---------- Documents : modèles + génération automatique ---------- */
+const TPL_BUILTIN = [
+ { id:'b_rapport', type:'Rapport', name:'Rapport d\'avancement', body:
+`{{organisation}}
+
+RAPPORT D'AVANCEMENT
+Projet : {{projet}}
+Situation arrêtée au {{date_statut}}
+Chef de projet : {{chef_projet}} — Sponsor : {{sponsor}}
+
+1. SYNTHÈSE
+Santé du projet : {{sante}}/100 ({{etat_sante}})
+Avancement global : {{avancement}} %
+Indice délais (SPI) : {{spi}} — Indice coûts (CPI) : {{cpi}}
+Fin prévue : {{fin_prevue}} (fin planifiée : {{fin_plan}})
+
+2. BUDGET
+Budget : {{budget}} {{devise}}
+Dépensé à ce jour : {{depense}} {{devise}}
+Coût final estimé : {{cout_final}} {{devise}}
+
+3. POINTS D'ATTENTION
+{{alertes}}
+
+4. TÂCHES EN RETARD
+{{taches_en_retard}}
+
+5. PROCHAINES ÉTAPES
+{{prochaines_taches}}
+
+6. RISQUES MAJEURS
+{{risques_majeurs}}
+
+Fait à {{ville}}, le {{date}}
+{{chef_projet}}` },
+ { id:'b_cr', type:'Compte rendu', name:'Compte rendu de réunion', body:
+`{{organisation}}
+
+COMPTE RENDU DE RÉUNION
+Projet : {{projet}}
+Date : {{?Date de la réunion}}
+Lieu : {{?Lieu}}
+Participants : {{?Participants}}
+
+ORDRE DU JOUR
+{{?Ordre du jour}}
+
+POINT D'AVANCEMENT
+Avancement global {{avancement}} % — SPI {{spi}} — CPI {{cpi}} — fin prévue {{fin_prevue}}.
+
+DÉCISIONS PRISES
+{{?Décisions prises}}
+
+ACTIONS À MENER (qui, quoi, pour quand)
+{{?Actions à mener}}
+
+Prochaine réunion : {{?Prochaine réunion}}
+
+Rédigé à {{ville}}, le {{date}}
+{{chef_projet}}` },
+ { id:'b_note', type:'Note', name:'Note de service', body:
+`{{organisation}}
+
+NOTE DE SERVICE
+{{ville}}, le {{date}}
+
+À : {{?Destinataires}}
+De : {{chef_projet}}
+Objet : {{?Objet}}
+Projet : {{projet}}
+
+{{?Contenu de la note}}
+
+Cordialement,
+{{chef_projet}}` },
+ { id:'b_lettre', type:'Lettre', name:'Lettre officielle', body:
+`{{organisation}}
+{{adresse}}
+Tél. {{telephone}} — {{email}}
+
+{{ville}}, le {{date}}
+
+{{?Destinataire}}
+{{?Fonction et adresse du destinataire}}
+
+Objet : {{?Objet}}
+Réf. : projet {{projet}}
+
+Madame, Monsieur,
+
+{{?Corps de la lettre}}
+
+Dans l'attente de votre retour, nous vous prions d'agréer, Madame, Monsieur, l'expression de nos salutations distinguées.
+
+{{chef_projet}}` },
+ { id:'b_devis', type:'Devis', name:'Devis', body:
+`{{organisation}}
+{{adresse}}
+Tél. {{telephone}} — {{email}}
+
+DEVIS N° {{?Numéro du devis}}
+{{ville}}, le {{date}}
+Client : {{?Client}}
+Projet : {{projet}}
+
+DÉTAIL DES PRESTATIONS
+{{lignes_devis}}
+
+Total hors taxes : {{total_ht}} {{devise}}
+TVA ({{taux_tva}} %) : {{montant_tva}} {{devise}}
+TOTAL TTC : {{total_ttc}} {{devise}}
+
+Validité de l'offre : {{?Validité (ex. 30 jours)}}
+Conditions de paiement : {{?Conditions de paiement}}
+
+Bon pour accord (date, nom et signature du client) :
+
+{{chef_projet}}` },
+ { id:'b_pv', type:'Procès-verbal', name:'Procès-verbal de réception', body:
+`{{organisation}}
+
+PROCÈS-VERBAL DE RÉCEPTION
+Projet : {{projet}}
+Date : {{?Date de la réception}}
+Lieu : {{?Lieu}}
+
+Représentant du maître d'ouvrage : {{?Représentant du maître d'ouvrage}}
+Représentant de l'entreprise : {{?Représentant de l'entreprise}}
+
+Après vérification, les parties constatent que les travaux et livrables ont été réalisés à hauteur de {{avancement}} %.
+
+Réserves formulées : {{?Réserves (ou « aucune »)}}
+
+Décision : {{?Décision (réception acceptée, avec réserves ou refusée)}}
+
+Fait à {{ville}}, le {{date}}
+
+Pour le maître d'ouvrage          Pour l'entreprise          Le chef de projet
+                                                              {{chef_projet}}` }
+];
+const VARS = [['projet','Nom du projet'],['chef_projet','Chef de projet'],['sponsor','Sponsor'],['organisation','Organisation'],['ville','Ville'],['adresse','Adresse'],['telephone','Téléphone'],['email','E-mail'],['date','Date du jour'],['date_statut','Date de statut'],
+ ['sante','Score de santé'],['etat_sante','État de santé'],['avancement','Avancement %'],['spi','SPI'],['cpi','CPI'],['fin_prevue','Fin prévue'],['fin_plan','Fin planifiée'],['budget','Budget'],['depense','Dépensé'],['cout_final','Coût final estimé'],['devise','Devise'],
+ ['alertes','Alertes'],['taches_en_retard','Tâches en retard'],['taches_critiques','Tâches critiques'],['prochaines_taches','Prochaines tâches'],['risques_majeurs','Risques majeurs'],['nb_taches','Nombre de tâches'],
+ ['lignes_devis','Lignes du devis'],['total_ht','Total HT'],['taux_tva','Taux de TVA'],['montant_tva','Montant TVA'],['total_ttc','Total TTC']];
+const allTpl = () => TPL_BUILTIN.map(t => Object.assign({ builtin: true }, t)).concat(S.templates);
+function longDate(d){ return d.getDate() + ' ' + MOIS[d.getMonth()] + ' ' + d.getFullYear(); }
+function docVars(P){
+  const o = S.org, cu = MONEY(P), lst = (arr, empty) => arr.length ? arr.join('\n') : empty;
+  const ok = R.n > 0;
+  const nm = i => P.tasks[i].name || 'Tâche ' + (i + 1);
+  const late = ok ? R.late.map((x, i) => x > 0 ? '- ' + nm(i) + ' (+' + x + ' j ouvrés)' : null).filter(Boolean) : [];
+  const crit = ok ? R.order.filter(i => R.crit[i] && R.pct[i] < 100).map(i => '- ' + nm(i) + ' (' + R.pct[i] + ' %)') : [];
+  const next = ok ? R.order.filter(i => R.pct[i] < 100 && R.Sf[i] <= R.stat + 10).slice(0, 6).map(i => '- ' + nm(i) + ' : du ' + fdate(R.cal.day(R.Sf[i])) + ' au ' + fdate(R.cal.day(Math.max(R.Sf[i], R.Ef[i] - (R.isMs[i] ? 0 : 1)))) + ' (' + R.pct[i] + ' %)') : [];
+  const rk = (P.risks || []).filter(r => r.status !== 'Clos' && riskScore(r) >= 10).sort((a, b) => riskScore(b) - riskScore(a)).map(r => '- ' + r.name + ' (score ' + riskScore(r) + ')' + (r.resp ? ' — réponse : ' + r.resp : ' — réponse à définir'));
+  const lines = P.tasks.map((t, i) => (+t.cost > 0) ? (i + 1) + '. ' + nm(i) + ' : ' + fmt(t.cost) + ' ' + cu : null).filter(Boolean);
+  const ht = ok ? R.BAC : 0, tv = +o.tva || 0, mt = ht * tv / 100;
+  const h = ok ? A.health : null;
+  return { projet: P.name, chef_projet: P.pm || '[chef de projet]', sponsor: P.sponsor || '[sponsor]', organisation: o.nom || '[organisation]', ville: o.ville || '[ville]', adresse: o.adresse || '', telephone: o.tel || '', email: o.email || '',
+    date: longDate(new Date()), date_statut: fdate(isoToDay(P.status)),
+    sante: h === null ? '—' : String(h), etat_sante: h === null ? '—' : h >= 80 ? 'sous contrôle' : h >= 60 ? 'à surveiller' : 'critique',
+    avancement: ok ? String(Math.round(R.progress * 100)) : '0', spi: fnum(ok ? R.SPI : null), cpi: fnum(ok ? R.CPI : null),
+    fin_prevue: ok ? fdate(R.cal.day(Math.max(0, R.PEf - 1))) : '—', fin_plan: ok ? fdate(R.cal.day(Math.max(0, R.PE - 1))) : '—',
+    budget: fmt(ht), depense: fmt(ok ? R.AC : 0), cout_final: fmt(ok ? R.EAC : 0), devise: cu,
+    alertes: lst(ok ? A.alerts.map(a => '- ' + a.txt) : [], '- Aucun point d\'attention.'), taches_en_retard: lst(late, '- Aucune tâche en retard.'), taches_critiques: lst(crit, '- Aucune tâche critique en cours.'),
+    prochaines_taches: lst(next, '- Rien de planifié sur les 10 prochains jours ouvrés.'), risques_majeurs: lst(rk, '- Aucun risque majeur ouvert.'), nb_taches: String(R.n),
+    lignes_devis: lst(lines, '[Aucune ligne : ajoutez un budget aux tâches]'), total_ht: fmt(ht), taux_tva: String(tv).replace('.', ','), montant_tva: fmt(mt), total_ttc: fmt(ht + mt) };
+}
+function customFields(body){ const s = []; body.replace(/\{\{\?([^}]+)\}\}/g, (m, k) => { k = k.trim(); if(!s.includes(k)) s.push(k); return m; }); return s; }
+function fillTemplate(body, P, fields){
+  const v = docVars(P);
+  return body.replace(/\{\{\?([^}]+)\}\}/g, (m, k) => { const x = (fields || {})[k.trim()]; return x && x.trim() ? x.trim() : '[' + k.trim() + ']'; })
+             .replace(/\{\{\s*([a-z_]+)\s*\}\}/g, (m, k) => v[k] !== undefined ? v[k] : m);
+}
+function vDocs(P){
+  const tp = allTpl(), docs = P.docs || [], o = S.org;
+  return `<section class="card"><h3>Mon organisation</h3><p class="muted">${o.nom ? esc(o.nom) + (o.ville ? ' · ' + esc(o.ville) : '') : 'Renseignez le nom, la ville et les coordonnées : ils se placent tout seuls dans vos lettres et devis.'}</p><div class="btns"><button class="btn sm ghost" data-act="orgEdit">Modifier</button></div></section>
+   <section class="card"><h3>Mes modèles <em>${tp.length}</em></h3>${tp.map(t => `<div class="tplr"><div><b>${esc(t.name)}</b><small>${esc(t.type || 'Document')}${t.builtin ? ' · modèle PILOTIA' : ' · le mien'}</small></div><div class="tb"><button class="btn sm" data-act="docGen" data-id="${esc(t.id)}">Rédiger</button><button class="btn sm ghost" data-act="tplEdit" data-id="${esc(t.id)}">${t.builtin ? 'Copier' : 'Modifier'}</button></div></div>`).join('')}
+    <div class="btns"><button class="btn sm ghost" data-act="tplNew">+ Nouveau modèle</button></div></section>
+   <section class="card"><h3>Documents enregistrés <em>${docs.length}</em></h3>${docs.length ? docs.slice().reverse().map(d => `<button class="row" data-act="docOpen" data-id="${d.id}"><b>${esc(d.name)}</b><span>${esc(d.date)}</span></button>`).join('') : '<p class="muted">Aucun document enregistré pour ce projet. Choisissez un modèle et touchez « Rédiger ».</p>'}</section>`;
+}
+function tplById(id){ return allTpl().find(t => t.id === id); }
+function renderDocSheets(sh, P){
+  if(sheet.k === 'tpl'){
+    const t = sheet.t;
+    return `<h2>${sheet.isNew ? 'Nouveau modèle' : 'Modifier le modèle'}</h2>${sheet.copyOf ? '<p class="muted">Vous modifiez une copie : le modèle PILOTIA d\'origine reste intact.</p>' : ''}
+      ${field('t_name', 'Nom du modèle', t.name)}${field('t_type', 'Catégorie (rapport, lettre, devis…)', t.type)}
+      <label class="fl" for="t_body"><span>Texte du modèle</span><textarea id="t_body" rows="12">${esc(t.body)}</textarea></label>
+      <div class="sub">Touchez pour insérer une donnée automatique <small>ou écrivez {{?Votre question}} pour être interrogé</small></div>
+      <div class="chips">${VARS.map(v => `<button class="chip" data-act="tplChip" data-v="${v[0]}">${esc(v[1])}</button>`).join('')}<button class="chip q" data-act="tplChip" data-v="?Question à poser">+ Question</button></div>
+      <div class="btns"><button class="btn" data-act="tplSave">Enregistrer</button>${sheet.isNew || !sheet.t.mine ? '' : '<button class="btn ghost danger" data-act="tplDel">Supprimer</button>'}<button class="btn ghost" data-act="close">Annuler</button></div>`;
+  }
+  if(sheet.k === 'fill'){
+    return `<h2>${esc(sheet.t.name)}</h2><p class="muted">Remplissez ces informations. Le reste vient du projet.</p>
+      ${sheet.fields.map((f, i) => `<label class="fl" for="ff${i}"><span>${esc(f)}</span><textarea id="ff${i}" rows="${/contenu|corps|décisions|actions|ordre|réserves|participants|décision/i.test(f) ? 4 : 1}">${esc((sheet.vals || {})[f] || '')}</textarea></label>`).join('')}
+      <div class="btns"><button class="btn" data-act="fillGo">Rédiger le document</button><button class="btn ghost" data-act="close">Annuler</button></div>`;
+  }
+  if(sheet.k === 'doc'){
+    return `<h2>Document prêt</h2>${field('d_name', 'Titre', sheet.name)}
+      <label class="fl" for="d_text"><span>Texte (modifiable)</span><textarea id="d_text" rows="16" class="docta">${esc(sheet.text)}</textarea></label>
+      <div class="btns"><button class="btn" data-act="docSave">Enregistrer</button><button class="btn ghost" data-act="docCopy">Copier</button><button class="btn ghost" data-act="docShare">Partager</button><button class="btn ghost" data-act="docDl">Télécharger</button></div>
+      <div class="btns" style="margin-top:0">${sheet.id ? '<button class="btn ghost danger" data-act="docDel">Supprimer</button>' : ''}<button class="btn ghost" data-act="close">Fermer</button></div>`;
+  }
+  if(sheet.k === 'org'){
+    const o = S.org;
+    return `<h2>Mon organisation</h2>${field('o_nom', 'Nom de l\'organisation', o.nom)}${field('o_adr', 'Adresse', o.adresse)}<div class="two">${field('o_ville', 'Ville', o.ville)}${field('o_tel', 'Téléphone', o.tel)}</div>
+      <div class="two">${field('o_mail', 'E-mail', o.email)}${field('o_tva', 'Taux de TVA (%)', o.tva, 'number', 'step="0.01" inputmode="decimal"')}</div>
+      <div class="btns"><button class="btn" data-act="orgSave">Enregistrer</button><button class="btn ghost" data-act="close">Annuler</button></div>`;
+  }
+  return null;
+}
+
 /* ---------- feuilles (formulaires) ---------- */
 function field(id, label, val, type, extra){ return `<label class="fl" for="${id}"><span>${label}</span><input id="${id}" type="${type || 'text'}" value="${esc(val)}" ${extra || ''}></label>`; }
 function renderSheet(){
@@ -495,6 +715,7 @@ function renderSheet(){
       ${field('c_code', 'Code d\'activation du mois', '', 'text', 'inputmode="numeric" maxlength="6" autocomplete="off"')}
       <div class="btns"><button class="btn" data-act="applyCode">Activer</button><button class="btn ghost" data-act="close">Fermer</button></div>`;
   }
+  { const x = renderDocSheets(sh, P); if(x) h = x; }
   sh.innerHTML = '<div class="shb" data-act="close"></div><div class="shp" role="dialog" aria-modal="true">' + h + '</div>'; sh.hidden = false;
 }
 function renderLock(){
@@ -545,6 +766,26 @@ document.addEventListener('click', e => {
   else if(a === 'copy'){ const t = reportText(P); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Rapport copié'), () => toast('Copie impossible ici')); }
   else if(a === 'share'){ const t = reportText(P); if(navigator.share) navigator.share({ title: 'Rapport ' + P.name, text: t }).catch(() => {}); else (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Rapport copié'), () => toast('Partage indisponible')); }
   else if(a === 'export'){ download('PILOTIA-sauvegarde-' + todayIso() + '.json', JSON.stringify(S), 'application/json'); }
+  else if(a === 'orgEdit'){ sheet = { k: 'org' }; render(); }
+  else if(a === 'orgSave'){ S.org = { nom: val('o_nom').trim(), adresse: val('o_adr').trim(), ville: val('o_ville').trim(), tel: val('o_tel').trim(), email: val('o_mail').trim(), tva: +val('o_tva') || 0 }; save(); sheet = null; render(); toast('Organisation enregistrée'); }
+  else if(a === 'tplNew'){ sheet = { k: 'tpl', isNew: true, t: { id: 't_' + uid(), name: '', type: 'Document', body: 'Objet : {{?Objet}}\n\nProjet : {{projet}}\n\n{{?Contenu}}\n\nFait à {{ville}}, le {{date}}\n{{chef_projet}}', mine: true } }; render(); }
+  else if(a === 'tplEdit'){ const t = tplById(el.dataset.id); if(!t) return; if(t.builtin) sheet = { k: 'tpl', isNew: true, copyOf: t.id, t: { id: 't_' + uid(), name: t.name + ' (copie)', type: t.type, body: t.body, mine: true } }; else sheet = { k: 'tpl', isNew: false, t: JSON.parse(JSON.stringify(Object.assign({ mine: true }, t))) }; render(); }
+  else if(a === 'tplChip'){ const ta = $('#t_body'); if(!ta) return; const ins = '{{' + el.dataset.v + '}}', s = ta.selectionStart || 0, e2 = ta.selectionEnd || 0; ta.value = ta.value.slice(0, s) + ins + ta.value.slice(e2); ta.focus(); ta.selectionStart = ta.selectionEnd = s + ins.length; }
+  else if(a === 'tplSave'){ const t = sheet.t; t.name = val('t_name').trim() || 'Modèle sans nom'; t.type = val('t_type').trim() || 'Document'; t.body = val('t_body'); delete t.builtin;
+    const k = S.templates.findIndex(x => x.id === t.id); if(k >= 0) S.templates[k] = t; else S.templates.push(t); save(); sheet = null; render(); toast('Modèle enregistré'); }
+  else if(a === 'tplDel'){ S.templates = S.templates.filter(x => x.id !== sheet.t.id); save(); sheet = null; render(); toast('Modèle supprimé'); }
+  else if(a === 'docGen'){ const t = tplById(el.dataset.id); if(!t) return; const f = customFields(t.body);
+    if(f.length) sheet = { k: 'fill', t, fields: f, vals: {} }; else sheet = { k: 'doc', id: null, name: t.name + ' · ' + P.name, text: fillTemplate(t.body, P, {}) }; render(); }
+  else if(a === 'fillGo'){ const vals = {}; sheet.fields.forEach((f, i) => vals[f] = val('ff' + i)); sheet = { k: 'doc', id: null, name: sheet.t.name + ' · ' + P.name, text: fillTemplate(sheet.t.body, P, vals) }; render(); }
+  else if(a === 'docSave'){ P.docs = P.docs || []; const nm = val('d_name').trim() || 'Document', tx = val('d_text');
+    if(sheet.id){ const d = P.docs.find(x => x.id === sheet.id); if(d){ d.name = nm; d.text = tx; } } else { const d = { id: uid(), name: nm, text: tx, date: fdate(isoToDay(todayIso())) }; P.docs.push(d); sheet.id = d.id; }
+    sheet.name = nm; sheet.text = tx; save(); toast('Document enregistré'); }
+  else if(a === 'docOpen'){ const d = (P.docs || []).find(x => x.id === el.dataset.id); if(d){ sheet = { k: 'doc', id: d.id, name: d.name, text: d.text }; render(); } }
+  else if(a === 'docDel'){ P.docs = (P.docs || []).filter(x => x.id !== sheet.id); save(); sheet = null; render(); toast('Document supprimé'); }
+  else if(a === 'docCopy'){ const t = val('d_text'); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Texte copié'), () => toast('Copie impossible ici')); }
+  else if(a === 'docShare'){ const t = val('d_text'); if(navigator.share) navigator.share({ title: val('d_name'), text: t }).catch(() => {}); else (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Texte copié'), () => toast('Partage indisponible')); }
+  else if(a === 'docDl'){ const t = val('d_text'), n = (val('d_name') || 'document').replace(/[^A-Za-z0-9À-ÿ _-]/g, '').trim() || 'document';
+    download(n + '.doc', '<html><head><meta charset="utf-8"></head><body style="font-family:Arial,sans-serif;font-size:12pt"><div style="white-space:pre-wrap">' + esc(t) + '</div></body></html>', 'application/msword'); }
   else if(a === 'install'){ if(installEvt){ installEvt.prompt(); installEvt = null; } }
 });
 document.addEventListener('change', e => { if(e.target.id === 'imp'){ const f = e.target.files[0]; if(!f) return; const r = new FileReader(); r.onload = () => { try { const o = JSON.parse(r.result); if(!o.projects || !o.projects.length) throw 0; const lic = S.lic; S = o; S.lic = lic; if(!S.projects.find(p => p.id === S.cur)) S.cur = S.projects[0].id; save(); render(); toast('Sauvegarde restaurée'); } catch(x){ toast('Fichier non valide'); } }; r.readAsText(f); } });
