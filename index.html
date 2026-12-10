@@ -118,6 +118,15 @@ nav#nav button{font-size:10.5px}
 .cbot{position:absolute;left:0;right:0;bottom:0;padding:14px 14px calc(18px + env(safe-area-inset-bottom,0px));background:linear-gradient(#0000,#000b);display:grid;gap:14px;justify-items:center}
 .cmode{display:flex;gap:6px;background:#0008;border-radius:99px;padding:4px}.cmode button{border:0;background:none;color:#fff;padding:7px 18px;border-radius:99px;font-weight:700}.cmode button.on{background:var(--amber);color:var(--amber-ink)}
 .crow{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:360px}.shut{width:72px;height:72px;border-radius:50%;border:5px solid #fff;background:#ffffff33}.shut.rec{background:var(--bad);border-color:#fff}.flip{width:46px;height:46px;border-radius:50%;border:0;background:#0009;color:#fff;font-size:22px}#crec{min-width:46px;color:#ff8a85;font-weight:700}
+
+.hub{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.mod{display:grid;gap:4px;text-align:left;padding:14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font:inherit;cursor:pointer}
+.mod b{font-size:15px}.mod small{color:var(--muted);font-size:12px;line-height:1.3}.mod span{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.ph{margin:4px 0 0;font-size:20px}.grid2.sm .kpi b{font-size:20px}
+.tgs{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.dm{margin:10px 0}.dm .dh{display:flex;justify-content:space-between;font-size:14px}.dm .dh span{font-weight:700}.dm .dh .g{color:var(--good)}.dm .dh .o{color:var(--warn)}.dm .dh .r{color:var(--bad)}.dm.nd{opacity:.55}.dm small{color:var(--muted);font-size:12px}
+.chk{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.chk .ct{flex:1;text-align:left;background:none;border:0;color:var(--ink);font:inherit;padding:0;cursor:pointer}.chk small{display:block;color:var(--muted);font-size:12px}
+.cb{flex:none;width:30px;height:30px;border-radius:8px;border:2px solid var(--line);background:var(--surface);font-weight:800;font-size:16px;color:#fff;cursor:pointer}.cb.y{background:var(--good);border-color:var(--good)}.cb.n{background:var(--bad);border-color:var(--bad)}
 </style>
 <div id="app">
   <header class="top"><img src="data:image/webp;base64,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" alt=""><div class="t"><small>PILOTIA</small><b id="ptitle"></b></div><button class="lb" id="licb" data-act="pay"></button></header>
@@ -140,12 +149,13 @@ function codeFor(id, ym){ return String(cyrb53(CFG.SEED + "|" + id + "|" + ym) %
 const DAYMS = 86400000;
 function isoToDay(s){ const p = String(s).split('-').map(Number); return Math.round(Date.UTC(p[0], p[1]-1, p[2]) / DAYMS); }
 function dayToIso(n){ return new Date(n * DAYMS).toISOString().slice(0,10); }
-function Cal(startIso, hol){
+function Cal(startIso, hol, wk){
+  this.wk = +wk === 6 ? 6 : +wk === 7 ? 7 : 5;
   this.hol = new Set((hol||[]).filter(Boolean).map(isoToDay));
   let d = isoToDay(startIso); while(!this.isW(d)) d++;
   this.o = d; this.arr = []; this.nx = d;
 }
-Cal.prototype.isW = function(d){ const w = (((d+3)%7)+7)%7; return w < 5 && !this.hol.has(d); };
+Cal.prototype.isW = function(d){ const w = (((d+3)%7)+7)%7; return w < this.wk && !this.hol.has(d); };
 Cal.prototype.ext = function(n){ while(this.arr.length <= n){ while(!this.isW(this.nx)) this.nx++; this.arr.push(this.nx++); } };
 Cal.prototype.day = function(i){ if(i < 0) i = 0; this.ext(i); return this.arr[i]; };
 Cal.prototype.idx = function(d){
@@ -158,7 +168,7 @@ Cal.prototype.idx = function(d){
 };
 /* t: {id,name,ms,dur,preds:[{id,type,lag}],pct,cost,ac,snet}  */
 function schedule(P){
-  const cal = new Cal(P.start, P.holidays);
+  const cal = new Cal(P.start, P.holidays, (P.par || {}).wk);
   const T = P.tasks, n = T.length, byId = {};
   T.forEach((t,i)=>{ byId[t.id] = i; });
   const dur = T.map(t => t.ms ? 1 : Math.max(1, Math.round(+t.dur || 1)));
@@ -212,7 +222,8 @@ function schedule(P){
   let PV = 0, EV = 0;
   T.forEach((t,i)=>{ PV += cost[i] * planned(i); EV += cost[i] * pct[i] / 100; });
   const SPI = PV > 0 ? EV / PV : null, CPI = AC > 0 ? EV / AC : null;
-  const EAC = BAC > 0 ? (CPI ? BAC / CPI : BAC) : 0;
+  const em = (P.par || {}).eac;
+  const EAC = BAC > 0 ? (em === 'atyp' ? AC + (BAC - EV) : em === 'comp' ? (CPI && SPI ? AC + (BAC - EV) / (CPI * SPI) : BAC) : (CPI ? BAC / CPI : BAC)) : 0;
   const ETC = Math.max(0, EAC - AC), VAC = BAC - EAC;
   const TCPI = (BAC - AC) > 0 ? (BAC - EV) / (BAC - AC) : null;
   const totW = BAC > 0 ? BAC : dur.reduce((a,b)=>a+b, 0);
@@ -229,7 +240,8 @@ function schedule(P){
            progress, curve, step, late, cyc, order, preds, wbs: T.map((t,i)=> String(i+1)) };
 }
 function riskScore(r){ return (+r.p || 1) * (+r.i || 1); }
-function riskLevel(s){ return s >= 15 ? 'Critique' : s >= 10 ? 'Élevé' : s >= 5 ? 'Moyen' : 'Faible'; }
+let RK = { m: 5, e: 10, c: 15 };
+function riskLevel(s){ return s >= RK.c ? 'Critique' : s >= RK.e ? 'Élevé' : s >= RK.m ? 'Modéré' : 'Faible'; }
 function analyse(P, R){
   const open = (P.risks||[]).filter(r => r.status !== 'Clos');
   const clamp = x => Math.max(0, Math.min(1, x));
@@ -297,11 +309,12 @@ function demoProject(){
     t('a10','Formation du personnel',6,[{id:'a9',type:'FS',lag:-3}],3000000,0,0,'Direction santé'),
     t('a11','Réception provisoire',0,[{id:'a9',type:'FS',lag:0},{id:'a10',type:'FF',lag:0}],0,0,0,'Maître d\'ouvrage',true)
   ];
-  return { id: uid(), name: 'Centre de santé de Mbalmayo (exemple)', pm: 'Marie Ngono', sponsor: 'Direction régionale de la santé', start, status: todayIso(),
+  const DP = { id: uid(), name: 'Centre de santé de Mbalmayo (exemple)', pm: 'Marie Ngono', sponsor: 'Direction régionale de la santé', start, status: todayIso(),
     currency: 'FCFA', envelope: 150000000, deadline: '', holidays: '', tasks,
     risks: [ { id: uid(), name: 'Retard de livraison des équipements importés', p: 4, i: 3, owner: 'Logistique', resp: 'Commande anticipée et suivi hebdomadaire', status: 'Ouvert', cost: 4000000 },
              { id: uid(), name: 'Pluies fortes pendant le gros œuvre', p: 4, i: 3, owner: 'Entreprise', resp: 'Planning ajusté et bâches de protection', status: 'Ouvert', cost: 2500000 },
-             { id: uid(), name: 'Hausse du prix du ciment', p: 3, i: 3, owner: 'Chef de projet', resp: 'Achat groupé du stock', status: 'Ouvert', cost: 1800000 } ] };
+             { id: uid(), name: 'Hausse du prix du ciment', p: 3, i: 3, owner: 'Chef de projet', resp: 'Achat groupé du stock', status: 'Ouvert', cost: 1800000 } ] }
+  return demoModules(DP);
 }
 function emptyProject(name){ return { id: uid(), name: name || 'Nouveau projet', pm: '', sponsor: '', start: todayIso(), status: todayIso(), currency: 'FCFA', envelope: 0, deadline: '', holidays: '', tasks: [], risks: [] }; }
 
@@ -333,7 +346,7 @@ function tryCode(c){ const L = S.lic, d = new Date(), ym = d.getFullYear() * 100
 
 /* ---------- état de l'interface ---------- */
 let view = 'home', tview = 'list', sheet = null, installEvt = null, R = null, A = null, toastT = null;
-function recompute(){ const P = cur(); R = schedule(P); A = analyse(P, R); }
+function recompute(){ const P = cur(); R = schedule(effP(P)); A = healthPlus(P, R, analyse(P, R)); }
 function toast(m){ const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 2400); }
 
 const icons = {
@@ -350,7 +363,7 @@ const NAV = [['home','Accueil'],['tasks','Tâches'],['risks','Risques'],['field'
 function render(){
   const lic = licState();
   recompute();
-  $('#nav').innerHTML = NAV.map(n => `<button class="${view === n[0] ? 'on' : ''}" data-act="nav" data-v="${n[0]}" aria-label="${n[1]}">${icons[n[0]]}<span>${n[1]}</span></button>`).join('');
+  $('#nav').innerHTML = NAV.map(n => `<button class="${view === n[0] || (n[0] === 'more' && view === 'reg') ? 'on' : ''}" data-act="nav" data-v="${n[0]}" aria-label="${n[1]}">${icons[n[0]]}<span>${n[1]}</span></button>`).join('');
   const P = cur();
   $('#ptitle').textContent = P.name;
   const lb = $('#licb');
@@ -358,7 +371,7 @@ function render(){
   lb.textContent = lic.mode === 'active' ? 'Licence active' : lic.mode === 'trial' ? 'Essai · ' + Math.max(1, Math.ceil(lic.left / 3600000)) + ' h' : 'Verrouillé';
   $('#lock').hidden = lic.mode !== 'locked';
   if(lic.mode === 'locked') renderLock();
-  const V = { home: vHome, tasks: vTasksWrap, risks: vRisks, field: vTerrain, docs: vDocs, more: vMore }[view];
+  const V = { home: vHome, tasks: vTasksWrap, risks: vRisks, field: vTerrain, docs: vDocs, more: vMore, reg: vReg }[view];
   $('#main').innerHTML = V(P);
   if(view === 'tasks' && tview === 'gantt'){ const sc = $('.gscroll'); if(sc && !sc.dataset.done){ sc.scrollLeft = Math.max(0, R.stat * GX - 190); sc.dataset.done = 1; } }
   if(sheet) renderSheet(); else $('#sheet').hidden = true;
@@ -368,7 +381,7 @@ function render(){
 function ring(score){ const c = score >= 80 ? 'var(--good)' : score >= 60 ? 'var(--warn)' : 'var(--bad)', C = 2 * Math.PI * 44;
   return `<svg viewBox="0 0 100 100" class="ring"><circle cx="50" cy="50" r="44" fill="none" stroke="var(--line)" stroke-width="10"/><circle cx="50" cy="50" r="44" fill="none" stroke="${c}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${(C*score/100).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 50 50)"/><text x="50" y="56" text-anchor="middle" class="rn" style="fill:${c}">${score}</text></svg>`; }
 function kpi(l, v, sub, cls){ return `<div class="kpi"><span>${l}</span><b class="${cls || ''}">${v}</b><small>${sub || ''}</small></div>`; }
-const idxCls = v => v === null ? '' : v >= 0.97 ? 'g' : v >= 0.9 ? 'o' : 'r';
+const idxCls = v => { const q = par(cur()); return v === null ? '' : v >= q.sv ? 'g' : v >= q.so ? 'o' : 'r'; };
 function scurve(P){
   if(!R.n || R.BAC <= 0) return '<p class="muted">Saisissez un budget par tâche pour afficher la courbe en S.</p>';
   const W = 360, H = 170, L = 48, Rr = 10, T = 12, B = 24, mx = Math.max(R.BAC, R.EAC), tmax = R.curve[R.curve.length-1].t || 1;
@@ -397,6 +410,7 @@ function vHome(P){
    ${kpi('Coût final estimé', R.BAC ? fnum(R.EAC / 1e6, 1) + ' M' : '—', R.BAC ? 'budget ' + fnum(R.BAC / 1e6, 1) + ' M ' + esc(MONEY(P)) : 'aucun budget saisi')}
    ${kpi('Reste à dépenser', R.BAC ? fnum(R.ETC / 1e6, 1) + ' M' : '—', 'ETC · ' + esc(MONEY(P)))}
   </div>
+  ${domCard()}
   <section class="card"><h3>Courbe en S</h3>${scurve(P)}</section>
   <section class="card"><h3>Alertes automatiques <em>${A.alerts.length}</em></h3>${A.alerts.length ? A.alerts.map(a => `<div class="al ${a.lvl}"><i></i><p>${esc(a.txt)}</p></div>`).join('') : '<p class="muted">Aucune alerte. Le projet est conforme à vos seuils.</p>'}</section>
   <section class="card"><h3>Chemin critique à surveiller</h3>${crit.length ? crit.map(i => `<button class="row" data-act="edit" data-i="${i}"><b>${esc(P.tasks[i].name)}</b><span>${fdm(R.cal.day(R.Sf[i]))} → ${fdm(R.cal.day(Math.max(R.Sf[i], R.Ef[i] - (R.isMs[i] ? 0 : 1))))}</span></button>`).join('') : '<p class="muted">Aucune tâche critique en cours.</p>'}</section>`;
@@ -410,10 +424,11 @@ function vTasksWrap(P){
 }
 function vTasks(P){
   if(!R.n) return `<div class="empty"><h2>Aucune tâche</h2><p>Touchez le bouton + pour créer la première.</p></div><button class="fab" data-act="addTask" aria-label="Ajouter une tâche">+</button>`;
+  const W = wbsCodes(P);
   return `<div class="list">${P.tasks.map((t, i) => {
     const late = R.late[i] > 0, done = R.pct[i] >= 100;
     return `<button class="task ${R.crit[i] ? 'crit' : ''}" data-act="edit" data-i="${i}">
-      <div class="th"><span class="num">${i + 1}</span><b>${esc(t.name || 'Sans titre')}</b>${t.ms ? '<em class="tg">Jalon</em>' : ''}${R.crit[i] && !done ? '<em class="tg r">Critique</em>' : ''}${late ? '<em class="tg o">+' + R.late[i] + ' j</em>' : ''}${done ? '<em class="tg g">Terminé</em>' : ''}</div>
+      <div class="th"><span class="num">${esc(W[i])}</span><b>${esc(t.name || 'Sans titre')}</b>${t.ms ? '<em class="tg">Jalon</em>' : ''}${R.crit[i] && !done ? '<em class="tg r">Critique</em>' : ''}${late ? '<em class="tg o">+' + R.late[i] + ' j</em>' : ''}${done ? '<em class="tg g">Terminé</em>' : ''}</div>
       <div class="tm">${fdm(R.cal.day(R.S[i]))}${t.ms ? '' : ' → ' + fdm(R.cal.day(R.E[i] - 1)) + ' · ' + R.dur[i] + ' j'}${t.resp ? ' · ' + esc(t.resp) : ''}</div>
       ${t.ms ? '' : `<div class="pb"><i style="width:${R.pct[i]}%"></i></div>`}</button>`; }).join('')}</div>
     <button class="fab" data-act="addTask" aria-label="Ajouter une tâche">+</button>`;
@@ -443,18 +458,6 @@ function vGantt(P){
 }
 
 /* ---------- Risques ---------- */
-function vRisks(P){
-  const rs = P.risks || [];
-  const cell = (p, i) => { const c = rs.filter(r => r.status !== 'Clos' && +r.p === p && +r.i === i).length, s = p * i; return `<div class="hc l${s >= 15 ? 4 : s >= 10 ? 3 : s >= 5 ? 2 : 1}">${c || ''}</div>`; };
-  let m = ''; for(let p = 5; p >= 1; p--){ for(let i = 1; i <= 5; i++) m += cell(p, i); }
-  const emv = rs.filter(r => r.status !== 'Clos').reduce((a, r) => a + (+r.cost || 0) * (+r.p || 0) / 5, 0);
-  const sorted = rs.map((r, k) => ({ r, k, s: riskScore(r) })).sort((a, b) => b.s - a.s);
-  return `<section class="card"><h3>Matrice probabilité × impact</h3><div class="hm"><div class="yl">Probabilité</div><div class="hg">${m}</div></div><div class="xl">Impact</div>
-    <p class="muted" style="margin:8px 0 0">Réserve de contingence suggérée (valeur monétaire espérée) : <b>${fnum(emv/1e6,2)} M ${esc(MONEY(P))}</b></p></section>
-    <div class="list">${sorted.length ? sorted.map(({ r, k, s }) => `<button class="task rk" data-act="editRisk" data-i="${k}"><div class="th"><span class="num l${s>=15?4:s>=10?3:s>=5?2:1}">${s}</span><b>${esc(r.name)}</b>${r.status === 'Clos' ? '<em class="tg g">Clos</em>' : '<em class="tg ' + (s>=10?'r':'o') + '">' + riskLevel(s) + '</em>'}</div><div class="tm">P${r.p} × I${r.i}${r.owner ? ' · ' + esc(r.owner) : ''}${r.resp ? '' : ' · <span class="r">pas de réponse</span>'}</div></button>`).join('') : '<div class="empty"><h2>Aucun risque</h2><p>Identifiez ce qui peut mal tourner avant que cela n\'arrive.</p></div>'}</div>
-    <button class="fab" data-act="addRisk" aria-label="Ajouter un risque">+</button>`;
-}
-
 /* ---------- Plus ---------- */
 function reportText(P){
   const lines = [];
@@ -464,6 +467,7 @@ function reportText(P){
     'Avancement : ' + Math.round(R.progress * 100) + ' % · SPI ' + fnum(R.SPI) + ' · CPI ' + fnum(R.CPI),
     'Fin prévue : ' + fdate(R.cal.day(Math.max(0, R.PEf - 1))) + ' (plan : ' + fdate(R.cal.day(Math.max(0, R.PE - 1))) + ')');
   if(R.BAC) lines.push('Budget : ' + fmt(R.BAC) + ' ' + MONEY(P) + ' · Dépensé : ' + fmt(R.AC) + ' · Coût final estimé : ' + fmt(R.EAC) + ' · Écart final : ' + fmt(R.VAC));
+  modReport(P).forEach(l => lines.push(l));
   lines.push('', 'POINTS D\'ATTENTION');
   if(A.alerts.length) A.alerts.forEach(a => lines.push('- ' + a.txt)); else lines.push('- Aucun.');
   const next = R.order.filter(i => R.pct[i] < 100 && R.Sf[i] <= R.stat + 10).slice(0, 5);
@@ -475,6 +479,7 @@ function vMore(P){
   const lt = lic.mode === 'active' ? 'Licence active pour ' + MOIS[(lic.ym % 100) - 1] + ' ' + Math.floor(lic.ym / 100) : lic.mode === 'trial' ? 'Essai gratuit : il reste ' + Math.max(1, Math.ceil(lic.left / 3600000)) + ' h' : 'Essai terminé';
   return `<section class="card"><h3>Projet en cours</h3><div class="row2"><div><b>${esc(P.name)}</b><small>${S.projects.length} projet(s) dans cet appareil</small></div></div>
     <div class="btns"><button class="btn sm" data-act="settings">Réglages du projet</button><button class="btn sm ghost" data-act="projects">Changer / créer</button></div></section>
+   <section class="card"><h3>Dossier du projet</h3><p class="muted">Charte, parties prenantes, communications, ressources, RACI, contrats, exigences, qualité, problèmes, changements, clôture.</p><div class="btns"><button class="btn sm" data-act="regHub">Ouvrir le dossier</button></div></section>
    <section class="card"><h3>Rapport d'avancement</h3><pre class="rep">${esc(reportText(P))}</pre><div class="btns"><button class="btn sm" data-act="share">Partager</button><button class="btn sm ghost" data-act="copy">Copier</button></div></section>
    <section class="card"><h3>Licence</h3><p>${lt}</p><p class="muted">Identifiant de votre appareil : <b class="idb">${esc(L.id)}</b></p><div class="btns"><button class="btn sm" data-act="pay">Activer ou renouveler</button></div></section>
    <section class="card"><h3>Données</h3><p class="muted">Vos projets restent sur cet appareil. Faites une sauvegarde de temps en temps.</p><div class="btns"><button class="btn sm ghost" data-act="export">Sauvegarder</button><label class="btn sm ghost" for="imp">Restaurer</label><input type="file" id="imp" accept=".json,application/json" hidden></div></section>
@@ -710,9 +715,12 @@ function renderSheet(){
       ${field('f_dur', 'Durée (jours ouvrés)', t.dur, 'number', 'min="1" inputmode="numeric"')}</div>
       <div class="sub">Prédécesseurs <small>type (FS fin→début) et décalage en jours</small></div>
       ${prow(t.preds[0], 0)}${prow(t.preds[1], 1)}${prow(t.preds[2], 2)}
-      <div class="two">${field('f_pct', 'Avancement (%)', t.pct, 'number', 'min="0" max="100" inputmode="numeric"')}${field('f_resp', 'Responsable', t.resp)}</div>
+      <div class="two">${field('f_pct', 'Avancement (%)', t.pct, 'number', 'min="0" max="100" inputmode="numeric"')}<label class="fl" for="f_resp"><span>Responsable</span><input id="f_resp" list="reslist" value="${esc(t.resp)}" autocomplete="off"><datalist id="reslist">${resNames(P).map(n => `<option value="${esc(n)}">`).join('')}</datalist></label></div>
       <div class="two">${field('f_cost', 'Budget (' + esc(MONEY(P)) + ')', t.cost, 'number', 'min="0" inputmode="numeric"')}${field('f_ac', 'Coût réel à ce jour', t.ac, 'number', 'min="0" inputmode="numeric"')}</div>
       ${field('f_snet', 'Ne pas commencer avant (facultatif)', t.snet, 'date')}
+      <div class="sub">Structure et ressources <small>niveau WBS, affectation, budget calculé</small></div>
+      <div class="two"><label class="fl" for="f_lvl"><span>Niveau WBS (1-5)</span><select id="f_lvl">${[1,2,3,4,5].map(n => `<option ${(+t.lvl || 1) === n ? 'selected' : ''}>${n}</option>`).join('')}</select></label>${field('f_aff', 'Affectation (%)', t.aff == null ? 100 : t.aff, 'number', 'min="0" max="100" inputmode="numeric"')}</div>
+      <div class="two">${field('f_direct', 'Coûts directs hors RH', t.direct || 0, 'number', 'min="0" inputmode="numeric"')}<label class="fl" for="f_auto"><span>Budget</span><select id="f_auto"><option value="0" ${t.auto ? '' : 'selected'}>Saisi à la main</option><option value="1" ${t.auto ? 'selected' : ''}>Calculé : durée × taux du responsable + coûts directs</option></select></label></div>
       <div class="btns"><button class="btn" data-act="saveTask">Enregistrer</button>${sheet.isNew ? '' : '<button class="btn ghost danger" data-act="delTask">Supprimer</button>'}<button class="btn ghost" data-act="close">Annuler</button></div>`;
   } else if(sheet.k === 'risk'){
     const r = sheet.r, opt = (v, a) => [1,2,3,4,5].map(x => `<option ${x == a ? 'selected' : ''}>${x}</option>`).join('');
@@ -741,7 +749,7 @@ function renderSheet(){
       ${CFG.API ? '' : field('c_code', 'Code d\'activation du mois', '', 'text', 'inputmode="numeric" maxlength="6" autocomplete="off"')}
       <div class="btns">${CFG.API ? '<button class="btn" data-act="lockRefresh">J\'ai payé : actualiser</button>' : '<button class="btn" data-act="applyCode">Activer</button>'}<button class="btn ghost" data-act="close">Fermer</button></div>`;
   }
-  { const x = renderDocSheets(sh, P) || renderFieldSheets(sh, P) || renderAiSheets(sh, P); if(x) h = x; }
+  { const x = renderDocSheets(sh, P) || renderFieldSheets(sh, P) || renderAiSheets(sh, P) || renderModSheets(sh, P); if(x) h = x; }
   sh.innerHTML = '<div class="shb" data-act="close"></div><div class="shp" role="dialog" aria-modal="true">' + h + '</div>'; sh.hidden = false;
 }
 function renderLock(){
@@ -777,7 +785,7 @@ document.addEventListener('click', e => {
   else if(a === 'saveTask'){
     const t = sheet.t; t.name = val('f_name').trim() || 'Sans titre'; t.ms = val('f_ms') === '1'; t.dur = Math.max(1, +val('f_dur') || 1);
     t.preds = [0,1,2].map(n => ({ id: val('pp' + n), type: val('pt' + n), lag: Math.round(+val('pl' + n) || 0) })).filter(p => p.id);
-    t.pct = Math.min(100, Math.max(0, +val('f_pct') || 0)); if(t.ms) t.pct = t.pct >= 50 ? 100 : 0; t.resp = val('f_resp').trim();
+    t.pct = Math.min(100, Math.max(0, +val('f_pct') || 0)); if(t.ms) t.pct = t.pct >= 50 ? 100 : 0; t.resp = val('f_resp').trim(); t.lvl = +val('f_lvl') || 1; t.aff = Math.min(100, Math.max(0, val('f_aff') === '' ? 100 : +val('f_aff'))); t.direct = Math.max(0, +val('f_direct') || 0); t.auto = val('f_auto') === '1';
     t.cost = Math.max(0, +val('f_cost') || 0); t.ac = Math.max(0, +val('f_ac') || 0); t.snet = val('f_snet');
     if(sheet.isNew) P.tasks.push(t); else { const k = P.tasks.findIndex(x => x.id === t.id); P.tasks[k] = t; }
     save(); sheet = null; recompute(); render(); if(R.cyc.length) toast('Attention : boucle de dépendances'); else toast('Tâche enregistrée');
@@ -828,6 +836,396 @@ document.addEventListener('change', e => { if(e.target.id === 'imp'){ const f = 
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if(view === 'more') render(); });
 window.addEventListener('keydown', e => { if(e.key === 'Escape' && sheet){ sheet = null; render(); } });
 
+/* ================= DOSSIER DE PROJET : modules issus du classeur PILOTIA ================= */
+const LST = {
+  scat: ['Interne','Externe','Bailleur / Financeur','Autorité publique','Bénéficiaire','Fournisseur','Communauté'],
+  engage: ['Inconscient','Résistant','Neutre','Soutien','Meneur'],
+  freq: ['Quotidienne','Hebdomadaire','Bimensuelle','Mensuelle','Trimestrielle','Semestrielle','Annuelle'],
+  canal: ['Réunion','Courriel','Rapport écrit','Téléphone','Atelier','Plateforme collaborative','Courrier officiel'],
+  rtype: ['Humaine','Équipement','Matériel / Fournitures','Prestataire'],
+  contrat: ['Prix forfaitaire','Prix unitaire','Régie / Temps passé','Coût remboursable','Bon de commande','Lettre-commande'],
+  passation: ['Appel d\'offres ouvert','Appel d\'offres restreint','Demande de cotation','Gré à gré','Accord-cadre'],
+  cstat: ['En préparation','Signé','En cours','Suspendu','Achevé','Résilié','Clos'],
+  moscow: ['Indispensable (Must)','Important (Should)','Souhaitable (Could)','Reporté (Won\'t)'],
+  verif: ['Test','Inspection','Démonstration','Analyse','Revue documentaire'],
+  exstat: ['Proposée','Approuvée','En réalisation','Vérifiée','Acceptée','Rejetée','Différée'],
+  qtype: ['Contrôle','Inspection','Essai','Audit','Revue'],
+  qres: ['Conforme','Conforme avec réserves','Non conforme'],
+  grav: ['Mineure','Majeure','Critique'],
+  qstat: ['Ouverte','En cours','Levée','Close'],
+  raci: ['','R','A','C','I','A/R'],
+  pri: ['Critique','Haute','Moyenne','Basse'],
+  pbstat: ['Ouvert','En cours','Escaladé','Résolu','Clos'],
+  impact: ['Délai','Coût','Qualité','Périmètre','Ressources','Réputation'],
+  crcat: ['Périmètre','Délai','Coût','Qualité','Ressources','Risque'],
+  crstat: ['Soumise','En évaluation','Approuvée','Rejetée','Reportée','Implémentée'],
+  rcat: ['Technique','Externe','Organisationnel','Gestion de projet','Financier','Juridique / Réglementaire','Sécurité / Environnement'],
+  rtype2: ['Menace','Opportunité'],
+  rstrat: ['Éviter','Transférer','Atténuer','Accepter','Exploiter','Partager','Améliorer','Escalader'],
+  rstat: ['Ouvert','En traitement','Surveillé','Matérialisé','Clos'],
+  lecon: ['Succès','Difficulté','Recommandation'],
+  ka: ['Intégration','Périmètre','Délais','Coûts','Qualité','Ressources','Communications','Risques','Acquisitions','Parties prenantes'],
+  phase: ['Initiation','Planification','Exécution','Maîtrise','Clôture'],
+  approche: ['Prédictive (cascade)','Itérative','Incrémentale','Agile','Hybride']
+};
+const FREQJ = { Quotidienne: 1, Hebdomadaire: 7, Bimensuelle: 14, Mensuelle: 30, Trimestrielle: 91, Semestrielle: 182, Annuelle: 365 };
+const ENGN = { Inconscient: 1, Résistant: 2, Neutre: 3, Soutien: 4, Meneur: 5 };
+const PROB = [0, .1, .3, .5, .7, .9], PROBL = ['', 'Très improbable', 'Improbable', 'Possible', 'Probable', 'Quasi certain'];
+const IMPL = ['', 'Négligeable', 'Mineur', 'Modéré', 'Majeur', 'Critique'];
+const PAR0 = { wk: 5, hpd: 8, eac: 'cpi', reserve: .05, sv: .95, so: .85, tol: 5, derive: .15, avn: .3, pen: .0005, penMax: .1, rkM: 5, rkE: 10, rkC: 15, hv: 80, ho: 60, crDelay: 14, w: { del: 20, cou: 20, per: 10, qua: 10, ris: 15, pp: 10, acq: 5, res: 10 } };
+const par = P => Object.assign({}, PAR0, P.par || {}, { w: Object.assign({}, PAR0.w, (P.par || {}).w || {}) });
+const N0 = v => (v === '' || v == null || isNaN(+v)) ? 0 : +v, EM = v => v === '' || v == null;
+const D = iso => EM(iso) ? null : isoToDay(iso), SDAY = P => isoToDay(P.status || todayIso());
+const fdi = iso => iso ? fdate(isoToDay(iso)) : '—';
+const pad3 = n => String(n).padStart(3, '0');
+const aff = r => String(r || '').split(';').map(x => x.trim()).filter(Boolean);
+
+/* ---- tâches : WBS, ressources, budget calculé ---- */
+function wbsCodes(P){ const c = [0,0,0,0,0,0], out = []; P.tasks.forEach(t => { const l = Math.min(5, Math.max(1, +t.lvl || 1)); c[l]++; for(let k = l + 1; k <= 5; k++) c[k] = 0; out.push(c.slice(1, l + 1).map(x => x || 1).join('.')); }); return out; }
+function resNames(P){ return (P.res || []).map(r => r.name).filter(Boolean); }
+function effP(P){
+  const rs = P.res || [], p = par(P); if(!P.tasks.some(t => t.auto)) return P;
+  const Q = Object.assign({}, P); Q.tasks = P.tasks.map(t => { if(!t.auto) return t; const r = rs.find(x => x.name === t.resp), rate = r ? N0(r.rate) : 0, days = t.ms ? 0 : (+t.dur || 0);
+    return Object.assign({}, t, { cost: Math.round(days * p.hpd * rate * (N0(t.aff == null ? 100 : t.aff) / 100) + N0(t.direct)) }); }); return Q;
+}
+function resCalc(P){
+  const p = par(P), rs = P.res || []; const span = Math.max(R.PEf || 0, R.PE || 0);
+  return rs.map(r => { const ts = P.tasks.filter(t => t.resp === r.name && !t.ms), charge = ts.reduce((a, t) => a + (+t.dur || 0) * (N0(t.aff == null ? 100 : t.aff) / 100), 0), cap = (EM(r.avail) ? 100 : N0(r.avail)) / 100 * span, u = cap > 0 ? charge / cap : 0;
+    return { n: ts.length, charge, cap, u, st: charge === 0 ? 'Non affectée' : u > 1 ? 'Surcharge' : u >= .7 ? 'Optimale' : 'Sous-utilisée', cost: charge * p.hpd * N0(r.rate) }; });
+}
+
+/* ---- définitions des registres ---- */
+const MOD = {
+ stk: { t: 'Parties prenantes', key: 'stk', pre: 'PP', ico: 'Qui compte pour le projet',
+  f: [ {k:'name',l:'Partie prenante (nom / groupe)',t:'t'}, {k:'org',l:'Organisation / rôle',t:'t'}, {k:'cat',l:'Catégorie',t:'s',o:LST.scat}, {k:'needs',l:'Attentes, besoins, préoccupations',t:'a'},
+    {k:'pow',l:'Pouvoir / influence (1-5)',t:'s',o:[1,2,3,4,5],w:1}, {k:'int',l:'Intérêt (1-5)',t:'s',o:[1,2,3,4,5],w:1}, {k:'eng',l:'Engagement actuel',t:'s',o:LST.engage,w:1}, {k:'engT',l:'Engagement souhaité',t:'s',o:LST.engage,w:1},
+    {k:'freq',l:'Fréquence de communication',t:'s',o:LST.freq,w:1}, {k:'canal',l:'Canal',t:'s',o:LST.canal,w:1}, {k:'owner',l:'Responsable de la relation',t:'t',w:1}, {k:'last',l:'Dernier contact',t:'d',w:1}, {k:'notes',l:'Notes',t:'a'} ],
+  auto(r, P){ const p = +r.pow, i = +r.int, sd = SDAY(P), q = (p && i) ? (p >= 3 ? (i >= 3 ? 'Gérer de près' : 'Garder satisfait') : (i >= 3 ? 'Tenir informé' : 'Surveiller')) : '';
+    const gap = (r.eng && r.engT) ? ENGN[r.engT] - ENGN[r.eng] : null, pr = (p && i) ? (p * i >= 15 ? 'Prioritaire' : p * i >= 8 ? 'Importante' : 'Standard') : '';
+    const S = { 'Gérer de près': 'co-construire, associer aux décisions, points bilatéraux réguliers', 'Garder satisfait': 'consulter avant les décisions clés, synthèses courtes et ciblées', 'Tenir informé': 'informer régulièrement, recueillir les retours, s\'appuyer comme relais', 'Surveiller': 'suivi minimal, information générale' };
+    const nx = (r.name && r.freq) ? (r.last ? D(r.last) + (FREQJ[r.freq] || 0) : D(P.start)) : null, cs = nx == null ? '' : nx < sd ? 'En retard' : nx <= sd + 7 ? 'À échéance ≤ 7 j' : 'Planifié';
+    const al = (gap >= 2 && p >= 3 ? 'Écart d\'engagement critique ; ' : '') + (cs === 'En retard' ? 'Contact en retard ; ' : '') + ((!p || !i) ? 'Évaluation incomplète ; ' : '');
+    return { quad: q, gap, prio: pr, strat: q ? (gap >= 2 ? 'Plan d\'engagement renforcé : ' : '') + S[q] : '', next: nx, cs, al }; },
+  show: (r, a) => [['Quadrant', a.quad || '—'], ['Priorité', a.prio || '—'], ['Écart d\'engagement', a.gap == null ? '—' : a.gap], ['Stratégie recommandée', a.strat || '—'], ['Prochain contact', a.next ? fdate(a.next) : '—'], ['Statut du contact', a.cs || '—']],
+  card: (r, a) => ({ t: r.name, s: [r.org, a.quad].filter(Boolean).join(' · '), g: [a.prio && [a.prio, a.prio === 'Prioritaire' ? 'o' : ''], a.cs === 'En retard' && ['Contact en retard', 'r']].filter(Boolean) }),
+  kp(rows, P){ const A = rows.map(r => MOD.stk.auto(r, P)), n = rows.filter(r => r.name).length, gp = A.filter(a => a.gap != null);
+    return [['Évaluées', n], ['Gérer de près', A.filter(a => a.quad === 'Gérer de près').length], ['Clés en écart ≥ 2', rows.filter((r, i) => A[i].gap >= 2 && +r.pow >= 3).length, '', rows.some((r, i) => A[i].gap >= 2 && +r.pow >= 3) ? 'r' : 'g'], ['Contacts en retard', A.filter(a => a.cs === 'En retard').length], ['Écart moyen', gp.length ? fnum(gp.reduce((s, a) => s + a.gap, 0) / gp.length, 1) : '0,0']]; }
+ },
+ com: { t: 'Communications', key: 'com', pre: 'CM', ico: 'Qui reçoit quoi, quand',
+  f: [ {k:'name',l:'Communication / réunion / rapport',t:'t'}, {k:'obj',l:'Objectif',t:'a'}, {k:'dest',l:'Destinataires',t:'t'}, {k:'freq',l:'Fréquence',t:'s',o:LST.freq,w:1}, {k:'canal',l:'Canal',t:'s',o:LST.canal,w:1}, {k:'emit',l:'Émetteur',t:'t',w:1}, {k:'last',l:'Dernier envoi / tenue',t:'d',w:1} ],
+  auto(r, P){ const sd = SDAY(P), nx = (r.name && r.freq) ? (r.last ? D(r.last) + (FREQJ[r.freq] || 0) : D(P.start)) : null, st = nx == null ? '' : nx < sd ? 'En retard' : nx <= sd + 7 ? 'À échéance ≤ 7 j' : 'Planifiée'; return { next: nx, st, late: st === 'En retard' ? sd - nx : '', al: st === 'En retard' ? 'En retard de ' + (sd - nx) + ' j ; ' : '' }; },
+  show: (r, a) => [['Prochaine échéance', a.next ? fdate(a.next) : '—'], ['Statut', a.st || '—'], ['Retard (jours)', a.late === '' ? '—' : a.late]],
+  card: (r, a) => ({ t: r.name, s: [r.freq, r.canal, r.dest].filter(Boolean).join(' · '), g: [a.st && [a.st, a.st === 'En retard' ? 'r' : a.st.startsWith('À') ? 'o' : '']].filter(Boolean) }),
+  kp(rows, P){ const A = rows.map(r => MOD.com.auto(r, P)); return [['Planifiées', rows.filter(r => r.name).length], ['En retard', A.filter(a => a.st === 'En retard').length, '', A.some(a => a.st === 'En retard') ? 'r' : 'g'], ['Échéance ≤ 7 j', A.filter(a => a.st && a.st.startsWith('À')).length]]; },
+  tpl: [ ['Rapport d\'avancement du projet','Informer le sponsor et l\'équipe de l\'état d\'avancement','Sponsor, équipe projet','Hebdomadaire','Courriel'], ['Réunion de coordination de l\'équipe','Synchroniser les travaux, lever les blocages','Équipe projet','Hebdomadaire','Réunion'], ['Comité de pilotage (COPIL)','Décisions, arbitrages, validation des jalons','Sponsor, parties prenantes clés','Mensuelle','Réunion'], ['Revue des risques et des problèmes','Réévaluer les risques, suivre les actions','Chef de projet, responsables de risques','Mensuelle','Réunion'], ['Rapport financier au bailleur / financeur','Rendre compte de l\'utilisation des fonds','Bailleur / financeur','Trimestrielle','Rapport écrit'], ['Information des bénéficiaires et de la communauté','Maintenir l\'adhésion et recueillir les retours','Bénéficiaires, communauté','Trimestrielle','Atelier'] ]
+ },
+ res: { t: 'Ressources', key: 'res', pre: 'R', ico: 'Équipe, charge et coûts',
+  f: [ {k:'name',l:'Nom / ressource',t:'t'}, {k:'role',l:'Rôle / fonction',t:'t'}, {k:'type',l:'Type de ressource',t:'s',o:LST.rtype,w:1}, {k:'rate',l:'Taux horaire',t:'n',w:1}, {k:'avail',l:'Disponibilité (%)',t:'n',w:1}, {k:'contact',l:'Contact (courriel / tél.)',t:'t',w:1} ],
+  auto(r, P){ const i = (P.res || []).indexOf(r), c = resCalc(P)[i] || { n: 0, charge: 0, cap: 0, u: 0, st: '', cost: 0 }; return { n: c.n, charge: c.charge, cap: c.cap, u: c.u, st: c.st, cost: c.cost, al: c.st === 'Surcharge' ? 'Surcharge ; ' : '' }; },
+  show: (r, a, P) => [['Nombre de tâches', a.n], ['Charge planifiée', fnum(a.charge, 1) + ' j.-pers.'], ['Capacité', fnum(a.cap, 0) + ' jours'], ['Taux d\'utilisation', Math.round(a.u * 100) + ' %'], ['Statut de charge', a.st], ['Coût RH planifié', fmt(a.cost) + ' ' + MONEY(P)]],
+  card: (r, a) => ({ t: r.name, s: [r.role, r.type, a.n + ' tâche(s)', Math.round(a.u * 100) + ' %'].filter(Boolean).join(' · '), g: [a.st && [a.st, a.st === 'Surcharge' ? 'r' : a.st === 'Optimale' ? 'g' : '']].filter(Boolean) }),
+  kp(rows, P){ const c = resCalc(P); return [['Ressources', rows.filter(r => r.name).length], ['Surcharges', c.filter(x => x.st === 'Surcharge').length, '', c.some(x => x.st === 'Surcharge') ? 'r' : 'g'], ['Coût RH planifié', fnum(c.reduce((s, x) => s + x.cost, 0) / 1e6, 1) + ' M']]; }
+ },
+ acq: { t: 'Acquisitions et contrats', key: 'acq', pre: 'AC', ico: 'Marchés, avenants, paiements, pénalités',
+  f: [ {k:'ref',l:'Référence du contrat',t:'t',w:1}, {k:'obj',l:'Objet du contrat / marché',t:'t'}, {k:'vendor',l:'Titulaire / fournisseur',t:'t'}, {k:'type',l:'Type de contrat',t:'s',o:LST.contrat,w:1}, {k:'mode',l:'Mode de passation',t:'s',o:LST.passation,w:1},
+    {k:'sign',l:'Date de signature',t:'d',w:1}, {k:'os',l:'Date de l\'OS de démarrage',t:'d',w:1}, {k:'delay',l:'Délai contractuel (jours calendaires)',t:'n',w:1}, {k:'ext',l:'Prolongation (jours)',t:'n',w:1}, {k:'amt',l:'Montant initial TTC',t:'n',w:1}, {k:'avn',l:'Avenants cumulés',t:'n',w:1},
+    {k:'billed',l:'Décomptes / factures cumulés',t:'n',w:1}, {k:'paid',l:'Montant payé cumulé',t:'n',w:1}, {k:'phys',l:'Avancement physique (%)',t:'n',w:1}, {k:'real',l:'Date de réception / achèvement réel',t:'d',w:1}, {k:'status',l:'Statut du contrat',t:'s',o:LST.cstat}, {k:'task',l:'Tâche liée',t:'T'} ],
+  auto(r, P){ const p = par(P), sd = SDAY(P), due = (r.os && !EM(r.delay)) ? D(r.os) + N0(r.delay) + N0(r.ext) : null, rev = N0(r.amt) + N0(r.avn), avr = N0(r.amt) ? N0(r.avn) / r.amt : null, pp = rev ? N0(r.paid) / rev : null, ph = N0(r.phys);
+    const done = r.status === 'Achevé' || r.status === 'Clos' || ph >= 100, late = due == null ? null : r.real ? Math.max(0, D(r.real) - due) : done ? 0 : Math.max(0, sd - due), pen = late == null ? null : Math.min(p.penMax * N0(r.amt), late * p.pen * N0(r.amt));
+    const al = (avr != null && avr > p.avn ? 'Avenants > plafond ; ' : '') + (N0(late) > 0 ? 'Retard ; ' : '') + (pp != null && pp * 100 > ph + 10 ? 'Paiement > avancement ; ' : '') + (due != null && due >= sd && due - sd <= 30 && ph < 80 && !done ? 'Échéance ≤ 30 j, avancement < 80 % ; ' : '');
+    return { due, rev, avr, solde: rev - N0(r.paid), pp, late, pen, al }; },
+  show: (r, a, P) => [['Échéance contractuelle', a.due ? fdate(a.due) : '—'], ['Montant révisé', fmt(a.rev) + ' ' + MONEY(P)], ['Taux d\'avenants', a.avr == null ? '—' : Math.round(a.avr * 1000) / 10 + ' %'], ['Solde à payer', fmt(a.solde) + ' ' + MONEY(P)], ['% payé', a.pp == null ? '—' : Math.round(a.pp * 100) + ' %'], ['Retard', a.late == null ? '—' : a.late + ' j'], ['Pénalité de retard', a.pen == null ? '—' : fmt(a.pen) + ' ' + MONEY(P)]],
+  card: (r, a, P) => ({ t: r.obj, s: [r.ref, r.vendor, fmt(a.rev) + ' ' + MONEY(P)].filter(Boolean).join(' · '), g: [r.status && [r.status, ''], N0(a.late) > 0 && ['+' + a.late + ' j', 'r']].filter(Boolean) }),
+  kp(rows, P){ const A = rows.map(r => MOD.acq.auto(r, P)), ok = rows.filter(r => r.obj); return [['Contrats', ok.length], ['Montant révisé', fnum(A.reduce((s, a, i) => s + (rows[i].obj ? a.rev : 0), 0) / 1e6, 1) + ' M'], ['Payé', fnum(rows.reduce((s, r) => s + N0(r.paid), 0) / 1e6, 1) + ' M'], ['En alerte', rows.filter((r, i) => r.obj && A[i].al).length, '', A.some((a, i) => rows[i].obj && a.al) ? 'o' : 'g'], ['En retard', A.filter(a => N0(a.late) > 0).length], ['Pénalités', fmt(A.reduce((s, a) => s + N0(a.pen), 0))]]; }
+ },
+ req: { t: 'Exigences', key: 'req', pre: 'EX', ico: 'Besoins, critères d\'acceptation, traçabilité',
+  f: [ {k:'name',l:'Exigence (besoin à satisfaire)',t:'a'}, {k:'src',l:'Source / partie prenante',t:'t'}, {k:'pri',l:'Priorité (MoSCoW)',t:'s',o:LST.moscow,w:1}, {k:'task',l:'Tâche / livrable lié',t:'T',w:1}, {k:'crit',l:'Critère d\'acceptation (mesurable)',t:'a'}, {k:'meth',l:'Méthode de vérification',t:'s',o:LST.verif,w:1}, {k:'status',l:'Statut',t:'s',o:LST.exstat,w:1}, {k:'vdate',l:'Date de vérification',t:'d'} ],
+  auto(r, P){ const t = P.tasks.find(x => x.id === r.task); return { tname: r.task ? (t ? t.name : '⚠ tâche introuvable') : '—', al: (EM(r.crit) && r.status !== 'Rejetée' && r.status !== 'Différée' ? 'Critère d\'acceptation manquant ; ' : '') + (String(r.pri || '').startsWith('Ind') && (!r.status || r.status === 'Proposée') ? 'Exigence indispensable non approuvée ; ' : '') + (!r.task ? 'Non reliée au planning ; ' : '') }; },
+  show: (r, a) => [['Tâche liée', a.tname]],
+  card: (r, a) => ({ t: r.name, s: [r.pri, r.status, a.tname !== '—' ? a.tname : ''].filter(Boolean).join(' · '), g: [] }),
+  kp(rows, P){ const A = rows.map(r => MOD.req.auto(r, P)), n = rows.filter(r => r.name).length, v = rows.filter(r => r.status === 'Vérifiée' || r.status === 'Acceptée').length; return [['Exigences', n], ['Vérifiées / acceptées', v], ['Taux de vérification', n ? Math.round(v / n * 100) + ' %' : '0 %'], ['En alerte', rows.filter((r, i) => r.name && A[i].al).length, '', A.some((a, i) => rows[i].name && a.al) ? 'o' : 'g']]; }
+ },
+ qlt: { t: 'Qualité et non-conformités', key: 'qlt', pre: 'QC', ico: 'Contrôles, écarts, actions correctives',
+  f: [ {k:'date',l:'Date du contrôle',t:'d',w:1}, {k:'task',l:'Tâche / livrable',t:'T',w:1}, {k:'type',l:'Type de contrôle',t:'s',o:LST.qtype,w:1}, {k:'result',l:'Résultat',t:'s',o:LST.qres,w:1}, {k:'obs',l:'Observation / écart constaté',t:'a'}, {k:'grav',l:'Gravité',t:'s',o:LST.grav,w:1}, {k:'status',l:'Statut de l\'écart',t:'s',o:LST.qstat,w:1}, {k:'action',l:'Action corrective',t:'a'}, {k:'owner',l:'Responsable',t:'t',w:1}, {k:'due',l:'Échéance',t:'d',w:1}, {k:'lifted',l:'Date de levée',t:'d'} ],
+  auto(r, P){ const sd = SDAY(P), nc = r.result && r.result !== 'Conforme', open = nc && r.status !== 'Levée' && r.status !== 'Close', late = (nc && open && r.due) ? Math.max(0, sd - D(r.due)) : '';
+    return { delai: (r.lifted && r.date) ? D(r.lifted) - D(r.date) : '', late, open, al: open ? (r.grav === 'Critique' ? 'NON-CONFORMITÉ CRITIQUE OUVERTE' : N0(late) > 0 ? 'Action corrective en retard' : 'Écart à lever') : '' }; },
+  show: (r, a) => [['Délai de levée', a.delai === '' ? '—' : a.delai + ' j'], ['Retard', a.late === '' ? '—' : a.late + ' j']],
+  card: (r, a) => ({ t: r.obs || r.type || 'Contrôle', s: [fdi(r.date), r.type, r.result].filter(Boolean).join(' · '), g: [r.result && [r.result, r.result === 'Conforme' ? 'g' : r.result === 'Non conforme' ? 'r' : 'o']].filter(Boolean) }),
+  kp(rows, P){ const A = rows.map(r => MOD.qlt.auto(r, P)), rr = rows.filter(r => r.result), nc = rr.filter(r => r.result !== 'Conforme'), lev = nc.filter(r => r.status === 'Levée' || r.status === 'Close').length;
+    return [['Contrôles', rr.length], ['Taux de conformité', rr.length ? Math.round(rr.filter(r => r.result === 'Conforme').length / rr.length * 100) + ' %' : '100 %'], ['Écarts ouverts', A.filter(a => a.open).length], ['Critiques ouverts', rows.filter((r, i) => A[i].open && r.grav === 'Critique').length, '', rows.some((r, i) => A[i].open && r.grav === 'Critique') ? 'r' : 'g'], ['Taux de levée', nc.length ? Math.round(lev / nc.length * 100) + ' %' : '100 %']]; }
+ },
+ iss: { t: 'Problèmes', key: 'iss', pre: 'P', ico: 'Journal des problèmes',
+  f: [ {k:'date',l:'Date de signalement',t:'d',w:1}, {k:'impact',l:'Impact principal sur',t:'s',o:LST.impact,w:1}, {k:'desc',l:'Description du problème (fait avéré)',t:'a'}, {k:'prio',l:'Priorité',t:'s',o:LST.pri,w:1}, {k:'status',l:'Statut',t:'s',o:LST.pbstat,w:1}, {k:'owner',l:'Responsable',t:'t',w:1}, {k:'due',l:'Échéance de résolution',t:'d',w:1}, {k:'resolved',l:'Date de résolution',t:'d'}, {k:'action',l:'Action de résolution / décision',t:'a'} ],
+  auto(r, P){ const sd = SDAY(P), op = r.status !== 'Résolu' && r.status !== 'Clos', age = r.date ? (r.resolved ? D(r.resolved) : sd) - D(r.date) : '', late = (op && r.due) ? Math.max(0, sd - D(r.due)) : '';
+    const al = !op ? '' : (N0(late) > 0 && r.prio === 'Critique') ? 'CRITIQUE EN RETARD' : N0(late) > 0 ? 'En retard de ' + late + ' j' : (r.prio === 'Critique' && (!r.status || r.status === 'Ouvert')) ? 'Critique non pris en charge' : !r.owner ? 'Sans responsable' : ''; return { age, late, op, al }; },
+  show: (r, a) => [['Âge', a.age === '' ? '—' : a.age + ' j'], ['Retard', a.late === '' ? '—' : a.late + ' j']],
+  card: (r, a) => ({ t: r.desc, s: [fdi(r.date), r.impact, r.owner].filter(Boolean).join(' · '), g: [r.prio && [r.prio, r.prio === 'Critique' ? 'r' : r.prio === 'Haute' ? 'o' : ''], r.status && [r.status, a.op ? '' : 'g']].filter(Boolean) }),
+  kp(rows, P){ const A = rows.map(r => MOD.iss.auto(r, P)), ag = A.filter(a => a.age !== ''); return [['Problèmes', rows.filter(r => r.desc).length], ['Ouverts', rows.filter((r, i) => r.desc && A[i].op).length], ['Critiques ouverts', rows.filter((r, i) => A[i].op && r.prio === 'Critique').length, '', rows.some((r, i) => A[i].op && r.prio === 'Critique') ? 'r' : 'g'], ['En retard', A.filter(a => N0(a.late) > 0).length], ['Âge moyen', ag.length ? fnum(ag.reduce((s, a) => s + a.age, 0) / ag.length, 0) + ' j' : '—']]; }
+ },
+ chg: { t: 'Demandes de changement', key: 'chg', pre: 'CR', ico: 'Maîtrise des changements (CCB)',
+  f: [ {k:'date',l:'Date de soumission',t:'d',w:1}, {k:'req',l:'Demandeur',t:'t',w:1}, {k:'desc',l:'Description du changement demandé',t:'a'}, {k:'just',l:'Justification',t:'a'}, {k:'cat',l:'Catégorie',t:'s',o:LST.crcat,w:1}, {k:'prio',l:'Priorité',t:'s',o:LST.pri,w:1}, {k:'cost',l:'Impact coût (+/−)',t:'n',w:1}, {k:'days',l:'Impact délai (jours, +/−)',t:'n',w:1}, {k:'imp',l:'Impact qualité / risques / ressources',t:'a'}, {k:'status',l:'Statut',t:'s',o:LST.crstat,w:1}, {k:'dec',l:'Date de décision',t:'d',w:1}, {k:'ccb',l:'Décideur (CCB)',t:'t'} ],
+  auto(r, P){ const p = par(P), sd = SDAY(P), ap = r.status === 'Approuvée' || r.status === 'Implémentée', del = r.date ? (r.dec ? D(r.dec) : sd) - D(r.date) : '', bac = R.BAC || 0, pend = r.status === 'Soumise' || r.status === 'En évaluation';
+    const al = (pend && N0(del) > p.crDelay) ? 'Décision en retard (' + del + ' j)' : r.status === 'Approuvée' ? (bac && Math.abs(N0(r.cost)) / bac > .05 ? 'Impact > 5 % du BAC : intégrer au plan et re-figer la référence' : 'Approuvée : à intégrer au plan et à la référence') : '';
+    return { del, ok: ap ? N0(r.cost) : 0, okd: ap ? N0(r.days) : 0, pb: bac ? (ap ? N0(r.cost) : 0) / bac : null, pend, ap, al }; },
+  show: (r, a) => [['Délai de traitement', a.del === '' ? '—' : a.del + ' j'], ['Coût approuvé', fmt(a.ok)], ['Délai approuvé', a.okd + ' j'], ['% du BAC', a.pb == null ? '—' : Math.round(a.pb * 1000) / 10 + ' %']],
+  card: (r, a, P) => ({ t: r.desc, s: [fdi(r.date), r.req, N0(r.cost) ? (N0(r.cost) > 0 ? '+' : '') + fmt(r.cost) + ' ' + MONEY(P) : ''].filter(Boolean).join(' · '), g: [r.status && [r.status, a.ap ? 'g' : a.pend ? 'o' : '']].filter(Boolean) }),
+  kp(rows, P){ const A = rows.map(r => MOD.chg.auto(r, P)), bac = R.BAC || 0, c = A.reduce((s, a) => s + a.ok, 0), pl = par(P); return [['Demandes', rows.filter(r => r.desc).length], ['En attente', A.filter(a => a.pend).length], ['Approuvées / mises en œuvre', A.filter(a => a.ap).length], ['Impact coût approuvé', fmt(c)], ['Impact délai (j)', A.reduce((s, a) => s + a.okd, 0)], ['Dérive du périmètre', bac ? Math.round(c / bac * 1000) / 10 + ' %' : '—', 'plafond ' + Math.round(pl.derive * 100) + ' %', bac && Math.abs(c) / bac > pl.derive ? 'r' : 'g']]; }
+ },
+ rsk: { t: 'Risques', key: 'risks', pre: 'RK', ico: 'Registre des risques',
+  f: [ {k:'date',l:'Date d\'identification',t:'d',w:1}, {k:'type',l:'Type',t:'s',o:LST.rtype2,w:1}, {k:'name',l:'Description du risque (cause → événement → conséquence)',t:'a'}, {k:'cat',l:'Catégorie (RBS)',t:'s',o:LST.rcat,w:1}, {k:'task',l:'Tâche liée',t:'T',w:1}, {k:'owner',l:'Propriétaire du risque',t:'t'},
+    {k:'p',l:'Probabilité (1-5)',t:'s',o:[[1,'1 · Très improbable'],[2,'2 · Improbable'],[3,'3 · Possible'],[4,'4 · Probable'],[5,'5 · Quasi certain']],w:1}, {k:'ic',l:'Impact coût (1-5)',t:'s',o:[1,2,3,4,5],w:1}, {k:'id',l:'Impact délai (1-5)',t:'s',o:[1,2,3,4,5],w:1}, {k:'iq',l:'Impact qualité / périmètre (1-5)',t:'s',o:[1,2,3,4,5],w:1}, {k:'cost',l:'Exposition financière si le risque survient',t:'n'},
+    {k:'strat',l:'Stratégie de réponse',t:'s',o:LST.rstrat,w:1}, {k:'status',l:'Statut',t:'s',o:LST.rstat,w:1}, {k:'resp',l:'Plan d\'action de réponse',t:'a'}, {k:'aowner',l:'Responsable de l\'action',t:'t',w:1}, {k:'adue',l:'Échéance de l\'action',t:'d',w:1}, {k:'rp',l:'Proba. résiduelle (1-5)',t:'s',o:[1,2,3,4,5],w:1}, {k:'ri',l:'Impact résiduel (1-5)',t:'s',o:[1,2,3,4,5],w:1}, {k:'review',l:'Dernière revue',t:'d'} ],
+  post(r){ r.i = Math.max(N0(r.ic), N0(r.id), N0(r.iq), 1); r.p = +r.p || 3; if(!r.status) r.status = 'Ouvert'; if(!r.type) r.type = 'Menace'; },
+  auto(r, P){ const p = par(P), sd = SDAY(P), ic = r.ic || r.i, id = r.id || r.i, iq = r.iq || r.i, imax = Math.max(N0(ic), N0(id), N0(iq)) || N0(r.i), sc = N0(r.p) * imax, act = r.name && r.status !== 'Clos' && r.status !== 'Matérialisé', sg = r.type === 'Opportunité' ? -1 : 1,
+    vme = act ? sg * (PROB[+r.p] || 0) * N0(r.cost) : 0, res = (r.rp && r.ri) ? r.rp * r.ri : null;
+    const lvl = sc >= p.rkC ? 'Critique' : sc >= p.rkE ? 'Élevé' : sc >= p.rkM ? 'Modéré' : 'Faible';
+    const al = !act ? '' : (sc >= p.rkC && !r.strat ? 'Critique sans stratégie ; ' : '') + (!r.owner ? 'Sans propriétaire ; ' : '') + (r.adue && D(r.adue) < sd ? 'Action en retard ; ' : '') + (r.review && sd - D(r.review) > 30 ? 'Revue > 30 j ; ' : '') + (!r.p || !imax ? 'Évaluation incomplète ; ' : '');
+    return { imax, sc, lvl, vme, res, act, al, thr: r.type !== 'Opportunité' }; },
+  show: (r, a, P) => [['Impact maximal', a.imax], ['Score P × I', a.sc], ['Niveau', a.lvl], ['VME (valeur monétaire attendue)', fmt(a.vme) + ' ' + MONEY(P)], ['Score résiduel', a.res == null ? '—' : a.res]],
+  card: (r, a) => ({ t: r.name, s: [r.cat, r.owner, r.type === 'Opportunité' ? 'Opportunité' : ''].filter(Boolean).join(' · '), g: [r.status === 'Clos' ? ['Clos', 'g'] : [a.lvl + ' · ' + a.sc, a.sc >= par(cur()).rkE ? 'r' : a.sc >= par(cur()).rkM ? 'o' : ''], r.status === 'Matérialisé' && ['Matérialisé', 'r']].filter(Boolean) })
+ },
+ ben: { t: 'Bénéfices attendus', key: 'ben', pre: 'B', ico: 'Réalisation des bénéfices',
+  f: [ {k:'name',l:'Bénéfice attendu',t:'t'}, {k:'ref',l:'Valeur de référence',t:'n',w:1}, {k:'tgt',l:'Cible',t:'n',w:1}, {k:'real',l:'Valeur réalisée',t:'n',w:1}, {k:'resp',l:'Responsable',t:'t',w:1}, {k:'ind',l:'Indicateur de mesure / commentaire',t:'a'} ],
+  auto(r){ const pc = (EM(r.tgt) || EM(r.real) || N0(r.tgt) === N0(r.ref)) ? null : (N0(r.real) - N0(r.ref)) / (N0(r.tgt) - N0(r.ref)); return { pc, al: '' }; },
+  show: (r, a) => [['% de la cible', a.pc == null ? '—' : Math.round(a.pc * 100) + ' %']],
+  card: (r, a) => ({ t: r.name, s: [r.resp, r.ind].filter(Boolean).join(' · '), g: [a.pc != null && [Math.round(a.pc * 100) + ' %', a.pc >= 1 ? 'g' : 'o']].filter(Boolean) })
+ },
+ les: { t: 'Leçons apprises', key: 'les', pre: 'L', ico: 'Enseignements pour les projets futurs',
+  f: [ {k:'desc',l:'Description (ce qui s\'est passé)',t:'a'}, {k:'date',l:'Date',t:'d',w:1}, {k:'dom',l:'Domaine',t:'s',o:LST.ka,w:1}, {k:'cat',l:'Catégorie',t:'s',o:LST.lecon,w:1}, {k:'author',l:'Auteur',t:'t',w:1}, {k:'cause',l:'Cause racine / recommandation pour l\'avenir',t:'a'} ],
+  auto(){ return { al: '' }; }, show: () => [],
+  card: r => ({ t: r.desc, s: [r.dom, fdi(r.date), r.author].filter(Boolean).join(' · '), g: [r.cat && [r.cat, r.cat === 'Succès' ? 'g' : r.cat === 'Difficulté' ? 'o' : '']].filter(Boolean) })
+ }
+};
+const CLO = ['Livrables acceptés formellement par le client / sponsor','Critères d\'acceptation vérifiés (exigences : statut Acceptée)','Réception provisoire prononcée','Réserves et non-conformités levées','Réception définitive prononcée','Contrats clos, factures et paiements soldés','Garanties et cautionnements libérés (le cas échéant)','Pénalités éventuelles appliquées et notifiées','Documentation technique et dossier d\'exécution remis / archivés','Ressources et équipements libérés ou réaffectés','Registres des risques, problèmes et changements clos','Clôture financière : budget consommé vs approuvé arrêté','Rapport final de projet rédigé et diffusé','Leçons apprises capitalisées','Bénéfices transférés à l\'exploitation / aux utilisateurs','Communication de clôture adressée aux parties prenantes','Évaluation de la performance de l\'équipe réalisée','Transfert formel au responsable d\'exploitation'];
+const rowsOf = (P, m) => (P[MOD[m].key] = P[MOD[m].key] || []);
+const idOf = (m, i) => MOD[m].pre + '-' + pad3(i + 1);
+const alTags = a => aff(a.al).map(x => [x, 'r']);
+
+/* ---- santé par domaine (formules du classeur) ---- */
+const sc3 = (x, v, o) => x >= v ? 100 : x >= o ? 60 + 40 * (x - o) / Math.max(.0001, v - o) : Math.max(0, 60 * x / Math.max(.0001, o));
+function healthPlus(P, Rr, Aa){
+  const p = par(P), sd = SDAY(P); RK.m = p.rkM; RK.e = p.rkE; RK.c = p.rkC;
+  const dom = [], add = (key, lbl, sc, has, info) => dom.push({ key, lbl, sc: Math.round(Math.max(0, Math.min(100, sc))), has, info, w: p.w[key] || 0 });
+  const bac = Rr.BAC || 0, ecart = Rr.n ? Rr.PEf - (P.base ? P.base.pe : Rr.PE) : 0, pd = Math.max(1, Rr.PE || 1);
+  let sd1 = [], s1 = Rr.SPI != null ? sc3(Rr.SPI, p.sv, p.so) : null, s2 = Rr.n ? Math.max(0, 100 - Math.max(0, ecart) / pd * 400) : null; sd1 = [s1, s2].filter(x => x != null);
+  add('del', 'Délais', sd1.length ? sd1.reduce((a, b) => a + b, 0) / sd1.length : 100, Rr.n > 0, 'SPI ' + fnum(Rr.SPI) + ' · écart de fin ' + ecart + ' j');
+  let cs = [], marge = +P.envelope > 0 ? P.envelope - Rr.EAC : null;
+  if(Rr.CPI != null) cs.push(sc3(Rr.CPI, p.sv, p.so)); if(bac) cs.push(sc3(Math.min(1.5, bac / Math.max(1, Rr.EAC)), p.sv, p.so));
+  let cscore = cs.length ? cs.reduce((a, b) => a + b, 0) / cs.length : 100; if(marge != null && marge < 0) cscore = Math.min(50, cscore);
+  add('cou', 'Coûts', cscore, bac > 0, 'CPI ' + fnum(Rr.CPI) + (marge != null ? ' · marge sur enveloppe ' + fmt(marge) : ''));
+  const chg = (P.chg || []).filter(r => r.desc), cmA = chg.map(r => MOD.chg.auto(r, P)), der = bac ? cmA.reduce((s, a) => s + a.ok, 0) / bac : 0;
+  add('per', 'Périmètre', 100 * (1 - Math.abs(der) / Math.max(.0001, p.derive)), chg.length > 0, 'dérive ' + Math.round(der * 1000) / 10 + ' % du budget');
+  const ql = (P.qlt || []).filter(r => r.result), nc = ql.filter(r => r.result !== 'Conforme'), conf = ql.length ? ql.filter(r => r.result === 'Conforme').length / ql.length : 1, lev = nc.length ? nc.filter(r => r.status === 'Levée' || r.status === 'Close').length / nc.length : 1, ncc = ql.filter(r => r.result !== 'Conforme' && r.status !== 'Levée' && r.status !== 'Close' && r.grav === 'Critique').length;
+  add('qua', 'Qualité', 100 * (.6 * conf + .4 * lev) - 15 * ncc, ql.length > 0, Math.round(conf * 100) + ' % conformes · ' + ncc + ' critique(s) ouverte(s)');
+  const rk = (P.risks || []).filter(r => r.name), ra = rk.map(r => MOD.rsk.auto(r, P)), act = ra.filter(a => a.act && a.thr), crit = act.filter(a => a.sc >= p.rkC).length, ele = act.filter(a => a.sc >= p.rkE && a.sc < p.rkC).length, lateA = ra.filter(a => /Action en retard/.test(a.al)).length;
+  const vmeM = act.reduce((s, a) => s + a.vme, 0), reserve = p.reserve * bac;
+  add('ris', 'Risques', 100 - 15 * crit - 5 * ele - 5 * lateA - (reserve > 0 && vmeM > reserve ? 15 : 0), rk.length > 0, crit + ' critique(s) · ' + ele + ' élevé(s)');
+  const ps = (P.stk || []).filter(r => r.name), pa = ps.map(r => MOD.stk.auto(r, P)), gaps = pa.filter(a => a.gap != null), gm = gaps.length ? gaps.reduce((s, a) => s + a.gap, 0) / gaps.length : 0, key = ps.filter((r, i) => pa[i].gap >= 2 && +r.pow >= 3).length, plate = pa.filter(a => a.cs === 'En retard').length;
+  add('pp', 'Parties prenantes', 100 - 25 * Math.max(0, gm) - 10 * key - 5 * plate, ps.length > 0, 'écart moyen ' + fnum(gm, 1) + ' · ' + plate + ' contact(s) en retard');
+  const ac = (P.acq || []).filter(r => r.obj), aal = ac.filter(r => MOD.acq.auto(r, P).al).length;
+  add('acq', 'Acquisitions', 100 * (1 - aal / Math.max(1, ac.length)), ac.length > 0, aal + ' contrat(s) en alerte sur ' + ac.length);
+  const rs = (P.res || []).filter(r => r.name), rc = resCalc(P), over = rc.filter(x => x.st === 'Surcharge').length;
+  add('res', 'Ressources', 100 * (1 - over / Math.max(1, rs.length)), rs.length > 0, over + ' surcharge(s) sur ' + rs.length);
+  const use = dom.filter(d => d.has), wsum = use.reduce((s, d) => s + d.w, 0);
+  const health = use.length && wsum ? Math.round(use.reduce((s, d) => s + d.sc * d.w, 0) / wsum) : Aa.health;
+  const al = Aa.alerts.slice();
+  if(Rr.SPI != null && Rr.SPI < p.so) al.splice(0, al.length, ...al.filter(x => !/^Délais : indice SPI/.test(x.txt)), { lvl: 'r', txt: 'Délais : indice SPI à ' + fnum(Rr.SPI) + ' (seuil ' + fnum(p.so) + ').' });
+  const add2 = (lvl, txt) => al.push({ lvl, txt });
+  if(ecart > p.tol) add2('r', 'La fin prévue dépasse la référence de ' + ecart + ' jour(s) (tolérance ' + p.tol + ' j).');
+  if(chg.length && bac && Math.abs(der) > p.derive) add2('r', 'Dérive du périmètre : les changements approuvés représentent ' + Math.round(der * 1000) / 10 + ' % du budget (plafond ' + Math.round(p.derive * 100) + ' %).');
+  if(cmA.some(a => /^Décision en retard/.test(a.al))) add2('o', cmA.filter(a => /^Décision en retard/.test(a.al)).length + ' demande(s) de changement attendent une décision depuis trop longtemps.');
+  if(ncc) add2('r', ncc + ' non-conformité(s) critique(s) ouverte(s).');
+  const pbc = (P.iss || []).map(r => MOD.iss.auto(r, P)).filter(a => /CRITIQUE/.test(a.al)).length; if(pbc) add2('r', pbc + ' problème(s) critique(s) en retard ou non pris en charge.');
+  if(key) add2('o', key + ' partie(s) prenante(s) clé(s) avec un écart d\'engagement ≥ 2.');
+  if(plate) add2('o', plate + ' contact(s) de parties prenantes en retard.');
+  const cl = (P.com || []).map(r => MOD.com.auto(r, P)).filter(a => a.st === 'En retard').length; if(cl) add2('o', cl + ' communication(s) planifiée(s) en retard.');
+  if(aal) add2('o', aal + ' contrat(s) en alerte (avenants, retard ou paiements).');
+  if(over) add2('o', over + ' ressource(s) en surcharge.');
+  if(reserve > 0 && vmeM > reserve) add2('o', 'Les risques (VME ' + fmt(vmeM) + ') dépassent la réserve de gestion (' + fmt(reserve) + ').');
+  const rq = (P.req || []).filter(r => r.name && MOD.req.auto(r, P).al).length; if(rq) add2('i', rq + ' exigence(s) à compléter (critère d\'acceptation ou lien au planning).');
+  return Object.assign({}, Aa, { health, dom, alerts: al, vmeM, reserve, crit, ele });
+}
+function domCard(){ if(!A.dom) return ''; const hv = par(cur()).hv, ho = par(cur()).ho;
+  return `<section class="card"><h3>Santé par domaine</h3>${A.dom.map(d => `<div class="dm ${d.has ? '' : 'nd'}"><div class="dh"><b>${d.lbl}</b><span class="${d.sc >= hv ? 'g' : d.sc >= ho ? 'o' : 'r'}">${d.has ? d.sc : 'n/d'}</span></div><div class="pb"><i style="width:${d.has ? d.sc : 0}%;${d.sc >= hv ? '' : d.sc >= ho ? 'background:var(--warn)' : 'background:var(--bad)'}"></i></div><small>${d.has ? esc(d.info) : 'Pas encore de données : renseignez le registre correspondant dans « Dossier »'}</small></div>`).join('')}</section>`; }
+
+/* ---- vues ---- */
+let regKey = null;
+const HUB = [ ['charte','Charte du projet','Identification, objectifs, périmètre, paramètres, seuils'], ['base','Ligne de base','Figer le plan et suivre les écarts'], ['stk',null], ['com',null], ['res',null], ['raci','Matrice RACI','Qui réalise, approuve, consulte, informe'], ['acq',null], ['req',null], ['qlt',null], ['iss',null], ['chg',null], ['ben',null], ['les',null], ['clo','Clôture du projet','Checklist de clôture formelle'] ];
+function modCount(P, k){ if(MOD[k]){ const rows = rowsOf(P, k), F = MOD[k].f[0].k, n = rows.filter(r => r[F]).length, al = rows.filter(r => r[F] && MOD[k].auto(r, P).al).length; return [n, al]; } if(k === 'raci') return [(P.raci || []).length, (P.raci || []).filter(r => raciCheck(P, r) !== 'OK').length]; if(k === 'clo') return [Math.round(cloPct(P) * 100) + ' %', 0]; if(k === 'base') return [P.base ? 'figée' : 'non figée', 0]; return ['', 0]; }
+function vReg(P){
+  if(!regKey) return `<section class="card"><h3>Dossier du projet</h3><p class="muted">Tous les registres de gestion de projet de PILOTIA, comme dans le classeur : ils alimentent le score de santé et le rapport.</p></section>
+   <div class="hub">${HUB.map(h => { const k = h[0], t = h[1] || MOD[k].t, d = h[2] || MOD[k].ico, c = modCount(P, k); return `<button class="mod" data-act="regOpen" data-m="${k}"><b>${esc(t)}</b><small>${esc(d)}</small><span>${c[0] !== '' ? '<em class="tg">' + c[0] + '</em>' : ''}${c[1] ? '<em class="tg r">' + c[1] + ' alerte(s)</em>' : ''}</span></button>`; }).join('')}</div>`;
+  const back = `<button class="btn sm ghost" data-act="regHub" style="justify-self:start">‹ Dossier du projet</button>`;
+  if(regKey === 'charte') return back + vCharte(P);
+  if(regKey === 'base') return back + vBase(P);
+  if(regKey === 'raci') return back + vRaci(P);
+  if(regKey === 'clo') return back + vClo(P);
+  const d = MOD[regKey], rows = rowsOf(P, regKey), kp = d.kp ? d.kp(rows, P) : null;
+  const sorted = rows.map((r, i) => ({ r, i })).filter(x => x.r[d.f[0].k]);
+  const emp = !sorted.length ? `<div class="empty"><h2>Aucun élément</h2><p>Touchez + pour en ajouter.</p>${d.tpl ? '<button class="btn" data-act="regTpl">Ajouter le plan type (6 communications)</button>' : ''}</div>` : '';
+  return back + `<h2 class="ph">${esc(d.t)}</h2>` + (kp ? `<div class="grid2 sm">${kp.map(k => kpi(k[0], k[1], k[2], k[3])).join('')}</div>` : '') +
+   `<div class="list">${sorted.map(({ r, i }) => { const a = d.auto(r, P), c = d.card(r, a, P), tg = (c.g || []).concat(alTags(a)); return `<button class="task" data-act="regEdit" data-m="${regKey}" data-i="${i}"><div class="th"><em class="tg">${idOf(regKey, i)}</em><b>${esc(String(c.t || '').slice(0, 90))}</b></div><div class="tm">${esc(c.s || '')}</div>${tg.length ? '<div class="tgs">' + tg.map(x => `<em class="tg ${x[1] || ''}">${esc(x[0])}</em>`).join('') + '</div>' : ''}</button>`; }).join('')}</div>${emp}
+   <button class="fab" data-act="regAdd" data-m="${regKey}" aria-label="Ajouter">+</button>`;
+}
+function vRisks(P){
+  const rs = P.risks || [], d = MOD.rsk, au = rs.map(r => d.auto(r, P)), p = par(P), cell = (pp, ii) => { const c = rs.filter((r, k) => au[k].act && au[k].thr && +r.p === pp && au[k].imax === ii).length, s = pp * ii; return `<div class="hc l${s >= p.rkC ? 4 : s >= p.rkE ? 3 : s >= p.rkM ? 2 : 1}">${c || ''}</div>`; };
+  let m = ''; for(let pp = 5; pp >= 1; pp--){ for(let ii = 1; ii <= 5; ii++) m += cell(pp, ii); }
+  const act = au.filter(a => a.act && a.thr), vm = act.reduce((s, a) => s + a.vme, 0), vo = -au.filter(a => a.act && !a.thr).reduce((s, a) => s + a.vme, 0), res = p.reserve * (R.BAC || 0);
+  const sorted = rs.map((r, k) => ({ r, k, a: au[k] })).filter(x => x.r.name).sort((a, b) => b.a.sc - a.a.sc);
+  return `<div class="grid2 sm">${kpi('Risques actifs', au.filter(a => a.act).length)}${kpi('Critiques', act.filter(a => a.sc >= p.rkC).length, 'menaces', act.some(a => a.sc >= p.rkC) ? 'r' : 'g')}${kpi('Élevés', act.filter(a => a.sc >= p.rkE && a.sc < p.rkC).length, 'menaces', 'o')}${kpi('Matérialisés', rs.filter(r => r.status === 'Matérialisé').length)}
+   ${kpi('VME menaces', fmt(vm), esc(MONEY(P)), vm > res && res > 0 ? 'r' : '')}${kpi('VME opportunités', fmt(vo), esc(MONEY(P)))}${kpi('Réserve de gestion', res ? fmt(res) : '—', Math.round(p.reserve * 100) + ' % du budget')}${kpi('Actions en retard', au.filter(a => /Action en retard/.test(a.al)).length, '', au.some(a => /Action en retard/.test(a.al)) ? 'o' : 'g')}</div>
+   <section class="card"><h3>Matrice probabilité × impact</h3><div class="hm"><div class="yl">Probabilité</div><div class="hg">${m}</div></div><div class="xl">Impact</div><p class="muted" style="margin:8px 0 0">Nombre de menaces actives par case. VME = probabilité × exposition financière (échelle : 10 / 30 / 50 / 70 / 90 %).</p></section>
+   <div class="list">${sorted.map(({ r, k, a }) => { const c = d.card(r, a), tg = (c.g || []).concat(alTags(a)); return `<button class="task rk" data-act="regEdit" data-m="rsk" data-i="${k}"><div class="th"><span class="num l${a.sc >= p.rkC ? 4 : a.sc >= p.rkE ? 3 : a.sc >= p.rkM ? 2 : 1}">${a.sc}</span><b>${esc(r.name)}</b></div><div class="tm">${esc(c.s || '')}${r.cost ? ' · exposition ' + fmt(r.cost) : ''}</div><div class="tgs">${tg.map(x => `<em class="tg ${x[1] || ''}">${esc(x[0])}</em>`).join('')}</div></button>`; }).join('')}</div>
+   <button class="fab" data-act="regAdd" data-m="rsk" aria-label="Ajouter un risque">+</button>`;
+}
+/* Charte */
+const CH = { ident: [['code','Code / référence du projet'],['org','Organisation / maître d\'ouvrage'],['secteur','Secteur / type de projet']], biz: [['contexte','Contexte, problème ou besoin à adresser'],['objectifs','Objectifs SMART'],['perimetre','Périmètre inclus — livrables principaux'],['exclusions','Exclusions du périmètre'],['criteres','Critères de succès et d\'acceptation'],['hypotheses','Hypothèses'],['contraintes','Contraintes (délai, budget, réglementation, ressources…)'],['benefices','Bénéfices attendus']] };
+function vCharte(P){
+  const c = P.charter || {}, p = par(P), sel = (id, l, o, v) => `<label class="fl" for="${id}"><span>${l}</span><select id="${id}">${o.map(x => { const vv = Array.isArray(x) ? x[0] : x, ll = Array.isArray(x) ? x[1] : x; return `<option value="${esc(vv)}" ${String(vv) === String(v) ? 'selected' : ''}>${esc(ll)}</option>`; }).join('')}</select></label>`;
+  const nf = (id, l, v, pc, st) => field(id, l, pc ? Math.round(v * 10000) / 100 : v, 'number', 'inputmode="decimal" step="' + (st || 'any') + '"');
+  const W = p.w, wt = Object.keys(W).reduce((s, k) => s + N0(W[k]), 0);
+  return `<h2 class="ph">Charte du projet</h2>
+  <section class="card"><h3>1. Identification</h3>${field('c_name','Nom du projet',P.name)}<div class="two">${field('c_code','Code / référence',c.code)}${field('c_org','Organisation / maître d\'ouvrage',c.org)}</div><div class="two">${field('c_sp','Sponsor / commanditaire',P.sponsor)}${field('c_pm','Chef de projet',P.pm)}</div>
+   <div class="two">${sel('c_phase','Phase actuelle',['',...LST.phase],c.phase)}${sel('c_appr','Approche / cycle de vie',['',...LST.approche],c.appr)}</div>${field('c_sec','Secteur / type de projet',c.secteur)}</section>
+  <section class="card"><h3>2. Justification, objectifs et périmètre</h3>${CH.biz.map(([k, l]) => `<label class="fl" for="c_${k}"><span>${l}</span><textarea id="c_${k}" rows="3">${esc(c[k] || '')}</textarea></label>`).join('')}</section>
+  <section class="card"><h3>3. Paramètres de planification</h3><div class="two">${field('c_start','Date de début',P.start,'date')}${field('c_status','Date de statut',P.status,'date')}</div>
+   <div class="two">${sel('c_wk','Semaine de travail',[[5,'5 jours (Lun-Ven)'],[6,'6 jours (Lun-Sam)'],[7,'7 jours']],p.wk)}${field('c_hpd','Heures de travail par jour',p.hpd,'number','min="1" max="24"')}</div>
+   <div class="two">${field('c_cur','Devise',P.currency)}${field('c_env','Budget total approuvé (enveloppe)',P.envelope,'number','min="0" inputmode="numeric"')}</div>
+   <div class="two">${nf('c_res','Réserve de gestion (% du budget)',p.reserve,1,'0.1')}${field('c_dl','Date butoir (facultatif)',P.deadline,'date')}</div>
+   ${sel('c_eac','Méthode de prévision du coût final (EAC)',[['cpi','Tendance : BAC / CPI'],['atyp','Écart atypique : AC + (BAC − EV)'],['comp','Composite : AC + (BAC − EV) / (CPI × SPI)']],p.eac)}${field('c_hol','Jours fériés (AAAA-MM-JJ, séparés par des virgules)',P.holidays)}</section>
+  <section class="card"><h3>4. Seuils de tolérance et règles</h3><div class="two">${field('c_sv','SPI / CPI : vert si ≥',p.sv,'number','step="0.01"')}${field('c_so','SPI / CPI : orange si ≥',p.so,'number','step="0.01"')}</div>
+   <div class="two">${field('c_tol','Retard toléré vs référence (jours)',p.tol,'number')}${nf('c_der','Plafond de dérive du périmètre (%)',p.derive,1,'1')}</div>
+   <div class="two">${nf('c_avn','Plafond cumulé des avenants (%)',p.avn,1,'1')}${field('c_crd','Délai max. d\'une demande de changement (j)',p.crDelay,'number')}</div>
+   <div class="two">${nf('c_pen','Pénalité de retard par jour (% du contrat)',p.pen,1,'0.001')}${nf('c_pmx','Plafond des pénalités (% du contrat)',p.penMax,1,'1')}</div>
+   <div class="two">${field('c_rm','Risque modéré si score ≥',p.rkM,'number')}${field('c_re','Risque élevé si score ≥',p.rkE,'number')}</div><div class="two">${field('c_rc','Risque critique si score ≥',p.rkC,'number')}${field('c_hv','Santé verte si ≥',p.hv,'number')}</div>${field('c_ho','Santé orange si ≥ (sinon rouge)',p.ho,'number')}</section>
+  <section class="card"><h3>5. Pondération du score de santé</h3><p class="muted">Total actuel : <b>${wt}</b> (idéalement 100 ; les domaines sans données sont ignorés).</p><div class="two">${field('w_del','Délais',W.del,'number')}${field('w_cou','Coûts',W.cou,'number')}</div><div class="two">${field('w_per','Périmètre',W.per,'number')}${field('w_qua','Qualité',W.qua,'number')}</div><div class="two">${field('w_ris','Risques',W.ris,'number')}${field('w_pp','Parties prenantes',W.pp,'number')}</div><div class="two">${field('w_acq','Acquisitions',W.acq,'number')}${field('w_res','Ressources',W.res,'number')}</div></section>
+  <div class="btns"><button class="btn" data-act="charteSave">Enregistrer la charte</button></div>`;
+}
+function charteSave(P){
+  const g = id => val(id), n = (id, d) => { const v = g(id); return v === '' || isNaN(+v) ? d : +v; }, pc = (id, d) => n(id, d * 100) / 100;
+  P.name = g('c_name').trim() || P.name; P.sponsor = g('c_sp').trim(); P.pm = g('c_pm').trim(); P.start = g('c_start') || P.start; P.status = g('c_status') || P.status; P.currency = g('c_cur').trim() || 'FCFA'; P.envelope = Math.max(0, n('c_env', 0)); P.deadline = g('c_dl'); P.holidays = g('c_hol');
+  const c = P.charter = P.charter || {}; c.code = g('c_code'); c.org = g('c_org'); c.secteur = g('c_sec'); c.phase = g('c_phase'); c.appr = g('c_appr'); CH.biz.forEach(([k]) => c[k] = g('c_' + k));
+  const o = par(P); P.par = { wk: +g('c_wk') || 5, hpd: Math.max(1, n('c_hpd', 8)), eac: g('c_eac') || 'cpi', reserve: pc('c_res', o.reserve), sv: n('c_sv', o.sv), so: n('c_so', o.so), tol: n('c_tol', o.tol), derive: pc('c_der', o.derive), avn: pc('c_avn', o.avn), pen: pc('c_pen', o.pen), penMax: pc('c_pmx', o.penMax), rkM: n('c_rm', o.rkM), rkE: n('c_re', o.rkE), rkC: n('c_rc', o.rkC), hv: n('c_hv', o.hv), ho: n('c_ho', o.ho), crDelay: n('c_crd', o.crDelay), w: {} };
+  Object.keys(PAR0.w).forEach(k => P.par.w[k] = Math.max(0, n('w_' + k, o.w[k])));
+}
+/* Ligne de base */
+function vBase(P){
+  const b = P.base; let body = '';
+  if(b && R.n){ body = `<div class="grid2 sm">${kpi('Référence figée le', fdate(isoToDay(b.date)))}${kpi('Fin de référence', fdate(R.cal.day(Math.max(0, b.pe - 1))))}${kpi('Fin prévue', fdate(R.cal.day(Math.max(0, R.PEf - 1))), '', R.PEf > b.pe ? 'r' : 'g')}${kpi('Écart de fin', (R.PEf - b.pe) + ' j', 'tolérance ' + par(P).tol + ' j', R.PEf - b.pe > par(P).tol ? 'r' : 'g')}</div>
+   <section class="card"><h3>Écarts par tâche</h3>${P.tasks.map((t, i) => { const r = b.t[t.id]; if(!r) return `<div class="row2"><div><b>${esc(t.name)}</b><small>Ajoutée après la référence</small></div></div>`; const ec = R.Ef[i] - r.e; return `<div class="row2"><div><b>${esc(t.name)}</b><small>Fin réf. ${fdate(R.cal.day(Math.max(0, r.e - 1)))} · prévue ${fdate(R.cal.day(Math.max(0, R.Ef[i] - 1)))}${t.cost != r.bac ? ' · budget ' + fmt(r.bac) + ' → ' + fmt(t.cost) : ''}</small></div><em class="tg ${ec > 0 ? 'r' : 'g'}">${ec > 0 ? '+' : ''}${ec} j</em></div>`; }).join('')}</section>`; }
+  return `<h2 class="ph">Ligne de base</h2><section class="card"><p class="muted">La ligne de base est la photo du plan approuvé (dates et budgets). PILOTIA la compare ensuite au plan réel pour mesurer les écarts. Figez-la quand le plan est validé ; refigez-la après un changement approuvé.</p>
+   <div class="btns"><button class="btn" data-act="baseFreeze" ${R.n ? '' : 'disabled'}>${b ? 'Re-figer la ligne de base' : 'Figer la ligne de base'}</button>${b ? '<button class="btn ghost danger" data-act="baseClear">Supprimer</button>' : ''}</div></section>${body}`;
+}
+/* RACI */
+function raciCheck(P, row){ const v = Object.values(row.m || {}), nA = v.filter(x => x === 'A' || x === 'A/R').length, nR = v.filter(x => x === 'R' || x === 'A/R').length; return nA === 0 ? 'Manque un A' : nA > 1 ? 'Plusieurs A' : nR === 0 ? 'Manque un R' : 'OK'; }
+function vRaci(P){
+  const rows = P.raci = P.raci || [], rn = resNames(P);
+  return `<h2 class="ph">Matrice RACI</h2><p class="muted">R réalise · A approuve (un seul par ligne) · C consulté · I informé · A/R les deux. Les noms viennent du registre Ressources.</p>
+   ${rn.length ? '' : '<div class="al o"><i></i><p>Ajoutez d\'abord des personnes dans « Ressources ».</p></div>'}
+   <div class="btns"><button class="btn sm" data-act="raciAdd">+ Activité</button><button class="btn sm ghost" data-act="raciImport">Importer les tâches du planning</button></div>
+   <div class="list">${rows.map((r, i) => { const ck = raciCheck(P, r); return `<button class="task" data-act="raciEdit" data-i="${i}"><div class="th"><b>${esc(r.name)}</b><em class="tg ${ck === 'OK' ? 'g' : 'r'}">${ck}</em></div><div class="tm">${rn.map(n => (r.m || {})[n] ? esc(n) + ' : ' + r.m[n] : '').filter(Boolean).join(' · ') || 'Aucune affectation'}</div></button>`; }).join('')}</div>`;
+}
+/* Clôture */
+const cloPct = P => { const c = (P.clo || {}).chk || {}; return CLO.filter((x, i) => (c[i] || {}).v === 'Oui').length / CLO.length; };
+function vClo(P){
+  const c = (P.clo = P.clo || { chk: {} }).chk, nb = rowsOf(P, 'ben'), nl = rowsOf(P, 'les');
+  return `<h2 class="ph">Clôture du projet</h2><div class="grid2 sm">${kpi('Taux de clôture', Math.round(cloPct(P) * 100) + ' %', '', cloPct(P) >= 1 ? 'g' : 'o')}${kpi('Bénéfices suivis', nb.filter(r => r.name).length)}${kpi('Leçons apprises', nl.filter(r => r.desc).length)}</div>
+   <section class="card"><h3>1. Checklist de clôture</h3>${CLO.map((t, i) => { const x = c[i] || {}; return `<div class="chk"><button class="cb ${x.v === 'Oui' ? 'y' : x.v === 'Non' ? 'n' : ''}" data-act="cloTog" data-i="${i}" aria-label="Changer l'état">${x.v === 'Oui' ? '✓' : x.v === 'Non' ? '✗' : ''}</button><button class="ct" data-act="cloEdit" data-i="${i}"><b>${esc(t)}</b>${x.date || x.resp || x.com ? '<small>' + [x.date && fdi(x.date), x.resp, x.com].filter(Boolean).map(esc).join(' · ') + '</small>' : ''}</button></div>`; }).join('')}</section>
+   <div class="btns"><button class="btn ghost" data-act="regOpen" data-m="ben">2. Bénéfices (${nb.filter(r => r.name).length})</button><button class="btn ghost" data-act="regOpen" data-m="les">3. Leçons apprises (${nl.filter(r => r.desc).length})</button></div>`;
+}
+/* rapport : lignes supplémentaires */
+function modReport(P){
+  const L = [], p = par(P); if(!A.dom) return L; L.push('', 'SANTÉ PAR DOMAINE'); A.dom.forEach(d => L.push('- ' + d.lbl + ' : ' + (d.has ? d.sc + '/100 · ' + d.info : 'pas de données')));
+  const rs = (P.risks || []).filter(r => r.name); if(rs.length) L.push('', 'REGISTRES', '- Risques actifs : ' + rs.filter(r => MOD.rsk.auto(r, P).act).length + ' · critiques : ' + A.crit + ' · VME des menaces : ' + fmt(A.vmeM) + ' ' + MONEY(P));
+  const cnt = (k, f) => rowsOf(P, k).filter(f).length;
+  if(cnt('iss', r => r.desc)) L.push('- Problèmes ouverts : ' + cnt('iss', r => r.desc && MOD.iss.auto(r, P).op) + ' sur ' + cnt('iss', r => r.desc));
+  if(cnt('chg', r => r.desc)) L.push('- Demandes de changement : ' + cnt('chg', r => r.desc) + ' · en attente : ' + cnt('chg', r => MOD.chg.auto(r, P).pend) + ' · coût approuvé : ' + fmt(rowsOf(P, 'chg').reduce((s, r) => s + MOD.chg.auto(r, P).ok, 0)) + ' ' + MONEY(P));
+  if(cnt('qlt', r => r.result)) L.push('- Qualité : ' + MOD.qlt.kp(rowsOf(P, 'qlt'), P).slice(1, 4).map(k => k[0] + ' ' + k[1]).join(' · '));
+  if(cnt('acq', r => r.obj)) L.push('- Contrats : ' + cnt('acq', r => r.obj) + ' · en alerte : ' + cnt('acq', r => r.obj && MOD.acq.auto(r, P).al));
+  if(cnt('req', r => r.name)) L.push('- Exigences : ' + cnt('req', r => r.name) + ' · vérifiées ou acceptées : ' + cnt('req', r => r.status === 'Vérifiée' || r.status === 'Acceptée'));
+  if(cnt('stk', r => r.name)) L.push('- Parties prenantes : ' + cnt('stk', r => r.name) + ' · contacts en retard : ' + cnt('stk', r => MOD.stk.auto(r, P).cs === 'En retard'));
+  if(P.base) L.push('- Ligne de base figée le ' + fdate(isoToDay(P.base.date)) + ' · écart de fin : ' + (R.PEf - P.base.pe) + ' j');
+  return L;
+}
+
+/* ---- feuilles (formulaires) ---- */
+function optsHtml(f, P, v){
+  let o = f.o || []; if(f.t === 'T') o = [['', '—']].concat(P.tasks.map((t, i) => [t.id, (i + 1) + '. ' + (t.name || 'Sans titre')])); else if(f.t === 'R') o = [['', '—']].concat(resNames(P).map(n => [n, n])); else o = [['', '—']].concat(o.map(x => Array.isArray(x) ? x : [x, x]));
+  return o.map(x => `<option value="${esc(x[0])}" ${String(x[0]) === String(v == null ? '' : v) ? 'selected' : ''}>${esc(x[1])}</option>`).join('');
+}
+function fieldHtml(f, r, P){
+  const id = 'g_' + f.k, v = r[f.k] == null ? '' : r[f.k];
+  if(f.t === 'a') return `<label class="fl" for="${id}"><span>${f.l}</span><textarea id="${id}" rows="3">${esc(v)}</textarea></label>`;
+  if(f.t === 's' || f.t === 'T' || f.t === 'R') return `<label class="fl" for="${id}"><span>${f.l}</span><select id="${id}">${optsHtml(f, P, v)}</select></label>`;
+  return field(id, f.l, v, f.t === 'n' ? 'number' : f.t === 'd' ? 'date' : 'text', f.t === 'n' ? 'inputmode="decimal" step="any"' : '');
+}
+function renderModSheets(sh, P){
+  if(!sheet) return null;
+  if(sheet.k === 'reg'){
+    const d = MOD[sheet.m], r = sheet.r, a = d.auto(r, P), parts = [];
+    for(let i = 0; i < d.f.length; i++){ const f = d.f[i]; if(f.w && d.f[i + 1] && d.f[i + 1].w){ parts.push(`<div class="two">${fieldHtml(f, r, P)}${fieldHtml(d.f[i + 1], r, P)}</div>`); i++; } else parts.push(fieldHtml(f, r, P)); }
+    const sw = d.show ? d.show(r, a, P) : [];
+    return `<h2>${sheet.isNew ? 'Nouveau — ' : ''}${esc(d.t)}</h2>${parts.join('')}
+      ${sw.length ? '<div class="sub">Calculé automatiquement</div><div class="meta">' + sw.map(x => `<p><b>${esc(x[0])}</b> ${esc(x[1])}</p>`).join('') + '</div>' : ''}${a.al ? '<div class="meta">' + alTags(a).map(x => `<p style="color:var(--bad)"><b>Alerte</b> ${esc(x[0])}</p>`).join('') + '</div>' : ''}
+      <div class="btns"><button class="btn" data-act="regSave">Enregistrer</button>${sheet.isNew ? '' : '<button class="btn ghost danger" data-act="regDel">Supprimer</button>'}<button class="btn ghost" data-act="close">Annuler</button></div>`;
+  }
+  if(sheet.k === 'raciRow'){
+    const r = sheet.r, rn = resNames(P);
+    return `<h2>Activité RACI</h2>${field('rc_name', 'Activité / livrable', r.name)}${rn.map((n, i) => `<label class="fl" for="rc_${i}"><span>${esc(n)}</span><select id="rc_${i}">${LST.raci.map(x => `<option value="${x}" ${(r.m || {})[n] === x ? 'selected' : ''}>${x || '—'}</option>`).join('')}</select></label>`).join('')}
+      <div class="btns"><button class="btn" data-act="raciSave">Enregistrer</button>${sheet.isNew ? '' : '<button class="btn ghost danger" data-act="raciDel">Supprimer</button>'}<button class="btn ghost" data-act="close">Annuler</button></div>`;
+  }
+  if(sheet.k === 'cloEdit'){
+    const x = sheet.x; return `<h2>${esc(CLO[sheet.i])}</h2><label class="fl" for="cl_v"><span>Fait ?</span><select id="cl_v">${['', 'Oui', 'Non'].map(o => `<option ${x.v === o ? 'selected' : ''}>${o}</option>`).join('')}</select></label><div class="two">${field('cl_d', 'Date', x.date, 'date')}${field('cl_r', 'Responsable', x.resp)}</div>${field('cl_c', 'Commentaire / preuve', x.com)}
+      <div class="btns"><button class="btn" data-act="cloSave">Enregistrer</button><button class="btn ghost" data-act="close">Annuler</button></div>`;
+  }
+  return null;
+}
+function readReg(d, P){ const r = {}; d.f.forEach(f => { const e = document.getElementById('g_' + f.k); let v = e ? e.value : ''; if(f.t === 'n') v = v === '' ? '' : +v; else if(f.t === 's' && /^\d+$/.test(v) && f.o && typeof f.o[0] !== 'string') v = +v; r[f.k] = typeof v === 'string' ? v.trim() : v; }); return r; }
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-act]'); if(!el) return; const a = el.dataset.act, P = cur();
+  const go = () => { save(); recompute(); render(); };
+  if(a === 'regHub'){ regKey = null; view = 'reg'; window.scrollTo(0, 0); render(); }
+  else if(a === 'regOpen'){ regKey = el.dataset.m; view = 'reg'; window.scrollTo(0, 0); render(); }
+  else if(a === 'regAdd'){ const m = el.dataset.m, d = MOD[m], r = {}; d.f.forEach(f => r[f.k] = ''); if(m === 'rsk'){ r.date = todayIso(); r.type = 'Menace'; r.status = 'Ouvert'; r.p = 3; r.ic = r.id = r.iq = 3; } if(m === 'iss'){ r.date = todayIso(); r.status = 'Ouvert'; r.prio = 'Moyenne'; } if(m === 'chg'){ r.date = todayIso(); r.status = 'Soumise'; r.prio = 'Moyenne'; } if(m === 'qlt') r.date = todayIso(); if(m === 'res'){ r.avail = 100; r.type = 'Humaine'; } if(m === 'req') r.status = 'Proposée'; if(m === 'acq') r.status = 'En préparation'; sheet = { k: 'reg', m, isNew: true, r }; render(); }
+  else if(a === 'regEdit'){ const m = el.dataset.m, i = +el.dataset.i, r = JSON.parse(JSON.stringify(rowsOf(P, m)[i])); if(m === 'rsk'){ r.ic = r.ic || r.i; r.id = r.id || r.i; r.iq = r.iq || r.i; r.type = r.type || 'Menace'; } sheet = { k: 'reg', m, isNew: false, idx: i, r }; render(); }
+  else if(a === 'regSave'){ const d = MOD[sheet.m], r = Object.assign({}, sheet.r, readReg(d, P)); if(!r[d.f[0].k]){ toast('Renseignez d\'abord le premier champ'); return; } if(d.post) d.post(r); const rows = rowsOf(P, sheet.m); if(sheet.isNew) rows.push(r); else rows[sheet.idx] = r; sheet = null; go(); toast('Enregistré'); }
+  else if(a === 'regDel'){ rowsOf(P, sheet.m).splice(sheet.idx, 1); sheet = null; go(); toast('Supprimé'); }
+  else if(a === 'regTpl'){ const rows = rowsOf(P, 'com'); MOD.com.tpl.forEach(t => rows.push({ name: t[0], obj: t[1], dest: t[2], freq: t[3], canal: t[4], emit: P.pm || '', last: '' })); go(); toast('Plan de communication ajouté'); }
+  else if(a === 'charteSave'){ charteSave(P); go(); toast('Charte enregistrée'); }
+  else if(a === 'baseFreeze'){ const t = {}; P.tasks.forEach((x, i) => t[x.id] = { s: R.S[i], e: R.E[i], bac: +x.cost || 0 }); P.base = { date: todayIso(), pe: R.PE, bac: R.BAC, t }; go(); toast('Ligne de base figée'); }
+  else if(a === 'baseClear'){ delete P.base; go(); }
+  else if(a === 'raciAdd'){ sheet = { k: 'raciRow', isNew: true, r: { id: uid(), name: '', m: {} } }; render(); }
+  else if(a === 'raciEdit'){ const i = +el.dataset.i; sheet = { k: 'raciRow', isNew: false, idx: i, r: JSON.parse(JSON.stringify(P.raci[i])) }; render(); }
+  else if(a === 'raciSave'){ const r = sheet.r; r.name = val('rc_name').trim(); if(!r.name){ toast('Donnez un nom à l\'activité'); return; } r.m = {}; resNames(P).forEach((n, i) => { const v = val('rc_' + i); if(v) r.m[n] = v; }); P.raci = P.raci || []; if(sheet.isNew) P.raci.push(r); else P.raci[sheet.idx] = r; sheet = null; go(); }
+  else if(a === 'raciDel'){ P.raci.splice(sheet.idx, 1); sheet = null; go(); }
+  else if(a === 'raciImport'){ P.raci = P.raci || []; let n = 0; P.tasks.forEach(t => { if(!P.raci.some(r => r.name === t.name)){ const m = {}; if(t.resp && resNames(P).includes(t.resp)) m[t.resp] = 'R'; P.raci.push({ id: uid(), name: t.name, m }); n++; } }); go(); toast(n + ' activité(s) importée(s)'); }
+  else if(a === 'cloTog'){ const c = (P.clo = P.clo || { chk: {} }).chk, i = el.dataset.i, x = c[i] = c[i] || {}; x.v = x.v === 'Oui' ? 'Non' : x.v === 'Non' ? '' : 'Oui'; if(x.v === 'Oui' && !x.date) x.date = todayIso(); go(); }
+  else if(a === 'cloEdit'){ const i = +el.dataset.i; sheet = { k: 'cloEdit', i, x: Object.assign({ v: '', date: '', resp: '', com: '' }, ((P.clo || {}).chk || {})[i]) }; render(); }
+  else if(a === 'cloSave'){ const c = (P.clo = P.clo || { chk: {} }).chk; c[sheet.i] = { v: val('cl_v'), date: val('cl_d'), resp: val('cl_r').trim(), com: val('cl_c').trim() }; sheet = null; go(); }
+});
+
+/* ---- données d'exemple (projet de démonstration) : littéraux uniquement ---- */
+function demoModules(P){
+  const d0 = isoToDay(P.start), iso = n => dayToIso(d0 + n), id = () => Math.random().toString(36).slice(2, 8);
+  P.charter = { code: 'CSM-2026-01', org: 'Direction régionale de la santé du Centre', secteur: 'Santé — construction', phase: 'Exécution', appr: 'Prédictive (cascade)', contexte: 'La commune de Mbalmayo ne dispose pas d\'un centre de santé intégré pour 18 000 habitants.', objectifs: 'Construire et équiper un centre de santé de 12 lits, réceptionné avant la fin de l\'exercice.', perimetre: 'Bâtiment principal, équipements médicaux, formation du personnel.', exclusions: 'Logements du personnel, route d\'accès.', criteres: 'Réception provisoire sans réserve majeure ; ouverture au public.', hypotheses: 'Financement débloqué à temps ; ciment disponible localement.', contraintes: 'Saison des pluies ; équipements importés.', benefices: '18 000 habitants desservis ; réduction des évacuations sanitaires.' };
+  P.res = [ ['Bureau d\'études', 'Études et plans', 'Prestataire', 8000], ['Chef de projet', 'Pilotage', 'Humaine', 6000], ['Cellule marchés', 'Passation des marchés', 'Humaine', 4000], ['Entreprise', 'Travaux', 'Prestataire', 5000], ['Logistique', 'Commandes et transport', 'Humaine', 3500], ['Fournisseur', 'Équipements médicaux', 'Prestataire', 0], ['Direction santé', 'Formation', 'Humaine', 4500], ['Maître d\'ouvrage', 'Réception', 'Humaine', 5000] ].map(r => ({ name: r[0], role: r[1], type: r[2], rate: r[3], avail: 100, contact: '' }));
+  P.stk = [ { name: 'Direction régionale de la santé', org: 'Sponsor', cat: 'Autorité publique', needs: 'Livraison dans les délais, conformité aux normes', pow: '5', int: '5', eng: 'Soutien', engT: 'Meneur', freq: 'Mensuelle', canal: 'Réunion', owner: 'Marie Ngono', last: iso(70), notes: '' },
+    { name: 'Chef de village', org: 'Communauté', cat: 'Communauté', needs: 'Emplois locaux, information régulière', pow: '3', int: '5', eng: 'Neutre', engT: 'Soutien', freq: 'Mensuelle', canal: 'Atelier', owner: 'Marie Ngono', last: iso(30), notes: '' },
+    { name: 'Bailleur de fonds', org: 'Financeur', cat: 'Bailleur / Financeur', needs: 'Rapports financiers fiables', pow: '5', int: '3', eng: 'Neutre', engT: 'Soutien', freq: 'Trimestrielle', canal: 'Rapport écrit', owner: 'Marie Ngono', last: iso(20), notes: '' },
+    { name: 'Association des usagers', org: 'Bénéficiaires', cat: 'Bénéficiaire', needs: 'Accès aux soins', pow: '2', int: '4', eng: 'Soutien', engT: 'Soutien', freq: 'Trimestrielle', canal: 'Réunion', owner: 'Chef de projet', last: iso(60), notes: '' } ];
+  P.com = [ ['Rapport d\'avancement du projet', 'Informer le sponsor et l\'équipe de l\'état d\'avancement', 'Sponsor, équipe projet', 'Hebdomadaire', 'Courriel'], ['Réunion de coordination de l\'équipe', 'Synchroniser les travaux, lever les blocages', 'Équipe projet', 'Hebdomadaire', 'Réunion'], ['Comité de pilotage (COPIL)', 'Décisions, arbitrages, validation des jalons', 'Sponsor, parties prenantes clés', 'Mensuelle', 'Réunion'], ['Rapport financier au bailleur', 'Rendre compte de l\'utilisation des fonds', 'Bailleur', 'Trimestrielle', 'Rapport écrit'] ].map((r, i) => ({ name: r[0], obj: r[1], dest: r[2], freq: r[3], canal: r[4], emit: 'Marie Ngono', last: i === 1 ? iso(95) : iso(96 - i * 3) }));
+  P.acq = [ { ref: 'M-2026-014', obj: 'Travaux de construction du centre de santé', vendor: 'Entreprise BTP Centre', type: 'Prix forfaitaire', mode: 'Appel d\'offres ouvert', sign: iso(30), os: iso(35), delay: 150, ext: 0, amt: 108000000, avn: 6000000, billed: 60000000, paid: 54000000, phys: 55, real: '', status: 'En cours', task: '' },
+    { ref: 'M-2026-021', obj: 'Fourniture d\'équipements médicaux', vendor: 'MediSupply SARL', type: 'Prix unitaire', mode: 'Demande de cotation', sign: iso(40), os: iso(45), delay: 60, ext: 0, amt: 30000000, avn: 0, billed: 30000000, paid: 30000000, phys: 100, real: iso(98), status: 'Achevé', task: '' } ];
+  P.req = [ { name: 'Le centre dispose de 12 lits d\'hospitalisation', src: 'Direction régionale de la santé', pri: 'Indispensable (Must)', task: 'a5', crit: '12 lits installés et numérotés', meth: 'Inspection', status: 'En réalisation', vdate: '' }, { name: 'Alimentation électrique de secours', src: 'Direction régionale de la santé', pri: 'Important (Should)', task: 'a9', crit: '', meth: 'Test', status: 'Proposée', vdate: '' } ];
+  P.qlt = [ { date: iso(60), task: 'a4', type: 'Essai', result: 'Conforme', obs: 'Résistance du béton des fondations', grav: '', status: '', action: '', owner: 'Entreprise', due: '', lifted: '' }, { date: iso(85), task: 'a5', type: 'Inspection', result: 'Non conforme', obs: 'Ferraillage des poteaux : enrobage insuffisant', grav: 'Majeure', status: 'Levée', action: 'Reprise des poteaux concernés', owner: 'Entreprise', due: iso(92), lifted: iso(90) } ];
+  P.iss = [ { date: iso(88), impact: 'Délai', desc: 'Retard de livraison du sable de rivière', prio: 'Haute', status: 'En cours', owner: 'Logistique', due: iso(97), resolved: '', action: 'Second fournisseur identifié' } ];
+  P.chg = [ { date: iso(80), req: 'Direction régionale de la santé', desc: 'Ajout d\'une salle de stérilisation', just: 'Norme sanitaire récente', cat: 'Périmètre', prio: 'Haute', cost: 3500000, days: 5, imp: 'Aucun impact sur la qualité', status: 'Soumise', dec: '', ccb: '' } ];
+  P.ben = [ { name: 'Consultations annuelles', ref: 0, tgt: 12000, real: 0, resp: 'Direction santé', ind: 'Registre du centre' } ];
+  P.les = [ { desc: 'Commander les équipements importés dès la signature du marché de travaux.', date: iso(95), dom: 'Acquisitions', cat: 'Recommandation', author: 'Marie Ngono', cause: 'Délais de livraison de 8 à 10 semaines.' } ];
+  P.raci = [ { id: id(), name: 'Validation des plans', m: { 'Bureau d\'études': 'R', 'Chef de projet': 'C', 'Maître d\'ouvrage': 'A' } }, { id: id(), name: 'Réception des travaux', m: { 'Entreprise': 'R', 'Chef de projet': 'A/R', 'Maître d\'ouvrage': 'I' } } ];
+  P.clo = { chk: {} };
+  return P;
+}
 /* ================= TERRAIN : séances, caméra authentifiée, galerie, assistant ================= */
 S.media = S.media || []; S.live = S.live || null;
 const pad2 = n => String(n).padStart(2, '0');
