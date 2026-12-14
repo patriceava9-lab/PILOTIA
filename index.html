@@ -142,6 +142,15 @@ nav#nav button{font-size:10.5px}
 .eds{display:grid;gap:8px;margin:8px 0}.edc{display:grid;gap:2px;padding:12px;border:2px solid var(--line);border-radius:14px;cursor:pointer;background:var(--surface);position:relative}.edc.on{border-color:var(--navy2);background:var(--soft)}.edc input{position:absolute;opacity:0}.edc b{font-size:15px}.edc small{color:var(--muted);font-size:12px}.edc em{font-style:normal;font-weight:700;color:var(--navy2);font-size:13px}
 .al.ro{display:flex;gap:8px;align-items:center}.al.ro p{flex:1;margin:0}.lb.member{background:var(--good)}
 .num.g{background:var(--good);color:#fff;border-color:var(--good)}.num.o{background:var(--warn);color:#fff;border-color:var(--warn)}.num.r{background:var(--bad);color:#fff;border-color:var(--bad)}
+
+.pclock{text-align:center;margin:6px 0}.pclock b{display:block;font-size:34px;letter-spacing:1px;font-variant-numeric:tabular-nums}.pclock small{color:var(--muted)}
+.btn.big{display:block;width:100%;padding:16px;font-size:16px;margin:10px 0}.redt{color:var(--bad)}.av.red{background:var(--bad);color:#fff}
+.chip{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--line);margin:3px;font-size:13px}.chip.red{background:#fde2e2;color:#b00020;font-weight:700}.chip.am{background:#fff0d6;color:#8a5a00}.chip.gr{background:#dff5e6;color:#0b6b30}
+.plist{display:flex;flex-wrap:wrap;margin:6px 0}.fe{display:flex;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}.fe i{font-style:normal;width:18px;text-align:center}.fe.bad{color:#b00020}.fe small{display:block;color:var(--muted)}
+.kres{text-align:center;padding:14px;border-radius:14px;margin:10px 0}.kres.ok{background:#dff5e6}.kres.ko{background:#fde2e2}.kres img,.phprev{width:140px;height:140px;border-radius:50%;object-fit:cover}.phvid{width:100%;max-width:280px;border-radius:14px;background:#000}
+.cdbig{text-align:center;margin:8px 0}.cdbig .cd{font-size:22px}.dsel{width:auto}.codebig{font-size:30px;letter-spacing:3px;text-align:center;font-weight:800;margin:14px 0}.days{display:flex;flex-wrap:wrap}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:8px;margin:8px 0}
+.seg.s5 button,.seg.s4 button{font-size:12px;padding:8px 2px}
+.pbar{height:10px;border-radius:6px;background:var(--line);overflow:hidden;margin:12px 0}.pbar i{display:block;height:100%;background:var(--blue);transition:width .3s}
 </style>
 <div id="app">
   <header class="top"><img src="data:image/webp;base64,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" alt=""><div class="t"><small>PILOTIA</small><b id="ptitle"></b></div><button class="lb" id="licb" data-act="pay"></button></header>
@@ -374,15 +383,17 @@ const icons = {
   risks: '<svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg>',
   docs: '<svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>',
   field: '<svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>',
+  pres: '<svg viewBox="0 0 24 24"><path d="M12 3a5 5 0 00-5 5v3M12 3a5 5 0 015 5v6c0 3-2 5-5 7M8 21c-1-1.5-1-3-1-5v-2M12 9v6c0 2 .5 3.5 1.5 5M4 13V8a8 8 0 0116 0"/></svg>',
   more: '<svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>'
 };
-const navItems = () => { const n = NAV.slice(); if(typeof hasOrgTab === 'function' && CFG.API && hasOrgTab()) n.splice(5, 0, ['org', (typeof myRole === 'function' && myRole()) ? 'Équipe' : 'Portefeuille']); return n; };
+const navItems = () => { if(typeof presRole === 'function' && CFG.API && presRole() === 'poste') return [['pres', 'Pointage']]; const n = NAV.slice(); if(typeof hasOrgTab === 'function' && CFG.API && hasOrgTab()) n.splice(5, 0, ['org', (typeof myRole === 'function' && myRole()) ? 'Équipe' : 'Portefeuille']); if(typeof presRole === 'function' && CFG.API && presRole()) n.splice(n.length - 1, 0, ['pres', 'Présence']); return n; };
 const NAV = [['home','Accueil'],['tasks','Tâches'],['risks','Risques'],['field','Terrain'],['docs','Docs'],['more','Plus']];
 
 function render(){
   const lic = licState();
   recompute();
   $('#nav').innerHTML = navItems().map(n => `<button class="${view === n[0] || (n[0] === 'more' && view === 'reg') ? 'on' : ''}" data-act="nav" data-v="${n[0]}" aria-label="${n[1]}">${icons[n[0]]}<span>${n[1]}</span>${n[0] === 'org' ? bd() : ''}</button>`).join('');
+  if(typeof presRole === 'function' && CFG.API && presRole() === 'poste') view = 'pres';
   const P = cur();
   $('#ptitle').textContent = P.name;
   const lb = $('#licb');
@@ -391,7 +402,7 @@ function render(){
   $('#lock').hidden = lic.mode !== 'locked';
   if(lic.mode === 'member') lb.className = 'lb active';
   if(lic.mode === 'locked') renderLock();
-  const V = { home: vHome, tasks: vTasksWrap, risks: vRisks, field: vTerrain, docs: vDocs, more: vMore, reg: vReg, org: vOrg }[view] || vHome;
+  const V = { home: vHome, tasks: vTasksWrap, risks: vRisks, field: vTerrain, docs: vDocs, more: vMore, reg: vReg, org: vOrg, pres: typeof vPres === 'function' ? vPres : vHome }[view] || vHome;
   $('#main').innerHTML = viewBanner() + V(P);
   if(view === 'tasks' && tview === 'gantt'){ const sc = $('.gscroll'); if(sc && !sc.dataset.done){ sc.scrollLeft = Math.max(0, R.stat * GX - 190); sc.dataset.done = 1; } }
   if(sheet) renderSheet(); else $('#sheet').hidden = true;
@@ -686,6 +697,7 @@ function vDocs(P){
   const tp = allTpl(), docs = P.docs || [], o = S.org;
   return `<section class="card"><h3>Mon organisation</h3><p class="muted">${o.nom ? esc(o.nom) + (o.ville ? ' · ' + esc(o.ville) : '') : 'Renseignez le nom, la ville et les coordonnées : ils se placent tout seuls dans vos lettres et devis.'}</p><div class="btns"><button class="btn sm ghost" data-act="orgEdit">Modifier</button></div></section>
    ${CFG.API ? '<section class="card"><h3>Rédaction par l\'IA</h3><p class="muted">Décrivez le document voulu : l\'IA le rédige avec vos données.</p><div class="btns"><button class="btn" data-act="aiDocOpen">Rédiger avec l\'IA</button></div></section>' : ''}
+   <section class="card"><h3>Monter un dossier</h3><p class="muted">DCE, études préliminaires, document de projet, TDR, business plan : à partir de votre modèle (Word ou texte) ou de la trame PILOTIA.</p><div class="btns"><button class="btn" data-act="cmpOpen">Monter un dossier à partir d'un modèle</button></div></section>
    <section class="card"><h3>Mes modèles <em>${tp.length}</em></h3>${tp.map(t => `<div class="tplr"><div><b>${esc(t.name)}</b><small>${esc(t.type || 'Document')}${t.builtin ? ' · modèle PILOTIA' : ' · le mien'}</small></div><div class="tb"><button class="btn sm" data-act="docGen" data-id="${esc(t.id)}">Rédiger</button><button class="btn sm ghost" data-act="tplEdit" data-id="${esc(t.id)}">${t.builtin ? 'Copier' : 'Modifier'}</button></div></div>`).join('')}
     <div class="btns"><button class="btn sm ghost" data-act="tplNew">+ Nouveau modèle</button></div></section>
    <section class="card"><h3>Documents enregistrés <em>${docs.length}</em></h3>${docs.length ? docs.slice().reverse().map(d => `<button class="row" data-act="docOpen" data-id="${d.id}"><b>${esc(d.name)}</b><span>${esc(d.date)}</span></button>`).join('') : '<p class="muted">Aucun document enregistré pour ce projet. Choisissez un modèle et touchez « Rédiger ».</p>'}</section>`;
@@ -1249,10 +1261,10 @@ function demoModules(P){
 /* ================= OFFRES : PROGRAMME (portefeuille) ET INSTITUTION (hiérarchie, dossiers, chrono) ================= */
 const EDLAB = { projet: 'Projet', programme: 'Programme', institution: 'Institution' }, EDLIM = { projet: 1, programme: 15, institution: 100 };
 const EDDESC = { projet: 'Piloter un seul projet', programme: 'Piloter un programme : jusqu\'à 15 projets réunis dans un portefeuille', institution: 'Piloter jusqu\'à 100 marchés avec toute votre hiérarchie : directeur, chefs de projet, chefs d\'équipe' };
-const ROLEL = { director: 'Directeur', chef_projet: 'Chef de projet', chef_equipe: 'Chef d\'équipe' };
+const ROLEL = { director: 'Directeur', chef_projet: 'Chef de projet', chef_equipe: 'Chef d\'équipe', employe: 'Employé', poste: 'Poste de pointage' };
 const edition = () => S.mem ? 'institution' : ((S.lic.srv || {}).edition || (CFG.API ? 'projet' : 'programme'));
 const myRole = () => S.mem ? S.mem.me.role : (CFG.API && (S.lic.srv || {}).edition === 'institution' ? 'director' : null);
-const hasOrgTab = () => !!myRole() || edition() === 'programme';
+const hasOrgTab = () => (!!myRole() && !['employe', 'poste'].includes(myRole())) || edition() === 'programme';
 let ORG = { off: 0, tab: 'home', ts: {}, loading: {}, team: null, over: null, dos: null, badge: { d: 0, m: 0 }, unread: {}, thread: null, tmr: null };
 const srvNow = () => Date.now() + ORG.off;
 const initials = n => String(n || '?').split(/\s+/).map(x => x[0]).join('').slice(0, 2).toUpperCase();
@@ -1280,9 +1292,9 @@ function projSum(P){
 }
 /* ---- synchronisation vers l'institution ---- */
 let syncT = null;
-function orgDirty(){ if(!CFG.API || !myRole() || VIEWP) return; clearTimeout(syncT); syncT = setTimeout(orgSync, 5000); }
+function orgDirty(){ if(!CFG.API || !myRole() || ['employe', 'poste'].includes(myRole()) || VIEWP) return; clearTimeout(syncT); syncT = setTimeout(orgSync, 5000); }
 async function orgSync(){
-  if(!CFG.API || !myRole() || !navigator.onLine || VIEWP) return;
+  if(!CFG.API || !myRole() || ['employe', 'poste'].includes(myRole()) || !navigator.onLine || VIEWP) return;
   try { const ps = S.projects.filter(p => !p.demo).map(p => ({ id: p.id, name: p.name, sum: projSum(p), data: p })); await oapi('/org/sync', { projects: ps }); S.orgSyncAt = Date.now(); }
   catch(e){ if(e.code === 'quota') toast(e.message); }
 }
@@ -1495,6 +1507,368 @@ document.addEventListener('click', async e => {
 });
 const _ros = renderOrgSheets; renderOrgSheets = function(sh, P){ if(sheet && sheet.k === 'join') return `<h2>Rejoindre une institution</h2><p class="muted">Saisissez le code reçu de votre directeur ou de votre chef de projet. Votre accès devient gratuit (payé par l'institution).</p>${joinForm(PENDING_CODE)}<div class="btns"><button class="btn" data-act="joinGo">Rejoindre</button><button class="btn ghost" data-act="close">Annuler</button></div>`; return _ros(sh, P); };
 if(PENDING_CODE && (S.lic.srv || S.mem)) setTimeout(() => { if(!S.mem){ sheet = { k: 'join' }; render(); } }, 800);
+/* ================= PRÉSENCE : pointage biométrique, périmètre GPS, réunions, sanctions, résumé ================= */
+const presRole = () => S.mem ? S.mem.me.role : (CFG.API && (S.lic.srv || {}).token ? 'director' : null);
+const OWNL = { projet: 'Chef de projet', programme: 'Directeur de programme', institution: 'Directeur' };
+const roleL = r => r === 'director' ? OWNL[edition()] || 'Directeur' : r === 'employe' ? 'Employé' : r === 'poste' ? 'Poste de pointage' : ROLEL[r] || r;
+const isBoss = () => ['director', 'chef_projet'].includes(presRole());
+const isTracked = () => ['employe', 'chef_equipe', 'chef_projet'].includes(presRole());
+let PRS = { tab: 'today', day: '', today: null, people: null, team: null, disc: null, mts: null, set: null, evs: [], since: 0, nb: 0, err: '', ts: {}, kiosk: null, enr: null, lastErr: '' };
+const hm = m => pad2(Math.floor(m / 60) % 24) + ':' + pad2(m % 60);
+const b64u = u => btoa(String.fromCharCode(...new Uint8Array(u))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const unb64 = s => { s = s.replace(/-/g, '+').replace(/_/g, '/'); while(s.length % 4) s += '='; return Uint8Array.from(atob(s), c => c.charCodeAt(0)); };
+const tzOff = () => (PRS.set && PRS.set.tz != null ? PRS.set.tz : 60) * 60000;
+const locNow = () => new Date(srvNow() + tzOff());
+const ST = { 'présent': ['g', 'Présent'], retard: ['o', 'Retard'], absent: ['r', 'Absent'], attente: ['', 'En attente'], repos: ['', 'Repos'] };
+const WDAY = ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'];
+/* ---- WebAuthn (empreinte du téléphone / Windows Hello / clé FIDO) ---- */
+const webauthnOk = () => !!(window.PublicKeyCredential && navigator.credentials);
+async function wcChallenge(){ return (await oapi('/att/challenge')).challenge; }
+async function wcCreate(mid, name, kiosk){
+  const ch = await wcChallenge();
+  const cred = await navigator.credentials.create({ publicKey: { challenge: unb64(ch), rp: { name: 'PILOTIA', id: location.hostname }, user: { id: new TextEncoder().encode(mid), name: name, displayName: name }, pubKeyCredParams: [{ type: 'public-key', alg: -7 }, { type: 'public-key', alg: -257 }],
+    authenticatorSelection: Object.assign({ residentKey: 'required', requireResidentKey: true, userVerification: 'required' }, kiosk ? {} : { authenticatorAttachment: 'platform' }), timeout: 90000, attestation: 'none' } });
+  const r = cred.response; return { id: cred.id, clientDataJSON: b64u(r.clientDataJSON), authenticatorData: b64u(r.getAuthenticatorData()), publicKey: b64u(r.getPublicKey()), alg: r.getPublicKeyAlgorithm() };
+}
+async function wcGet(){
+  const ch = await wcChallenge(); const cred = await navigator.credentials.get({ publicKey: { challenge: unb64(ch), rpId: location.hostname, userVerification: 'required', allowCredentials: [], timeout: 90000 } });
+  const r = cred.response; return { id: cred.id, clientDataJSON: b64u(r.clientDataJSON), authenticatorData: b64u(r.authenticatorData), signature: b64u(r.signature) };
+}
+const wcMsg = e => e && (e.name === 'NotAllowedError' ? 'Opération annulée ou empreinte non reconnue.' : e.name === 'SecurityError' ? 'Contexte non sécurisé : ouvrez l\'application en https.' : e.message) || 'Erreur';
+function getPos(){ return new Promise(res => { if(!navigator.geolocation) return res(null); navigator.geolocation.getCurrentPosition(p => res({ lat: p.coords.latitude, lng: p.coords.longitude, acc: p.coords.accuracy }), () => res(null), { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 }); }); }
+/* ---- chargement ---- */
+async function presSet(){ if(PRS.set && Date.now() - (PRS.ts.set || 0) < 60000) return PRS.set; const j = await oapi('/set/get'); PRS.set = j.set; PRS.me = j.me; PRS.ts.set = Date.now(); return PRS.set; }
+async function presLoad(tab, force){
+  if(PRS.loading && !force) return; if(!force && PRS.ts[tab] && Date.now() - PRS.ts[tab] < 12000) return; PRS.loading = true;
+  try {
+    await presSet();
+    if(tab === 'today') PRS.today = await oapi('/att/today', { date: PRS.day || undefined });
+    if(tab === 'mt') PRS.mts = await oapi('/mt/list');
+    if(tab === 'staff'){ PRS.people = (await oapi('/att/enrolled')).people; try { PRS.team = await oapi('/org/team'); } catch(e){} }
+    if(tab === 'disc') PRS.disc = (await oapi('/disc/list')).docs;
+    if(tab === 'set'){}
+    if(tab === 'kiosk'){ PRS.people = (await oapi('/att/enrolled')).people; }
+    PRS.ts[tab] = Date.now(); PRS.err = '';
+  } catch(e){ PRS.err = e.message; }
+  PRS.loading = false; if(view === 'pres' && !sheet) { render(); }
+}
+async function presEvents(){
+  if(!presRole() || presRole() === 'poste' || !navigator.onLine) return;
+  try { const j = await oapi('/att/events', { since: PRS.since }); if(j.events.length){
+    const fresh = PRS.since ? j.events : []; PRS.since = Math.max(PRS.since, ...j.events.map(e => e.ts)); PRS.evs = PRS.evs.concat(j.events).slice(-60);
+    if(fresh.length){ PRS.nb += fresh.length; fresh.slice(-3).forEach(e => notify(e)); if(view === 'pres' && !sheet && PRS.tab === 'today'){ PRS.ts.today = 0; presLoad('today', true); } }
+    else if(view === 'pres' && !sheet) render(); } } catch(e){}
+}
+function notify(e){ try { toast((e.n ? e.n + ' · ' : '') + e.x); if(navigator.vibrate) navigator.vibrate(120); if(window.Notification && Notification.permission === 'granted') new Notification('PILOTIA', { body: (e.n ? e.n + ' · ' : '') + e.x, icon: 'icon-192.png', tag: 'p' + e.ts }); } catch(x){} }
+/* ---- vues ---- */
+function clockHtml(){ const d = locNow(); return `<div class="pclock"><b data-clock>${d.toISOString().slice(11, 19)}</b><small>${WDAY[d.getUTCDay()]} ${d.toISOString().slice(0, 10).split('-').reverse().join('/')}</small></div>`; }
+function vPres(P){
+  const r = presRole(); if(!r) return '<div class="empty"><h2>Présence</h2><p>Connectez-vous à votre compte PILOTIA pour utiliser le pointage.</p></div>';
+  if(r === 'poste') return vKiosk();
+  if(!webauthnOk()) PRS.lastErr = 'Ce navigateur ne gère pas l\'empreinte. Utilisez Chrome, Edge ou Safari récent.';
+  const T = [['today', 'Aujourd\'hui'], ['mt', 'Réunions']]; if(isBoss() || r === 'chef_equipe') T.push(['staff', 'Personnel']); T.push(['disc', 'Sanctions']); if(r === 'director') T.push(['set', 'Réglages']);
+  const seg = `<div class="seg s${T.length}">${T.map(t => `<button data-act="ptab" data-v="${t[0]}" class="${PRS.tab === t[0] ? 'on' : ''}">${t[1]}</button>`).join('')}</div>`;
+  if(!T.find(t => t[0] === PRS.tab)) PRS.tab = 'today';
+  presLoad(PRS.tab);
+  const err = PRS.err ? `<div class="al o"><i></i><p>${esc(PRS.err)}</p></div>` : '';
+  return `<div class="orgh"><b>Présence</b><small>${roleL(r)}${S.mem ? ' · ' + esc(S.mem.me.name) : ''}</small></div>` + seg + err + ({ today: pToday, mt: pMt, staff: pStaff, disc: pDisc, set: pSet }[PRS.tab])();
+}
+function myCard(T){
+  const m = T.mine, w = T.window, enr = T.enrolled; let st = m ? m.st : 'attente'; const [c, l] = ST[st] || ['', st];
+  const l24 = locNow(), min = l24.getUTCHours() * 60 + l24.getUTCMinutes(), oo = hmM(w.out[0]), lim = hmM(w.in[1]);
+  let hint = ''; if(!m || (!m.in && st !== 'absent')) hint = min < lim ? `Arrivée à pointer avant ${w.on} (ponctuel) ou ${w.in[1]} (retard toléré).` : 'Pointage d\'arrivée clos : absence enregistrée.';
+  else if(m.in && !m.out) hint = min >= oo ? 'Vous pouvez pointer votre départ.' : `Arrivée ${hm(m.in)}. Départ à pointer à partir de ${w.out[0]}.`; else if(m.out) hint = `Arrivée ${hm(m.in)} · Départ ${hm(m.out)}${m.ot ? ' · ' + m.ot + ' min sup.' + (m.otOk ? ' validées' : ' à valider') : ''}`;
+  return `<section class="card pme"><div class="th"><h3>Mon pointage</h3><em class="tg ${c}">${l}${m && m.late ? ' · ' + m.late + ' min' : ''}</em></div>${clockHtml()}<p class="muted">${hint}</p>
+   ${enr ? `<button class="btn big" data-act="punch">Pointer avec mon empreinte</button>` : `<button class="btn big" data-act="enrolSelf">Enregistrer mon empreinte et ma photo</button><p class="muted">À faire une seule fois : votre visage et votre empreinte sont associés à votre nom.</p>`}
+   ${m && (m.st === 'absent' || m.st === 'retard') && !m.j ? `<button class="btn ghost" data-act="justify" data-d="${T.date}">Justifier mon ${m.st === 'absent' ? 'absence' : 'retard'}</button>` : ''}${m && m.j ? `<p class="muted">Justificatif : « ${esc(m.j)} » — ${m.jOk ? '<b>validé</b>' : m.jDec === 'non' ? '<b>refusé</b>' : 'en attente'}</p>` : ''}</section>`;
+}
+const hmM = s => { const [h, m] = String(s).split(':'); return +h * 60 + +m; };
+function pToday(){
+  const T = PRS.today; if(!T) return '<p class="muted">Chargement…</p>';
+  const rows = T.rows, by = s => rows.filter(x => x.st === s), N = rows.length;
+  const rowH = x => `<div class="mrow"><span class="av ${x.st === 'absent' ? 'red' : ''}" data-ph="${x.id}">${initials(x.name)}</span><div><b>${esc(x.name)}</b><small>${roleL(x.role)}${x.in ? ' · arrivé ' + hm(x.in) : ''}${x.out ? ' · parti ' + hm(x.out) : ''}${x.ot ? ' · ' + x.ot + ' min sup.' : ''}${x.j ? ' · justificatif' : ''}</small></div><div class="ma"><em class="tg ${ST[x.st][0]}">${ST[x.st][1]}${x.late ? ' ' + x.late + ' min' : ''}</em>${(x.j && !x.jOk && x.jDec !== 'non') || (x.ot && !x.otDec) ? `<button class="btn sm ghost" data-act="pvalid" data-m="${x.id}">Valider</button>` : ''}</div></div>`;
+  let h = isTracked() ? myCard(T) : '';
+  if(isBoss() || presRole() === 'chef_equipe'){
+    const pr = by('présent').length, lt = by('retard').length, ab = by('absent').length, wt = by('attente').length;
+    h += `<section class="card"><div class="th"><h3>Pointage du jour</h3><input type="date" id="pd" value="${T.date}" data-act="pday" class="dsel"></div><div class="kpis">${kpi('Présents', pr, '', 'g')}${kpi('Retards', lt, '', lt ? 'o' : '')}${kpi('Absents', ab, '', ab ? 'r' : '')}${kpi('En attente', wt, '')}</div>
+     ${N ? [['absent', 'Absents'], ['retard', 'En retard'], ['attente', 'En attente'], ['présent', 'Présents']].map(([s, t]) => by(s).length ? `<div class="sub ${s === 'absent' ? 'redt' : ''}">${t} (${by(s).length})</div>${by(s).map(rowH).join('')}` : '').join('') : '<p class="muted">Aucun employé à suivre. Ajoutez du personnel dans l\'onglet Personnel.</p>'}</section>`;
+    if(T.summary) h += summaryCard(T.summary); else if(presRole() === 'director') h += `<section class="card"><h3>Résumé de la journée</h3><p class="muted">Généré automatiquement chaque jour à ${PRS.set ? PRS.set.sumAt : '20:00'} avec l'évaluation (points forts, points faibles, solutions).</p></section>`;
+  }
+  h += feed(); return h;
+}
+function summaryCard(s){
+  const li = a => a.length ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p class="muted">—</p>';
+  return `<section class="card sumc"><div class="th"><h3>Résumé du ${s.date.split('-').reverse().join('/')}</h3><button class="btn sm ghost" data-act="sumDl">Télécharger</button></div><div class="kpis">${kpi('Présence', s.rate + ' %', s.present + '/' + s.total, s.rate >= 90 ? 'g' : 'o')}${kpi('Ponctualité', s.punctual + ' %', '', s.punctual >= 85 ? 'g' : 'o')}${kpi('Réunions', s.meetingRate == null ? '—' : s.meetingRate + ' %', s.meetings + ' tenue(s)', '')}</div>
+   <div class="sub">Points forts</div>${li(s.strengths)}<div class="sub">Points faibles</div>${li(s.weaknesses)}<div class="sub">Solutions proposées</div>${li(s.solutions)}</section>`;
+}
+function feed(){ const e = PRS.evs.slice(-25).reverse(); if(!e.length) return ''; const ic = { fraud: '⚠', occ: '●', in: '→', out: '←', mt: '◷', mtp: '✓', sum: '≡', disc: '✎', enrol: '☺', just: '?', valid: '✓' };
+  return `<section class="card"><h3>Fil d'activité en direct</h3>${e.map(x => `<div class="fe ${x.y === 'fraud' || x.y === 'occ' ? 'bad' : ''}"><i>${ic[x.y] || '•'}</i><div><b>${esc(x.n || '')}</b> ${esc(x.x)}<small>${new Date(x.ts).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</small></div></div>`).join('')}</section>`; }
+/* ---- réunions ---- */
+function pMt(){
+  const M = PRS.mts; const head = `<div class="btns"><button class="btn" data-act="mtNew">+ Programmer une réunion</button></div>`; if(!M) return head + '<p class="muted">Chargement…</p>';
+  const me = (S.mem ? S.mem.me.id : 'D' + (S.lic.srv || {}).id), L = M.meetings, now = srvNow();
+  const card = m => { const tg = { proposé: 'o', confirmé: 'g', clos: '', 'refusé': 'r' }[m.status]; const can = m.status === 'proposé' && (presRole() === 'director' || (S.mem && m.by !== me));
+    return `<section class="card"><div class="th"><h3>${esc(m.title)}</h3><em class="tg ${tg}">${m.live ? 'En cours' : m.status}</em></div><p class="muted">${m.date.split('-').reverse().join('/')} · ${m.start}–${m.end} · ${esc(m.place || 'Lieu à préciser')} · ${m.part.length} participant(s)<br>Organisé par ${esc(m.byName || '')}</p>
+     ${m.status === 'confirmé' && !m.live && m.startAt > now ? `<div class="cdbig"><small>Début dans</small><span class="cd tg" data-dl="${m.startAt}">…</span></div>` : ''}
+     ${m.live ? `${m.part.includes(me) && !(m.mineAtt && m.mineAtt.st !== 'absent') ? '<button class="btn big" data-act="mtPunch" data-id="' + m.id + '">Pointer ma présence (empreinte)</button>' : m.mineAtt ? `<p><em class="tg g">Votre présence : ${m.mineAtt.st}</em></p>` : ''}${listRed(m.list)}` : ''}
+     ${m.status === 'clos' && m.report ? `<p><b>Rapport automatique :</b> ${m.report.present} présent(s), ${m.report.late} en retard, <span class="redt">${m.report.absent} absent(s)</span></p>${listRed(m.report.list)}<button class="btn sm ghost" data-act="mtDl" data-id="${m.id}">Télécharger le rapport</button>` : ''}
+     ${can ? `<div class="btns"><button class="btn" data-act="mtConf" data-id="${m.id}" data-ok="1">Confirmer</button><button class="btn ghost" data-act="mtConf" data-id="${m.id}" data-ok="0">Refuser</button></div>` : ''}</section>`; };
+  const grp = (t, a) => a.length ? `<div class="sub">${t}</div>${a.map(card).join('')}` : '';
+  return head + (L.length ? grp('À confirmer', L.filter(m => m.status === 'proposé')) + grp('En cours', L.filter(m => m.live)) + grp('À venir', L.filter(m => m.status === 'confirmé' && !m.live)) + grp('Terminées', L.filter(m => m.status === 'clos' || m.status === 'refusé')) : '<p class="muted">Aucune réunion programmée.</p>');
+}
+const listRed = l => (l || []).length ? `<div class="plist">${l.map(x => `<span class="chip ${x.st === 'absent' ? 'red' : x.st === 'retard' ? 'am' : 'gr'}">${esc(x.name)}${x.st === 'retard' ? ' (retard)' : ''}</span>`).join('')}</div>` : '';
+/* ---- personnel ---- */
+const INVR = { chef_projet: 'Chef de projet', chef_equipe: 'Chef d\'équipe', employe: 'Employé', poste: 'Poste de pointage' };
+function pStaff(){
+  const P = PRS.people, t = PRS.team; if(!P) return '<p class="muted">Chargement…</p>'; const roles = presRole() === 'director' ? ['chef_projet', 'chef_equipe', 'employe', 'poste'] : ['employe'];
+  let h = `<section class="card"><h3>Inviter</h3><p class="muted">Le code s'utilise une seule fois. La personne télécharge PILOTIA, saisit le code, puis enregistre son empreinte et sa photo.</p><div class="btns">${roles.map(r => `<button class="btn sm" data-act="pinv" data-r="${r}">+ ${INVR[r]}</button>`).join('')}<button class="btn sm ghost" data-act="addEmp">+ Employé sans téléphone</button></div>
+   ${(t && t.codes || []).filter(c => !c.used && c.role).map(c => `<div class="mrow"><span class="av cdv">${c.code.slice(0, 2)}</span><div><b>${c.code}</b><small>${INVR[c.role] || c.role}${c.site ? ' · site ' + esc(c.site) : ''} · non utilisé</small></div><div class="ma"><button class="btn sm ghost" data-act="shareC" data-c="${c.code}" data-r="${c.role}">Envoyer</button></div></div>`).join('')}</section>`;
+  h += `<section class="card"><h3>Personnel suivi <em>${P.length}</em></h3>${P.length ? P.map(x => `<div class="mrow"><span class="av" data-ph="${x.id}">${initials(x.name)}</span><div><b>${esc(x.name)}</b><small>${roleL(x.role)}</small></div><div class="ma"><em class="tg ${x.enrolled ? 'g' : 'o'}">${x.enrolled ? 'Empreinte ✓' : 'Non enrôlé'}</em><button class="btn sm ghost" data-act="mmonth" data-m="${x.id}">Bilan</button></div></div>`).join('') : '<p class="muted">Aucun employé.</p>'}<p class="muted">Un employé sans téléphone s'enrôle sur le poste de pointage (ordinateur de l'accueil).</p></section>`;
+  return h;
+}
+function shareTxt(c, r){ return `Bonjour, voici votre code d'accès PILOTIA (${INVR[r] || r}) : ${c}\nTéléchargez l'application ici : ${CFG.APP_URL}?code=${c}`; }
+/* ---- sanctions ---- */
+const DTL = { DE: 'Demande d\'explication', EXC_TEMP: 'Exclusion temporaire', EXC_DEF: 'Exclusion définitive', REVUE_RETOUR: 'Décision après exclusion temporaire' };
+function pDisc(){
+  const D = PRS.disc; if(!D) return '<p class="muted">Chargement…</p>'; const me = (S.mem ? S.mem.me.id : 'D' + (S.lic.srv || {}).id), todo = D.filter(d => d.status === 'à_viser' && d.mid !== me), mine = D.filter(d => d.mid === me), done = D.filter(d => d.mid !== me && d.status !== 'à_viser');
+  const row = d => `<button class="task" data-act="dsOpen" data-id="${d.id}"><div class="th"><b>${DTL[d.type]} — ${esc(d.name)}</b><em class="tg ${d.status === 'à_viser' ? 'o' : d.status === 'classé' ? '' : 'g'}">${d.status.replace('_', ' ')}</em></div><div class="tm">${new Date(d.created).toLocaleDateString('fr-FR')}${d.motif ? ' · ' + esc(d.motif) : ''}</div></button>`;
+  return (todo.length ? `<section class="card"><h3>À viser et signer <em>${todo.length}</em></h3><p class="muted">Générés automatiquement par PILOTIA. Vous décidez : visez, signez puis remettez à l'employé.</p><div class="list">${todo.map(row).join('')}</div></section>` : '') +
+    (mine.length ? `<section class="card"><h3>Mes documents</h3><div class="list">${mine.map(row).join('')}</div></section>` : '') + (done.length ? `<section class="card"><h3>Traités</h3><div class="list">${done.map(row).join('')}</div></section>` : '') + (!todo.length && !mine.length && !done.length ? '<section class="card"><p class="muted">Aucune sanction ni demande d\'explication. Règle : 1 retard/absence = demande d\'explication ; 2 demandes dans le trimestre = exclusion temporaire ; 3 manquements = exclusion directe.</p></section>' : '');
+}
+function discHtml(d){
+  const org = S.mem ? (S.mem.org.name || '') : (S.lic.srv.name || ''), dt = new Date(d.signedAt || d.created).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }), occ = ((d.ctx && d.ctx.occ) || []).map(x => '<li>' + esc(x.split(' ')[0].split('-').reverse().join('/')) + ' — ' + (x.endsWith('retard') ? 'retard' : 'absence non justifiée') + '</li>').join('');
+  const body = { DE: `<p>Il a été constaté que vous avez enregistré ${d.rang > 1 ? 'un nouveau manquement' : 'un manquement'} à la ponctualité ou à l'assiduité :</p><ul>${occ}</ul><p>En conséquence, vous êtes invité(e) à fournir par écrit vos explications dans un délai de <b>quarante-huit (48) heures</b> à compter de la réception de la présente.</p>${d.rang > 1 ? '<p>Nous vous rappelons qu\'à deux demandes d\'explication dans le trimestre, une exclusion temporaire est appliquée.</p>' : ''}`,
+    EXC_TEMP: `<p>Motif : ${esc(d.motif || '')}.</p><ul>${occ}</ul><p>Vous êtes <b>exclu(e) temporairement pour ${d.jours || 14} jours</b>. Pendant cette période, le pointage vous est fermé. À votre retour, votre situation sera réexaminée et une exclusion définitive pourra être prononcée.</p>`,
+    EXC_DEF: `<p>Motif : ${esc(d.motif || '')}.</p><ul>${occ}</ul><p>Au regard de la répétition des manquements, vous êtes <b>exclu(e) définitivement</b>. Votre accès est retiré à la date de signature.</p>`,
+    REVUE_RETOUR: `<p>${esc(d.motif || '')}.</p><p>Décision de la direction : <b>${d.decision === 'definitive' ? 'exclusion définitive' : d.decision === 'reintegrer' ? 'réintégration' : 'à prendre'}</b>.</p>` }[d.type];
+  return `<!doctype html><meta charset="utf-8"><title>${DTL[d.type]}</title><body style="font-family:Arial,sans-serif;max-width:720px;margin:30px auto;line-height:1.55;color:#111"><p style="text-align:right">${esc(org)}<br>${dt}</p><p><b>À : ${esc(d.name)}</b></p><h2 style="text-align:center;text-transform:uppercase;border:1px solid #111;padding:8px">${DTL[d.type]}</h2>${body}${d.note ? `<p><i>Observation : ${esc(d.note)}</i></p>` : ''}<p style="margin-top:30px">Visa et signature${d.signedBy ? ' : ' + esc(d.signedBy) : ''}</p>${d.sig ? `<img src="${d.sig}" style="height:70px">` : '<p>__________________</p>'}</body>`;
+}
+/* ---- réglages ---- */
+function pSet(){
+  const s = PRS.set; if(!s) return '<p class="muted">Chargement…</p>'; const f = (id, l, v, t) => `<label class="fl" for="${id}"><span>${l}</span><input id="${id}" type="${t || 'text'}" value="${esc(v)}"></label>`;
+  const geo = (k, ttl) => `<div class="sub">${ttl}</div>${s[k].map((x, i) => `<div class="mrow"><span class="av">📍</span><div><b>${esc(x.name)}</b><small>${x.lat.toFixed(5)}, ${x.lng.toFixed(5)} · rayon ${x.r} m</small></div><div class="ma"><button class="btn sm ghost" data-act="geoDel" data-k="${k}" data-i="${i}">Retirer</button></div></div>`).join('') || '<p class="muted">Aucun enregistré.</p>'}<div class="two"><label class="fl"><span>Nom</span><input id="g_${k}_n" placeholder="${k === 'sites' ? 'Siège, chantier…' : 'Salle de réunion A'}"></label><label class="fl"><span>Rayon (m)</span><input id="g_${k}_r" type="number" value="${k === 'sites' ? 150 : 25}"></label></div><button class="btn sm" data-act="geoAdd" data-k="${k}">Enregistrer ma position actuelle (point satellite)</button>`;
+  return `<section class="card"><h3>Horaires de pointage</h3><div class="two">${f('s_on', 'Heure d\'arrivée', s.onTime, 'time')}${f('s_gr', 'Tolérance (min)', s.grace, 'number')}</div><div class="two">${f('s_oo', 'Départ ouvert à', s.outOpen, 'time')}${f('s_end', 'Fin de journée (heures sup. après)', s.endAt, 'time')}</div><div class="two">${f('s_sum', 'Résumé journalier à', s.sumAt, 'time')}${f('s_tz', 'Décalage horaire (min)', s.tz, 'number')}</div>
+   <div class="sub">Jours travaillés</div><div class="days">${WDAY.map((d, i) => `<label class="chip ${s.days.includes(i) ? 'gr' : ''}"><input type="checkbox" class="sd" value="${i}" ${s.days.includes(i) ? 'checked' : ''}> ${d}</label>`).join('')}</div>${f('s_hol', 'Jours fériés (AAAA-MM-JJ, séparés par des virgules)', s.holidays.join(', '))}</section>
+   <section class="card"><h3>Sanctions et objectifs</h3><div class="two">${f('s_de', 'DE avant exclusion temporaire', s.rules.deLimit, 'number')}${f('s_dr', 'Manquements → exclusion directe', s.rules.directAt, 'number')}</div>${f('s_td', 'Durée exclusion temporaire (jours)', s.rules.tempDays, 'number')}<div class="two">${f('s_t1', 'Objectif présence %', s.targets.presence, 'number')}${f('s_t2', 'Objectif ponctualité %', s.targets.punctual, 'number')}</div>${f('s_t3', 'Objectif réunions %', s.targets.meetings, 'number')}</section>
+   <section class="card"><h3>Périmètres GPS</h3><p class="muted">Placez-vous sur le site (ou dans la salle) puis enregistrez le point. Un pointage hors du périmètre n'est pas compté et signalé comme tentative de fraude.</p>${geo('sites', 'Sites / chantiers')}${geo('rooms', 'Salles de réunion')}</section>
+   <div class="btns"><button class="btn big" data-act="setSave">Enregistrer les réglages</button><button class="btn ghost" data-act="notifOn">Activer les alertes sur cet appareil</button></div>`;
+}
+/* ---- poste de pointage (borne) ---- */
+function vKiosk(){
+  const K = PRS.kiosk; presLoad('kiosk'); const pe = PRS.people || [];
+  const res = K ? `<div class="kres ${K.ok ? 'ok' : 'ko'}">${K.who && K.who.photo ? `<img src="${K.who.photo}" alt="">` : '<span class="av big">' + initials(K.who ? K.who.name : '?') + '</span>'}<h2>${esc(K.who ? K.who.name : '')}</h2><p>${esc(K.msg)}</p></div>` : '';
+  return `<div class="orgh"><b>Poste de pointage</b><small>${esc((S.mem && S.mem.me.name) || '')}</small></div><section class="card kiosk">${clockHtml()}${res || '<p class="muted">Posez votre doigt sur le lecteur après avoir touché le bouton.</p>'}<button class="btn big" data-act="kpunch">Pointer (poser le doigt)</button></section>
+   <section class="card"><h3>Enrôler un employé</h3><p class="muted">Film du visage + empreinte : sa photo s'affichera à chaque pointage.</p>${pe.filter(x => !x.enrolled).map(x => `<div class="mrow"><span class="av">${initials(x.name)}</span><div><b>${esc(x.name)}</b><small>${roleL(x.role)}</small></div><div class="ma"><button class="btn sm" data-act="enrolOther" data-m="${x.id}" data-n="${esc(x.name)}">Enrôler</button></div></div>`).join('') || '<p class="muted">Tout le personnel est enrôlé.</p>'}</section>`;
+}
+/* ---- feuilles ---- */
+let _rosP = renderOrgSheets; renderOrgSheets = function(sh, P){
+  if(!sheet) return null; const k = sheet.k;
+  if(k === 'enr'){ const e = PRS.enr || {}; return `<h2>Enrôlement : ${esc(e.name || '')}</h2><p class="muted">1) Filmez le visage. 2) Enregistrez l'empreinte (capteur du téléphone ou de l'ordinateur).</p>
+    ${e.photo ? `<img class="phprev" src="${e.photo}" alt=""><div class="btns"><button class="btn ghost" data-act="fvStart">Reprendre</button></div>` : `<video id="fv" class="phvid" autoplay playsinline muted></video><canvas id="fc" hidden></canvas><div class="btns"><button class="btn" data-act="fvStart">Allumer la caméra</button><button class="btn" data-act="fvSnap">Capturer</button></div>`}
+    <button class="btn big" data-act="enrolGo" ${e.photo ? '' : 'disabled'}>Enregistrer l'empreinte</button><p class="muted" id="enrmsg">${esc(PRS.lastErr || '')}</p><div class="btns"><button class="btn ghost" data-act="fvClose">Annuler</button></div>`; }
+  if(k === 'justify') return `<h2>Justificatif</h2><label class="fl" for="jt"><span>Motif (maladie, transport, événement familial…)</span><textarea id="jt" rows="4"></textarea></label><div class="btns"><button class="btn" data-act="justGo" data-d="${sheet.d}">Envoyer</button><button class="btn ghost" data-act="close">Annuler</button></div>`;
+  if(k === 'pvalid'){ const x = PRS.today.rows.find(r => r.id === sheet.m); return `<h2>${esc(x.name)}</h2>${x.j ? `<div class="sub">Justificatif</div><p>« ${esc(x.j)} »</p><div class="btns"><button class="btn" data-act="pvOk" data-w="j" data-ok="1">Accepter (annule la sanction)</button><button class="btn ghost" data-act="pvOk" data-w="j" data-ok="0">Refuser</button></div>` : ''}${x.ot && !x.otDec ? `<div class="sub">Heures supplémentaires : ${x.ot} min</div><div class="btns"><button class="btn" data-act="pvOk" data-w="ot" data-ok="1">Valider</button><button class="btn ghost" data-act="pvOk" data-w="ot" data-ok="0">Refuser</button></div>` : ''}<div class="btns"><button class="btn ghost" data-act="close">Fermer</button></div>`; }
+  if(k === 'mtnew'){ const ppl = (PRS.team && PRS.team.members || []).filter(m => m.active !== false), s = PRS.set || { rooms: [] }, id = (S.mem ? S.mem.me.id : '');
+    return `<h2>Programmer une réunion</h2><label class="fl" for="mt_t"><span>Objet</span><input id="mt_t"></label><div class="two"><label class="fl" for="mt_d"><span>Date</span><input id="mt_d" type="date"></label><label class="fl" for="mt_k"><span>Type</span><select id="mt_k"><option>Réunion</option><option>Réunion de chantier</option><option>Visite</option><option>Comité</option></select></label></div><div class="two"><label class="fl" for="mt_s"><span>Début</span><input id="mt_s" type="time" value="09:00"></label><label class="fl" for="mt_e"><span>Fin</span><input id="mt_e" type="time" value="10:00"></label></div>
+     <label class="fl" for="mt_r"><span>Salle</span><select id="mt_r">${s.rooms.map(r => `<option value="${r.id}">${esc(r.name)}</option>`).join('') || '<option value="">Aucune salle enregistrée (voir Réglages)</option>'}</select></label><label class="fl" for="mt_a"><span>Ordre du jour</span><textarea id="mt_a" rows="2"></textarea></label><div class="sub">Participants</div><div class="plist">${ppl.map(m => `<label class="chip"><input type="checkbox" class="mtp" value="${m.id}" checked> ${esc(m.name)}</label>`).join('')}</div><p class="muted">${presRole() === 'director' ? 'Confirmée automatiquement.' : 'Sera soumise à confirmation de votre responsable.'}</p><div class="btns"><button class="btn" data-act="mtGo">Programmer</button><button class="btn ghost" data-act="close">Annuler</button></div>`; }
+  if(k === 'pinv') return `<h2>Code d'invitation</h2><p class="muted">${INVR[sheet.r]} — utilisable une seule fois.</p><div class="codebig">${sheet.c}</div>${sheet.r === 'poste' ? '' : ''}<div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(shareTxt(sheet.c, sheet.r))}">Envoyer par WhatsApp</a><button class="btn ghost" data-act="copyShare" data-c="${sheet.c}" data-r="${sheet.r}">Copier</button><button class="btn ghost" data-act="close">Fermer</button></div>`;
+  if(k === 'pinvq'){ const sites = (PRS.set && PRS.set.sites) || []; return `<h2>Poste de pointage</h2><p class="muted">Ordinateur ou tablette placé à l'entrée. Choisissez le site où il se trouve.</p><label class="fl" for="pv_s"><span>Site</span><select id="pv_s">${sites.map(x => `<option value="${x.id}">${esc(x.name)}</option>`).join('') || '<option value="">Aucun site (voir Réglages)</option>'}</select></label><div class="btns"><button class="btn" data-act="pinvGo" data-r="poste">Créer le code</button><button class="btn ghost" data-act="close">Annuler</button></div>`; }
+  if(k === 'addemp') return `<h2>Employé sans téléphone</h2><label class="fl" for="ae_n"><span>Nom complet</span><input id="ae_n"></label><p class="muted">Il s'enrôlera ensuite sur le poste de pointage (visage + empreinte).</p><div class="btns"><button class="btn" data-act="aeGo">Ajouter</button><button class="btn ghost" data-act="close">Annuler</button></div>`;
+  if(k === 'month'){ const m = sheet.m; return `<h2>Bilan du mois — ${esc(m.name || '')}</h2><div class="kpis">${kpi('Conduite', m.score + '/20', m.label, m.score >= 15 ? 'g' : m.score >= 10 ? 'o' : 'r')}${kpi('Présent', m.present, '')}${kpi('Retards', m.late, '', m.late ? 'o' : '')}${kpi('Absences', m.absent, '', m.absent ? 'r' : '')}</div><p class="muted">Heures supplémentaires validées : ${Math.round(m.ot / 6) / 10} h</p>${m.rows.map(r => `<div class="mrow"><div><b>${r.d.split('-').reverse().join('/')}</b><small>${r.in ? 'arrivée ' + hm(r.in) : ''}${r.out ? ' · départ ' + hm(r.out) : ''}</small></div><div class="ma"><em class="tg ${ST[r.st][0]}">${ST[r.st][1]}</em></div></div>`).join('')}<div class="btns"><button class="btn ghost" data-act="close">Fermer</button></div>`; }
+  if(k === 'dsv'){ const d = sheet.d, me = (S.mem ? S.mem.me.id : 'D' + (S.lic.srv || {}).id), act = d.status === 'à_viser' && d.mid !== me;
+    return `<h2>${DTL[d.type]}</h2><p><b>${esc(d.name)}</b> · ${esc(d.motif || '')}</p>${(d.ctx && d.ctx.occ || []).map(x => `<p class="muted">• ${esc(x)}</p>`).join('')}${act ? `<p class="muted">Aide à la décision : ${d.ctx ? d.ctx.n : '?'} manquement(s) dans le trimestre ${esc(d.q || '')}.</p>
+     ${d.type === 'REVUE_RETOUR' ? `<label class="fl" for="ds_d"><span>Décision</span><select id="ds_d"><option value="reintegrer">Réintégrer</option><option value="definitive">Exclusion définitive</option></select></label>` : ''}<label class="fl" for="ds_n"><span>Observation (facultatif)</span><textarea id="ds_n" rows="2"></textarea></label><div class="sub">Votre signature</div><canvas id="sigpad" width="320" height="130" class="sigpad"></canvas><div class="btns"><button class="btn ghost sm" data-act="sigClear">Effacer</button></div>
+     <div class="btns"><button class="btn" data-act="dsSign" data-id="${d.id}">Viser, signer et remettre</button><button class="btn ghost" data-act="dsNo" data-id="${d.id}">Classer sans suite</button></div>` : `<div class="btns"><button class="btn" data-act="dsDl" data-id="${d.id}">Télécharger (Word)</button></div>`}<div class="btns"><button class="btn ghost" data-act="close">Fermer</button></div>`; }
+  return _rosP(sh, P);
+};
+/* ---- actions ---- */
+async function afterAuth(fn){ try { return await fn(); } catch(e){ toast(wcMsg(e)); } }
+function stopCam(){ try { const v = document.getElementById('fv'); if(v && v.srcObject) v.srcObject.getTracks().forEach(t => t.stop()); } catch(e){} if(PRS.stream){ PRS.stream.getTracks().forEach(t => t.stop()); PRS.stream = null; } }
+document.addEventListener('click', async e => {
+  const el = e.target.closest('[data-act]'); if(!el) return; const a = el.dataset.act;
+  const busy = async (label, fn) => { if(el.disabled) return; const t = el.textContent; el.disabled = true; el.textContent = label; try { await fn(); } catch(x){ toast(wcMsg(x)); } finally { el.disabled = false; el.textContent = t; } };
+  const reload = (t) => { PRS.ts[t || PRS.tab] = 0; presLoad(t || PRS.tab, true); };
+  if(a === 'ptab'){ PRS.tab = el.dataset.v; PRS.err = ''; PRS.nb = 0; PRS.ts[PRS.tab] = 0; render(); }
+  else if(a === 'pday'){ }
+  else if(a === 'punch'){ await busy('Vérification…', async () => { const [as, gps] = await Promise.all([wcGet(), getPos()]); const j = await oapi('/att/punch', { assertion: as, gps }); toast(j.msg || (j.ok ? 'Enregistré' : 'Refusé')); reload('today'); }); }
+  else if(a === 'kpunch'){ await busy('Posez le doigt…', async () => { try { const as = await wcGet(); const j = await oapi('/att/punch', { assertion: as }); PRS.kiosk = j; } catch(x){ PRS.kiosk = { ok: false, who: null, msg: x.status === 404 ? 'Empreinte inconnue : demandez votre enrôlement.' : wcMsg(x) }; } render(); clearTimeout(PRS.kt); PRS.kt = setTimeout(() => { PRS.kiosk = null; if(view === 'pres' && !sheet) render(); }, 7000); }); }
+  else if(a === 'enrolSelf'){ if(!webauthnOk()){ toast('Navigateur non compatible.'); return; } PRS.enr = { mid: '', name: (S.mem ? S.mem.me.name : (S.lic.srv || {}).name) || 'Moi', photo: '' }; PRS.lastErr = ''; sheet = { k: 'enr' }; render(); }
+  else if(a === 'enrolOther'){ PRS.enr = { mid: el.dataset.m, name: el.dataset.n, photo: '', kiosk: true }; PRS.lastErr = ''; sheet = { k: 'enr' }; render(); }
+  else if(a === 'fvStart'){ if(PRS.enr) PRS.enr.photo = ''; if(!document.getElementById('fv')) render(); setTimeout(async () => { try { stopCam(); PRS.stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user', width: 480, height: 480 }, audio: false }); const v = document.getElementById('fv'); if(v){ v.srcObject = PRS.stream; await v.play().catch(() => {}); } } catch(x){ toast('Caméra refusée ou indisponible.'); } }, 50); }
+  else if(a === 'fvSnap'){ const v = document.getElementById('fv'), c = document.getElementById('fc'); if(!v || !v.videoWidth){ toast('Allumez d\'abord la caméra.'); return; } const s = Math.min(v.videoWidth, v.videoHeight), W = 240; c.width = W; c.height = W; c.getContext('2d').drawImage(v, (v.videoWidth - s) / 2, (v.videoHeight - s) / 2, s, s, 0, 0, W, W); PRS.enr.photo = c.toDataURL('image/jpeg', .65); stopCam(); render(); }
+  else if(a === 'fvClose'){ stopCam(); sheet = null; render(); }
+  else if(a === 'enrolGo'){ const en = PRS.enr; if(!en || !en.photo) return; await busy('Empreinte…', async () => { try { const mid = en.mid || (S.mem ? S.mem.me.id : ''); let myId = mid; if(!myId){ myId = (await oapi('/org/me')).me.id; } const cred = await wcCreate(myId, en.name, !!en.kiosk); await oapi('/att/enrol', Object.assign({ mid: en.mid || undefined, photo: en.photo }, cred)); toast('Empreinte et photo enregistrées ✓'); stopCam(); sheet = null; PRS.ts = {}; PRS.people = null; render(); } catch(x){ PRS.lastErr = wcMsg(x); const m = document.getElementById('enrmsg'); if(m) m.textContent = PRS.lastErr; } }); }
+  else if(a === 'justify'){ sheet = { k: 'justify', d: el.dataset.d }; render(); }
+  else if(a === 'justGo'){ const t = val('jt').trim(); if(!t){ toast('Indiquez le motif'); return; } await busy('Envoi…', async () => { await oapi('/att/justify', { date: el.dataset.d, text: t }); sheet = null; toast('Justificatif envoyé'); reload('today'); }); }
+  else if(a === 'pvalid'){ sheet = { k: 'pvalid', m: el.dataset.m }; render(); }
+  else if(a === 'pvOk'){ const x = PRS.today.rows.find(r => r.id === sheet.m); await busy('…', async () => { await oapi('/att/validate', { mid: sheet.m, date: PRS.today.date, what: el.dataset.w, ok: el.dataset.ok === '1' }); sheet = null; toast('Décision enregistrée'); reload('today'); }); }
+  else if(a === 'mtNew'){ try { PRS.team = await oapi('/org/team'); await presSet(); } catch(x){} sheet = { k: 'mtnew' }; render(); }
+  else if(a === 'mtGo'){ const part = [...document.querySelectorAll('.mtp:checked')].map(x => x.value); await busy('…', async () => { await oapi('/mt/create', { title: val('mt_t'), date: val('mt_d'), start: val('mt_s'), end: val('mt_e'), kind: val('mt_k'), room: val('mt_r'), agenda: val('mt_a'), part }); sheet = null; toast('Réunion programmée'); reload('mt'); }); }
+  else if(a === 'mtConf'){ await busy('…', async () => { await oapi('/mt/confirm', { id: el.dataset.id, ok: el.dataset.ok === '1' }); toast(el.dataset.ok === '1' ? 'Confirmée : compte à rebours lancé' : 'Refusée'); reload('mt'); }); }
+  else if(a === 'mtPunch'){ await busy('Vérification…', async () => { const [as, gps] = await Promise.all([wcGet(), getPos()]); const j = await oapi('/mt/punch', { id: el.dataset.id, assertion: as, gps }); toast(j.msg); reload('mt'); }); }
+  else if(a === 'mtDl'){ const m = (PRS.mts.meetings || []).find(x => x.id === el.dataset.id), r = m.report; const h = `<!doctype html><meta charset="utf-8"><body style="font-family:Arial;max-width:720px;margin:30px auto"><h2>Rapport de réunion — ${esc(m.title)}</h2><p>${m.date} · ${m.start}–${m.end} · ${esc(m.place)}</p><p>Présents : ${r.present} · Retards : ${r.late} · Absents : ${r.absent}</p><table border="1" cellpadding="6" style="border-collapse:collapse;width:100%"><tr><th>Participant</th><th>Statut</th></tr>${r.list.map(x => `<tr${x.st === 'absent' ? ' style="color:#c00"' : ''}><td>${esc(x.name)}</td><td>${x.st}</td></tr>`).join('')}</table><p>Généré automatiquement par PILOTIA.</p></body>`; saveBlob(new Blob([h], { type: 'application/msword' }), 'Rapport reunion ' + m.date + '.doc'); }
+  else if(a === 'pinv'){ if(el.dataset.r === 'poste'){ await presSet(); sheet = { k: 'pinvq' }; render(); return; } await busy('…', async () => { const j = await oapi('/org/invite', { role: el.dataset.r }); sheet = { k: 'pinv', c: j.code, r: el.dataset.r }; PRS.ts.staff = 0; render(); }); }
+  else if(a === 'pinvGo'){ await busy('…', async () => { const j = await oapi('/org/invite', { role: 'poste', site: val('pv_s') }); sheet = { k: 'pinv', c: j.code, r: 'poste' }; PRS.ts.staff = 0; render(); }); }
+  else if(a === 'shareC'){ sheet = { k: 'pinv', c: el.dataset.c, r: el.dataset.r }; render(); }
+  else if(a === 'copyShare'){ try { await navigator.clipboard.writeText(shareTxt(el.dataset.c, el.dataset.r)); toast('Message copié'); } catch(x){ toast('Copie impossible'); } }
+  else if(a === 'addEmp'){ sheet = { k: 'addemp' }; render(); }
+  else if(a === 'aeGo'){ const n = val('ae_n').trim(); if(!n) return; await busy('…', async () => { await oapi('/att/addemp', { name: n }); sheet = null; toast('Employé ajouté : enrôlez-le sur le poste de pointage'); reload('staff'); }); }
+  else if(a === 'mmonth'){ await busy('…', async () => { const j = await oapi('/att/month', { mid: el.dataset.m }); const it = j.items[0]; it.name = (PRS.people.find(x => x.id === el.dataset.m) || {}).name; sheet = { k: 'month', m: it }; render(); }); }
+  else if(a === 'dsOpen'){ const d = PRS.disc.find(x => x.id === el.dataset.id); sheet = { k: 'dsv', d }; render(); }
+  else if(a === 'sigClear'){ const c = document.getElementById('sigpad'); if(c && c.clear) c.clear(); }
+  else if(a === 'dsSign'){ const c = document.getElementById('sigpad'); if(!c || !c.hasInk()){ toast('Dessinez votre signature'); return; } await busy('…', async () => { await oapi('/disc/sign', { id: el.dataset.id, sig: c.toDataURL('image/png'), note: val('ds_n'), decision: val('ds_d') }); sheet = null; toast('Document visé, signé et remis à l\'employé'); reload('disc'); }); }
+  else if(a === 'dsNo'){ await busy('…', async () => { await oapi('/disc/sign', { id: el.dataset.id, refuse: true, note: val('ds_n') }); sheet = null; toast('Classé sans suite'); reload('disc'); }); }
+  else if(a === 'dsDl'){ const d = sheet.d; saveBlob(new Blob([discHtml(d)], { type: 'application/msword' }), DTL[d.type] + ' ' + d.name + '.doc'); }
+  else if(a === 'sumDl'){ const s = PRS.today.summary, li = x => '<ul>' + x.map(y => '<li>' + esc(y) + '</li>').join('') + '</ul>'; saveBlob(new Blob([`<!doctype html><meta charset="utf-8"><body style="font-family:Arial;max-width:720px;margin:30px auto"><h2>Résumé journalier du ${s.date.split('-').reverse().join('/')}</h2><p>Présence ${s.rate} % · Ponctualité ${s.punctual} % · ${s.present}/${s.total} présents · ${s.late} retard(s) · ${s.absent} absent(s)</p><h3>Points forts</h3>${li(s.strengths)}<h3>Points faibles</h3>${li(s.weaknesses)}<h3>Solutions</h3>${li(s.solutions)}<p>Absents : ${esc(s.absents.join(', ') || '—')}</p></body>`], { type: 'application/msword' }), 'Resume ' + s.date + '.doc'); }
+  else if(a === 'geoAdd'){ const k = el.dataset.k, n = val('g_' + k + '_n').trim(), r = +val('g_' + k + '_r') || 100; if(!n){ toast('Donnez un nom'); return; } await busy('Position…', async () => { const p = await getPos(); if(!p){ toast('Position GPS indisponible : autorisez la localisation.'); return; } PRS.set[k].push({ id: 'p' + Date.now().toString(36), name: n, lat: p.lat, lng: p.lng, r }); await oapi('/set/save', { set: { [k]: PRS.set[k] } }); PRS.set = null; PRS.ts.set = 0; await presSet(); toast('Point enregistré (précision ' + Math.round(p.acc) + ' m)'); render(); }); }
+  else if(a === 'geoDel'){ const k = el.dataset.k; PRS.set[k].splice(+el.dataset.i, 1); await oapi('/set/save', { set: { [k]: PRS.set[k] } }); PRS.ts.set = 0; await presSet(); render(); }
+  else if(a === 'setSave'){ const g = id => val(id), s = { onTime: g('s_on'), grace: +g('s_gr'), outOpen: g('s_oo'), endAt: g('s_end'), sumAt: g('s_sum'), tz: +g('s_tz'), days: [...document.querySelectorAll('.sd:checked')].map(x => +x.value), holidays: g('s_hol').split(/[,\s]+/).filter(Boolean), rules: { deLimit: +g('s_de'), directAt: +g('s_dr'), tempDays: +g('s_td') }, targets: { presence: +g('s_t1'), punctual: +g('s_t2'), meetings: +g('s_t3') } };
+    await busy('…', async () => { const j = await oapi('/set/save', { set: s }); PRS.set = j.set; toast('Réglages enregistrés'); render(); }); }
+  else if(a === 'notifOn'){ try { const p = await Notification.requestPermission(); toast(p === 'granted' ? 'Alertes activées sur cet appareil' : 'Alertes refusées'); } catch(x){ toast('Alertes non disponibles ici'); } }
+});
+document.addEventListener('change', e => { if(e.target.id === 'pd'){ PRS.day = e.target.value; PRS.ts.today = 0; presLoad('today', true); } });
+setInterval(() => { document.querySelectorAll('[data-clock]').forEach(el => { el.textContent = locNow().toISOString().slice(11, 19); }); }, 1000);
+if(CFG.API){ setTimeout(() => { if(presRole()){ presSet().catch(() => {}); presEvents(); } }, 2500); setInterval(() => { if(presRole() && presRole() !== 'poste'){ presEvents(); if(view === 'pres' && !sheet && PRS.tab === 'mt') presLoad('mt', true); } }, 15000); }
+/* ================= MONTAGE DE DOSSIERS À PARTIR D'UN MODÈLE : DCE, études préliminaires, document de projet, TDR, business plan ================= */
+const KINDS = {
+  dce: { n: 'Dossier d\'appel d\'offres (DCE)', m: `1. AVIS D'APPEL D'OFFRES
+2. RÈGLEMENT PARTICULIER DE L'APPEL D'OFFRES (RPAO)
+2.1 Objet de l'appel d'offres et allotissement
+2.2 Conditions de participation et pièces à fournir
+2.3 Présentation, dépôt et ouverture des offres
+2.4 Critères d'évaluation et d'attribution
+2.5 Garanties : cautionnement de soumission et de bonne exécution
+3. CAHIER DES CLAUSES ADMINISTRATIVES PARTICULIÈRES (CCAP)
+3.1 Pièces constitutives du marché et ordre de priorité
+3.2 Délais d'exécution, pénalités de retard
+3.3 Prix, révision, modalités de paiement et avances
+3.4 Réception provisoire et définitive, garantie
+3.5 Résiliation et règlement des litiges
+4. CAHIER DES CLAUSES TECHNIQUES PARTICULIÈRES (CCTP)
+4.1 Consistance et description des travaux ou fournitures
+4.2 Spécifications techniques et normes applicables
+4.3 Contrôle et essais
+5. BORDEREAU DES PRIX UNITAIRES (cadre)
+6. DEVIS QUANTITATIF ET ESTIMATIF (cadre)
+7. DÉTAIL ESTIMATIF ET SOUS-DÉTAIL DES PRIX (cadre)
+8. MODÈLES DE DOCUMENTS À REMPLIR PAR LE SOUMISSIONNAIRE
+8.1 Lettre de soumission
+8.2 Déclaration sur l'honneur
+8.3 Modèle de garantie bancaire` },
+  etude: { n: 'Études préliminaires', m: `1. RÉSUMÉ
+2. CONTEXTE ET JUSTIFICATION
+3. DIAGNOSTIC DE LA SITUATION ACTUELLE
+4. BESOINS ET OBJECTIFS DU PROJET
+5. ANALYSE DES OPTIONS ET VARIANTES
+6. FAISABILITÉ TECHNIQUE
+7. FAISABILITÉ ÉCONOMIQUE ET FINANCIÈRE
+8. IMPACTS ENVIRONNEMENTAUX ET SOCIAUX
+9. ESTIMATION SOMMAIRE DES COÛTS
+10. PLANNING PRÉVISIONNEL
+11. RISQUES IDENTIFIÉS
+12. CONCLUSIONS ET RECOMMANDATIONS` },
+  projet: { n: 'Document de projet', m: `1. FICHE SIGNALÉTIQUE
+2. CONTEXTE ET JUSTIFICATION
+3. OBJECTIFS (général et spécifiques)
+4. RÉSULTATS ATTENDUS ET BÉNÉFICIAIRES
+5. DESCRIPTION DES ACTIVITÉS
+6. CADRE LOGIQUE
+7. PLANNING D'EXÉCUTION
+8. BUDGET ET PLAN DE FINANCEMENT
+9. ORGANISATION ET GOUVERNANCE DU PROJET
+10. GESTION DES RISQUES
+11. SUIVI-ÉVALUATION
+12. DURABILITÉ ET CONDITIONS DE SUCCÈS` },
+  tdr: { n: 'Termes de référence (TDR)', m: `1. CONTEXTE ET JUSTIFICATION
+2. OBJECTIFS DE LA MISSION
+3. DESCRIPTION DES PRESTATIONS
+4. RÉSULTATS ATTENDUS ET LIVRABLES
+5. MÉTHODOLOGIE PROPOSÉE
+6. PROFIL ET QUALIFICATIONS REQUIS
+7. DURÉE ET CALENDRIER DE LA MISSION
+8. RAPPORTS ET MODALITÉS DE VALIDATION
+9. OBLIGATIONS DU PRESTATAIRE ET DE L'ADMINISTRATION
+10. CRITÈRES D'ÉVALUATION DES OFFRES
+11. CONTENU DU DOSSIER DE SOUMISSION
+12. BUDGET ET MODALITÉS DE PAIEMENT` },
+  bp: { n: 'Business plan', m: `1. RÉSUMÉ EXÉCUTIF
+2. PRÉSENTATION DU PORTEUR ET DE L'ÉQUIPE
+3. PRODUIT OU SERVICE
+4. ÉTUDE DE MARCHÉ (clients, concurrence, tendances)
+5. STRATÉGIE COMMERCIALE ET MARKETING
+6. ORGANISATION ET RESSOURCES HUMAINES
+7. PLAN OPÉRATIONNEL
+8. PLAN FINANCIER
+8.1 Investissements et plan de financement
+8.2 Prévisions de chiffre d'affaires
+8.3 Compte de résultat prévisionnel et seuil de rentabilité
+8.4 Plan de trésorerie
+9. RISQUES ET MESURES D'ATTÉNUATION
+10. CALENDRIER ET ÉTAPES CLÉS
+ANNEXES` },
+  autre: { n: 'Autre document (mon propre modèle)', m: '' }
+};
+let CMP = { kind: 'dce', model: KINDS.dce.m, brief: '', run: null };
+/* --- extraction du texte d'un modèle .docx / .txt (aucun envoi : lecture locale) --- */
+async function inflateRaw(u8){ const ds = new DecompressionStream('deflate-raw'), w = ds.writable.getWriter(); w.write(u8); w.close(); return new Uint8Array(await new Response(ds.readable).arrayBuffer()); }
+async function docxText(buf){
+  const u = new Uint8Array(buf), dv = new DataView(buf); let e = u.length - 22; while(e >= 0 && dv.getUint32(e, true) !== 0x06054b50) e--; if(e < 0) throw new Error('Fichier .docx illisible');
+  let p = dv.getUint32(e + 16, true); const n = dv.getUint16(e + 10, true);
+  for(let i = 0; i < n; i++){ if(dv.getUint32(p, true) !== 0x02014b50) break; const meth = dv.getUint16(p + 10, true), cs = dv.getUint32(p + 20, true), nl = dv.getUint16(p + 28, true), xl = dv.getUint16(p + 30, true), cl = dv.getUint16(p + 32, true), off = dv.getUint32(p + 42, true), name = new TextDecoder().decode(u.slice(p + 46, p + 46 + nl));
+    if(name === 'word/document.xml'){ const lh = 30 + dv.getUint16(off + 26, true) + dv.getUint16(off + 28, true), data = u.slice(off + lh, off + lh + cs), raw = meth === 0 ? data : await inflateRaw(data), xml = new TextDecoder().decode(raw), out = [];
+      xml.split('</w:p>').forEach(par => { const head = /<w:pStyle w:val="(?:Heading|Titre|heading|titre)[^"]*"/.test(par), t = [...par.matchAll(/<w:t[^>]*>([^<]*)<\/w:t>/g)].map(m => m[1]).join('').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, '\''); if(t.trim()) out.push((head ? '## ' : '') + t.trim()); });
+      return out.join('\n'); }
+    p += 46 + nl + xl + cl; }
+  throw new Error('Contenu .docx introuvable');
+}
+/* --- découpage du modèle en sections --- */
+function parseModel(txt){
+  const lines = String(txt || '').split(/\r?\n/).map(x => x.replace(/\s+$/, '')), explicit = lines.some(l => /^##\s/.test(l));
+  const isHead = l => { const t = l.trim(); if(!t) return false; if(explicit) return /^##\s/.test(t); return /^((\d+(\.\d+)*[\.\)]?)|([IVX]+[\.\)])|(PARTIE|CHAPITRE|TITRE|SECTION|ARTICLE|ANNEXES?)\b)\s*\S/i.test(t) && t.length < 140 || (t.length < 90 && t === t.toUpperCase() && /[A-ZÉÈÀ]{4}/.test(t)); };
+  const secs = []; let cur = null; for(const l of lines){ if(isHead(l)){ cur = { title: l.replace(/^##\s*/, '').trim(), guide: [], text: '' }; secs.push(cur); } else if(cur && l.trim()) cur.guide.push(l.trim()); }
+  secs.forEach(s => { s.guide = s.guide.join('\n'); }); return secs.slice(0, 60);
+}
+const secLevel = t => { const m = /^(\d+(?:\.\d+)*)/.exec(t); return m ? m[1].split('.').length : 1; };
+async function composeRun(P){
+  const secs = parseModel(CMP.model); if(!secs.length) throw new Error('Aucune rubrique détectée dans le modèle : numérotez vos titres (1. … 2. …).');
+  const kind = KINDS[CMP.kind].n, outline = secs.map(s => s.title).join(' | '), brief = CMP.brief + '\n' + (typeof projCtx === 'function' ? '' : ''); let sid = ''; CMP.run = { i: 0, n: secs.length, secs, stop: false }; render();
+  for(let i = 0; i < secs.length; i++){
+    if(CMP.run.stop) break; CMP.run.i = i; const el = document.getElementById('cmpbar'); if(el){ el.style.width = Math.round(i / secs.length * 100) + '%'; document.getElementById('cmptxt').textContent = 'Rédaction ' + (i + 1) + '/' + secs.length + ' : ' + secs[i].title.slice(0, 50); }
+    const s = secs[i]; let r = null;
+    if(CFG.API && navigator.onLine){ r = await aiCall({ task: 'section', kind, title: s.title, guide: s.guide, outline, brief: CMP.brief, context: projCtx(P), sid }); if(!r) { if(i === 0) throw new Error('IA indisponible : le canevas sera produit sans rédaction.'); } else sid = r.sid || sid; }
+    s.text = r && r.text ? r.text : (s.guide ? s.guide + '\n' : '') + '[à compléter]';
+  }
+  return secs;
+}
+function composeDoc(P, secs){
+  const o = S.org, head = `${o.nom || '[organisation]'}${o.ville ? ' — ' + o.ville : ''}\n\n${KINDS[CMP.kind].n.toUpperCase()}\nProjet : ${P.name}\n${longDate(new Date())}\n\n`;
+  return head + secs.map(s => (secLevel(s.title) > 1 ? '' : '\n') + s.title.toUpperCase() + '\n' + (s.text || '').trim() + '\n').join('\n');
+}
+const _rosC = renderOrgSheets; renderOrgSheets = function(sh, P){
+  if(sheet && sheet.k === 'compose'){
+    const run = CMP.run;
+    if(run) return `<h2>Montage en cours…</h2><p class="muted">PILOTIA rédige chaque rubrique en suivant votre modèle. Ne fermez pas cet écran.</p><div class="pbar"><i id="cmpbar" style="width:${Math.round(run.i / run.n * 100)}%"></i></div><p id="cmptxt" class="muted">Préparation…</p><div class="btns"><button class="btn ghost" data-act="cmpStop">Arrêter et récupérer ce qui est prêt</button></div>`;
+    return `<h2>Monter un dossier à partir d'un modèle</h2><p class="muted">Choisissez le type, collez ou chargez votre propre modèle (Word ou texte), décrivez le projet : PILOTIA rédige chaque rubrique. Vous corrigez ensuite le document et le téléchargez.</p>
+     <label class="fl" for="cp_k"><span>Type de document</span><select id="cp_k" data-act="cmpKind">${Object.entries(KINDS).map(([k, v]) => `<option value="${k}" ${CMP.kind === k ? 'selected' : ''}>${v.n}</option>`).join('')}</select></label>
+     <label class="fl" for="cp_f"><span>Charger mon modèle (.docx ou .txt) — facultatif</span><input id="cp_f" type="file" accept=".docx,.txt,.md"></label>
+     <label class="fl" for="cp_m"><span>Modèle : une rubrique par ligne (numérotée). Sous un titre, vous pouvez écrire des consignes.</span><textarea id="cp_m" rows="9">${esc(CMP.model)}</textarea></label>
+     <label class="fl" for="cp_b"><span>Informations sur le projet (lieu, montant, durée, maître d'ouvrage, besoins, contraintes…)</span><textarea id="cp_b" rows="5" placeholder="Ex : Construction d'un forage équipé de pompe solaire à Bafia, budget 45 millions FCFA, délai 4 mois, maître d'ouvrage : mairie de Bafia">${esc(CMP.brief)}</textarea></label>
+     <p class="muted">${CFG.API ? 'Une seule utilisation de votre quota quotidien d\'IA est comptée pour tout le dossier.' : 'IA non activée : PILOTIA produira le canevas à compléter.'}</p><div class="btns"><button class="btn" data-act="cmpGo">Monter le dossier</button><button class="btn ghost" data-act="close">Annuler</button></div>`;
+  }
+  return _rosC(sh, P);
+};
+document.addEventListener('change', async e => {
+  if(e.target.id === 'cp_k'){ CMP.kind = e.target.value; CMP.model = KINDS[CMP.kind].m; CMP.brief = val('cp_b'); render(); }
+  if(e.target.id === 'cp_f' && e.target.files[0]){ const f = e.target.files[0]; CMP.brief = val('cp_b'); try { CMP.model = /\.docx$/i.test(f.name) ? await docxText(await f.arrayBuffer()) : await f.text(); CMP.kind = CMP.kind; render(); toast('Modèle chargé : ' + parseModel(CMP.model).length + ' rubriques détectées'); } catch(x){ toast(x.message); } }
+});
+document.addEventListener('click', async e => {
+  const el = e.target.closest('[data-act]'); if(!el) return; const a = el.dataset.act, P = cur();
+  if(a === 'cmpOpen'){ CMP.run = null; sheet = { k: 'compose' }; render(); }
+  else if(a === 'cmpStop'){ if(CMP.run) CMP.run.stop = true; }
+  else if(a === 'cmpGo'){ CMP.model = val('cp_m'); CMP.brief = val('cp_b'); if(!parseModel(CMP.model).length){ toast('Collez un modèle avec des rubriques numérotées'); return; }
+    try { const secs = await composeRun(P); CMP.run = null; sheet = { k: 'doc', id: null, name: KINDS[CMP.kind].n + ' · ' + P.name, text: composeDoc(P, secs) }; render(); toast('Dossier monté : relisez et complétez les [à compléter]'); }
+    catch(x){ const secs = (CMP.run && CMP.run.secs) || parseModel(CMP.model); CMP.run = null; toast(x.message); if(secs.some(s => s.text)){ sheet = { k: 'doc', id: null, name: KINDS[CMP.kind].n + ' · ' + P.name, text: composeDoc(P, secs.map(s => Object.assign(s, { text: s.text || s.guide + '\n[à compléter]' }))) }; } else sheet = { k: 'compose' }; render(); } }
+});
 /* ================= TERRAIN : séances, caméra authentifiée, galerie, assistant ================= */
 S.media = S.media || []; S.live = S.live || null;
 const pad2 = n => String(n).padStart(2, '0');
