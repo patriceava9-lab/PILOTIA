@@ -158,9 +158,14 @@ nav#nav button{font-size:10.5px}
 
 .seg.sx{display:flex;overflow-x:auto;gap:4px}.seg.sx button{flex:0 0 auto;padding:8px 12px;white-space:nowrap}.card.bad{border:1px solid var(--bad);background:#fff5f5}.invprev{width:100%;max-height:60vh;object-fit:contain;border-radius:10px;background:#000;margin:8px 0}table.kv{width:100%;border-collapse:collapse;margin:8px 0}table.kv td{border-bottom:1px solid var(--line);padding:6px 4px;font-size:14px}table.kv td:first-child{color:var(--muted);width:35%}
 .lk .edc b{color:var(--navy);font-size:16px}.lk .edc small,.lk .edc em{color:var(--ink)}.lk .edc em{font-style:normal;font-weight:700}
+.shp{position:absolute;left:50%;transform:translateX(-50%);top:calc(14px + env(safe-area-inset-top,0px));font-size:12px;font-weight:700;border-radius:99px;padding:5px 11px;background:#0009;color:#fff}.shp.ok{color:#7CF0A8}.shp.bad{background:#DC3F3Af0}
+.bell{position:relative;border:0;background:rgba(255,255,255,.14);color:#fff;width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center}.bell svg{width:20px;height:20px}.bell i{position:absolute;top:-3px;right:-3px;background:var(--bad);color:#fff;border-radius:99px;font:700 11px/1 system-ui;padding:3px 5px;font-style:normal;min-width:18px;text-align:center}.bell.ring svg{animation:bl 2s infinite}@keyframes bl{0%,85%,100%{transform:rotate(0)}88%{transform:rotate(14deg)}92%{transform:rotate(-12deg)}96%{transform:rotate(8deg)}}
+.nt{border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:12px;margin:10px 0;background:var(--surface)}.nt.ok{border-left-color:var(--good)}.nth{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.nt p{margin:6px 0}.ntack{background:rgba(22,161,99,.1);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:13px}.ntack small{display:block;color:var(--muted)}
+.pidbox{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;border-radius:16px;padding:18px;text-align:center;margin:10px 0}.pidbox small{display:block;color:var(--amber);letter-spacing:.1em;text-transform:uppercase;font-size:11px;font-weight:700}.pidbox b{display:block;font-size:28px;letter-spacing:.08em;margin-top:6px;font-family:ui-monospace,Menlo,monospace}
+.cr{border-top:1px solid var(--line);padding:8px 0}.cr b{display:block}.cr small{display:block;color:var(--muted)}.cr small.bad{color:var(--bad)}
 </style>
 <div id="app">
-  <header class="top"><img src="data:image/webp;base64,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" alt=""><div class="t"><small>PILOTIA</small><b id="ptitle"></b></div><button class="lb" id="licb" data-act="pay"></button></header>
+  <header class="top"><img src="data:image/webp;base64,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" alt=""><div class="t"><small>PILOTIA</small><b id="ptitle"></b></div><button class="bell" id="bell" data-act="ntfOpen" aria-label="Notifications" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><i id="bellb" hidden></i></button><button class="lb" id="licb" data-act="pay"></button></header>
   <main id="main"></main>
   <nav id="nav" aria-label="Navigation"></nav>
 </div>
@@ -406,7 +411,7 @@ function render(){
   const lb = $('#licb');
   lb.className = 'lb ' + lic.mode;
   lb.textContent = lic.mode === 'member' ? 'Membre' : lic.mode === 'active' ? 'Licence active' : lic.mode === 'trial' ? 'Essai · ' + Math.max(1, Math.ceil(lic.left / 3600000)) + ' h' : 'Verrouillé';
-  $('#lock').hidden = lic.mode !== 'locked';
+  $('#lock').hidden = lic.mode !== 'locked'; if(typeof bellPaint === 'function') bellPaint();
   if(lic.mode === 'member') lb.className = 'lb active';
   if(lic.mode === 'locked') renderLock();
   const V = { home: vHome, tasks: vTasksWrap, risks: vRisks, field: vTerrain, docs: vDocs, more: vMore, reg: vReg, org: vOrg, pres: typeof vPres === 'function' ? vPres : vHome }[view] || vHome;
@@ -534,6 +539,7 @@ function vMore(P){
    <section class="card"><h3>Dossier du projet</h3><p class="muted">Charte, parties prenantes, communications, ressources, RACI, contrats, exigences, qualité, problèmes, changements, clôture.</p><div class="btns"><button class="btn sm" data-act="regHub">Ouvrir le dossier</button></div></section>
    <section class="card"><h3>Rapport d'avancement</h3><pre class="rep">${esc(reportText(P))}</pre><div class="btns"><button class="btn sm" data-act="share">Partager</button><button class="btn sm ghost" data-act="copy">Copier</button></div></section>
    <section class="card"><h3>Annuaire des compétences</h3><p class="muted">Les projets achevés et leurs équipes, avec postes, notes et conduite finale : consultables par tous.</p><div class="btns"><a class="btn sm" target="_blank" rel="noopener" href="${CFG.APP_URL}competences.html">Ouvrir l'annuaire</a></div></section>
+   ${CFG.API && (S.mem || S.lic.srv) ? '<section class="card"><h3>Mon numéro PILOTIA</h3><p class="muted">Votre identifiant unique à vie et votre profil de carrière, construit automatiquement.</p><div class="btns"><button class="btn sm" data-act="meOpen">Voir mon numéro et mon profil</button><button class="btn sm ghost" data-act="ntfOpen">Mes notifications</button></div></section>' : ''}
    <section class="card"><h3>Licence</h3><p>${lt}</p><p class="muted">Identifiant de votre appareil : <b class="idb">${esc(L.id)}</b></p><div class="btns"><button class="btn sm" data-act="pay">Activer ou renouveler</button></div></section>
    <section class="card"><h3>Données</h3><p class="muted">Vos projets restent sur cet appareil. Faites une sauvegarde de temps en temps.</p><div class="btns"><button class="btn sm ghost" data-act="export">Sauvegarder</button><label class="btn sm ghost" for="imp">Restaurer</label><input type="file" id="imp" accept=".json,application/json" hidden></div></section>
    <section class="card" id="inst" ${installEvt || /iphone|ipad/i.test(navigator.userAgent) ? '' : 'hidden'}><h3>Installer PILOTIA</h3>${installEvt ? '<p class="muted">Ajoutez l\'icône PILOTIA sur votre écran d\'accueil.</p><button class="btn sm" data-act="install">Installer</button>' : '<p class="muted">Sur iPhone : touchez Partager puis « Sur l\'écran d\'accueil ».</p>'}</section>
@@ -1504,12 +1510,12 @@ if(CFG.API){ setTimeout(() => { if(myRole()){ orgPoll(); orgSync(); } }, 1500); 
 let PENDING_CODE = ''; try { const q = new URLSearchParams(location.search).get('code'); if(q){ PENDING_CODE = normCodeC(q); history.replaceState(null, '', location.pathname); } } catch(e){}
 function normCodeC(c){ const s = String(c || '').toUpperCase().replace(/[^A-Z0-9]/g, ''); return s.length === 8 ? s.slice(0, 4) + '-' + s.slice(4) : s; }
 let lkMode = PENDING_CODE ? 'join' : 'new', lkEd = 'projet';
-function joinForm(code){ return `<label class="fl" for="jn_c"><span>Code d'invitation</span><input id="jn_c" value="${esc(code || '')}" autocomplete="off" autocapitalize="characters" placeholder="XXXX-XXXX"></label><label class="fl" for="jn_n"><span>Votre nom</span><input id="jn_n" autocomplete="name"></label><label class="fl" for="jn_p"><span>Votre numéro de téléphone</span><input id="jn_p" inputmode="tel" autocomplete="tel" placeholder="237..."></label><label class="chip" style="display:block;margin:8px 0"><input type="checkbox" id="jn_ok"> J'accepte que mon nom, mon poste et mon appréciation finale soient publiés dans l'annuaire des compétences PILOTIA à la clôture du projet, et que mon empreinte et ma photo servent au pointage.</label>`; }
+function joinForm(code){ return `<label class="fl" for="jn_c"><span>Code d'invitation</span><input id="jn_c" value="${esc(code || '')}" autocomplete="off" autocapitalize="characters" placeholder="XXXX-XXXX"></label><label class="fl" for="jn_n"><span>Votre nom</span><input id="jn_n" autocomplete="name"></label><label class="fl" for="jn_p"><span>Votre numéro de téléphone</span><input id="jn_p" inputmode="tel" autocomplete="tel" placeholder="237..."></label><label class="fl" for="jn_e"><span>Votre e-mail (vous y recevrez documents et numéro)</span><input id="jn_e" type="email" inputmode="email" autocomplete="email" placeholder="nom@exemple.com"></label><div class="pidin"><label class="fl" for="jn_i"><span>Déjà un numéro PILOTIA ? Saisissez-le ici</span><input id="jn_i" autocapitalize="characters" autocomplete="off" placeholder="PIL-XXXX-XXXX"></label><small class="muted">Premier projet ? Laissez vide : un numéro à vie vous sera remis. Sinon, saisissez-le pour retrouver votre profil et le faire continuer.</small></div><label class="chip" style="display:block;margin:8px 0"><input type="checkbox" id="jn_ok"> J'accepte que mon nom, mon poste et mon appréciation finale soient publiés dans l'annuaire des compétences PILOTIA à la clôture du projet, et que mon empreinte et ma photo servent au pointage.</label>`; }
 function lockReg(){
   const ed = k => `<label class="edc ${lkEd === k ? 'on' : ''}"><input type="radio" name="rg_ed" value="${k}" ${lkEd === k ? 'checked' : ''} data-act="edPick"><b>${EDLAB[k]}</b><small>${EDDESC[k]}</small><em>${(CFG.PRICES || {})[k] || ''}</em></label>`;
   return `<div class="lk"><img src="${IMG.logo}" width="130" height="130" alt="PILOTIA"><h2>Bienvenue dans PILOTIA</h2><div class="seg"><button class="${lkMode === 'new' ? 'on' : ''}" data-act="lkMode" data-v="new">Nouveau compte</button><button class="${lkMode === 'join' ? 'on' : ''}" data-act="lkMode" data-v="join">J'ai un code</button></div>
   ${lkMode === 'new' ? `<p>Choisissez votre offre, puis démarrez votre essai gratuit de 24 h. Une connexion internet est nécessaire cette première fois.</p><div class="eds">${['projet', 'programme', 'institution'].map(ed).join('')}</div>
-   <label class="fl" for="rg_nm"><span>Votre nom</span><input id="rg_nm" autocomplete="name"></label><label class="fl" for="rg_ph"><span>Numéro de téléphone (avec l'indicatif, ex. 237657831511)</span><input id="rg_ph" inputmode="tel" autocomplete="tel" placeholder="237..."></label><div class="btns"><button class="btn big" data-act="regGo">Démarrer l'essai gratuit</button></div>`
+   <label class="fl" for="rg_nm"><span>Votre nom</span><input id="rg_nm" autocomplete="name"></label><label class="fl" for="rg_ph"><span>Numéro de téléphone (avec l'indicatif, ex. 237657831511)</span><input id="rg_ph" inputmode="tel" autocomplete="tel" placeholder="237..."></label><label class="fl" for="rg_em"><span>E-mail (vous y recevrez votre numéro PILOTIA et vos documents)</span><input id="rg_em" type="email" inputmode="email" autocomplete="email" placeholder="nom@exemple.com"></label><div class="btns"><button class="btn big" data-act="regGo">Démarrer l'essai gratuit</button></div>`
   : `<p>Votre institution vous a envoyé un code. L'application est <b>gratuite</b> pour vous : l'abonnement est payé par votre institution.</p>${joinForm(PENDING_CODE)}<div class="btns"><button class="btn big" data-act="joinGo">Rejoindre mon institution</button></div>`}</div>`;
 }
 function edBlock(){ const cur_ = edition(), L = S.lic.srv || {}; return `<div class="sub">Votre offre</div><div class="eds">${['projet', 'programme', 'institution'].map(k => `<label class="edc ${cur_ === k ? 'on' : ''}"><input type="radio" name="ed_sel" value="${k}" ${cur_ === k ? 'checked' : ''} data-act="edSet" data-ed="${k}"><b>${EDLAB[k]}</b><small>${EDDESC[k]}</small><em>${(CFG.PRICES || {})[k] || ''}</em></label>`).join('')}</div><p class="muted">Prix de votre offre : <b>${(CFG.PRICES || {})[cur_] || CFG.PRICE}</b> par mois.</p>`; }
@@ -1519,10 +1525,10 @@ document.addEventListener('click', async e => {
   else if(a === 'edPick'){ lkEd = el.value; document.querySelectorAll('.edc').forEach(x => x.classList.toggle('on', x.querySelector('input').value === lkEd)); }
   else if(a === 'edSet'){ const ed = el.dataset.ed; try { const d = await apiFetch('/edition', { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, authH()), body: JSON.stringify({ edition: ed }) }); srvSet(d); toast('Offre : ' + EDLAB[ed]); render(); if(sheet && sheet.k === 'pay') renderSheet(); } catch(x){ toast(x.message || 'Changement impossible'); render(); } }
   else if(a === 'joinGo'){
-    const code = normCodeC(val('jn_c')), name = val('jn_n').trim(), phone = val('jn_p'); if(!code || !name || !phone){ toast('Renseignez le code, votre nom et votre numéro'); return; } if(!(document.getElementById('jn_ok') || {}).checked){ toast('Cochez votre accord pour continuer'); return; }
+    const code = normCodeC(val('jn_c')), name = val('jn_n').trim(), phone = val('jn_p'), email = val('jn_e').trim(), pidRaw = val('jn_i').trim(), pid = pidNorm(pidRaw); if(!code || !name || !phone || !email){ toast('Renseignez le code, votre nom, votre numéro et votre e-mail'); return; } if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ toast('Adresse e-mail invalide'); return; } if(pidRaw && !pid){ toast('Numéro PILOTIA invalide : format PIL-XXXX-XXXX'); return; } if(!(document.getElementById('jn_ok') || {}).checked){ toast('Cochez votre accord pour continuer'); return; }
     if(el.disabled) return; el.disabled = true; const t = el.textContent; el.textContent = 'Connexion…';
-    try { const j = await apiFetch('/org/join', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code, name, phone, device: devId(), consent: true }) });
-      S.mem = { token: j.token, me: j.me, org: j.org, codes: j.codes || [], code, phone, grace: Date.now() + 72 * 3600000 }; save(); sheet = null; PENDING_CODE = ''; view = 'org'; ORG.tab = j.me.role === 'chef_projet' ? 'team' : 'home'; render(); toast('Bienvenue, ' + j.me.name); orgSync(); orgPoll(); }
+    try { const j = await apiFetch('/org/join', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code, name, phone, email, pid: pid || undefined, device: devId(), consent: true }) });
+      S.mem = { token: j.token, me: j.me, org: j.org, codes: j.codes || [], code, phone, grace: Date.now() + 72 * 3600000 }; save(); sheet = null; PENDING_CODE = ''; view = 'org'; ORG.tab = j.me.role === 'chef_projet' ? 'team' : 'home'; render(); toast('Bienvenue, ' + j.me.name + (j.me.pid ? ' · votre numéro : ' + j.me.pid : '')); orgSync(); orgPoll(); ntfInit(); }
     catch(x){ toast(x.message || 'Connexion impossible : vérifiez internet'); el.disabled = false; el.textContent = t; }
   }
   else if(a === 'joinOpen'){ sheet = { k: 'join' }; render(); }
@@ -1669,7 +1675,7 @@ function discHtml(d){
     EXC_TEMP: `<p>Motif : ${esc(d.motif || '')}.</p><ul>${occ}</ul><p>Vous êtes <b>exclu(e) temporairement pour ${d.jours || 14} jours</b>. Pendant cette période, le pointage vous est fermé. À votre retour, votre situation sera réexaminée et une exclusion définitive pourra être prononcée.</p>`,
     EXC_DEF: `<p>Motif : ${esc(d.motif || '')}.</p><ul>${occ}</ul><p>Au regard de la répétition des manquements, vous êtes <b>exclu(e) définitivement</b>. Votre accès est retiré à la date de signature.</p>`,
     REVUE_RETOUR: `<p>${esc(d.motif || '')}.</p><p>Décision de la direction : <b>${d.decision === 'definitive' ? 'exclusion définitive' : d.decision === 'reintegrer' ? 'réintégration' : 'à prendre'}</b>.</p>` }[d.type];
-  return `<!doctype html><meta charset="utf-8"><title>${DTL[d.type]}</title><body style="font-family:Arial,sans-serif;max-width:720px;margin:30px auto;line-height:1.55;color:#111"><p style="text-align:right">${esc(org)}<br>${dt}</p><p><b>À : ${esc(d.name)}</b></p><h2 style="text-align:center;text-transform:uppercase;border:1px solid #111;padding:8px">${DTL[d.type]}</h2>${body}${d.note ? `<p><i>Observation : ${esc(d.note)}</i></p>` : ''}<p style="margin-top:30px">Visa et signature${d.signedBy ? ' : ' + esc(d.signedBy) : ''}</p>${d.sig ? `<img src="${d.sig}" style="height:70px">` : '<p>__________________</p>'}</body>`;
+  return `<!doctype html><meta charset="utf-8"><title>${DTL[d.type]}</title><body style="font-family:Arial,sans-serif;max-width:720px;margin:30px auto;line-height:1.55;color:#111"><p style="text-align:right">${esc(org)}<br>${dt}</p><p><b>À : ${esc(d.name)}</b></p><h2 style="text-align:center;text-transform:uppercase;border:1px solid #111;padding:8px">${DTL[d.type]}</h2>${body}${d.note ? `<p><i>Observation : ${esc(d.note)}</i></p>` : ''}${d.ackAt ? `<p style="font-size:12px;color:#333;border-top:1px dashed #999;padding-top:6px">Accusé de réception par l'intéressé(e) le ${new Date(d.ackAt).toLocaleDateString('fr-FR')} à ${new Date(d.ackAt).toLocaleTimeString('fr-FR')}</p>` : ''}<p style="margin-top:30px">Visa et signature${d.signedBy ? ' : ' + esc(d.signedBy) : ''}</p>${d.sig ? `<img src="${d.sig}" style="height:70px">` : '<p>__________________</p>'}</body>`;
 }
 /* ---- réglages ---- */
 function pSet(){
@@ -1722,8 +1728,8 @@ document.addEventListener('click', async e => {
   else if(a === 'kpunch'){ await busy('Posez le doigt…', async () => { try { const as = await wcGet(); const j = await oapi('/att/punch', { assertion: as }); PRS.kiosk = j; } catch(x){ PRS.kiosk = { ok: false, who: null, msg: x.status === 404 ? 'Empreinte inconnue : demandez votre enrôlement.' : wcMsg(x) }; } render(); clearTimeout(PRS.kt); PRS.kt = setTimeout(() => { PRS.kiosk = null; if(view === 'pres' && !sheet) render(); }, 7000); }); }
   else if(a === 'enrolSelf'){ if(!webauthnOk()){ toast('Navigateur non compatible.'); return; } PRS.enr = { mid: '', name: (S.mem ? S.mem.me.name : (S.lic.srv || {}).name) || 'Moi', photo: '' }; PRS.lastErr = ''; sheet = { k: 'enr' }; render(); }
   else if(a === 'enrolOther'){ PRS.enr = { mid: el.dataset.m, name: el.dataset.n, photo: '', kiosk: true }; PRS.lastErr = ''; sheet = { k: 'enr' }; render(); }
-  else if(a === 'fvStart'){ if(PRS.enr) PRS.enr.photo = ''; if(!document.getElementById('fv')) render(); setTimeout(async () => { try { stopCam(); PRS.stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user', width: 480, height: 480 }, audio: false }); const v = document.getElementById('fv'); if(v){ v.srcObject = PRS.stream; await v.play().catch(() => {}); } } catch(x){ toast('Caméra refusée ou indisponible.'); } }, 50); }
-  else if(a === 'fvSnap'){ const v = document.getElementById('fv'), c = document.getElementById('fc'); if(!v || !v.videoWidth){ toast('Allumez d\'abord la caméra.'); return; } const s = Math.min(v.videoWidth, v.videoHeight), W = 240; c.width = W; c.height = W; c.getContext('2d').drawImage(v, (v.videoWidth - s) / 2, (v.videoHeight - s) / 2, s, s, 0, 0, W, W); PRS.enr.photo = c.toDataURL('image/jpeg', .65); stopCam(); render(); }
+  else if(a === 'fvStart'){ if(PRS.enr) PRS.enr.photo = ''; if(!document.getElementById('fv')) render(); setTimeout(async () => { try { stopCam(); PRS.stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user', width: { ideal: 1280 }, height: { ideal: 960 } }, audio: false }); const v = document.getElementById('fv'); if(v){ v.srcObject = PRS.stream; await v.play().catch(() => {}); } } catch(x){ toast('Caméra refusée ou indisponible.'); } }, 50); }
+  else if(a === 'fvSnap'){ const v = document.getElementById('fv'), c = document.getElementById('fc'); if(!v || !v.videoWidth){ toast('Allumez d\'abord la caméra.'); return; } const b = await grabBest(v, 900, 4); if(b.err){ toast(b.err + ', puis recommencez'); return; } const s = Math.min(b.c.width, b.c.height), W = 360; c.width = W; c.height = W; c.getContext('2d').drawImage(b.c, (b.c.width - s) / 2, (b.c.height - s) / 2, s, s, 0, 0, W, W); PRS.enr.photo = c.toDataURL('image/jpeg', .8); stopCam(); render(); }
   else if(a === 'fvClose'){ stopCam(); sheet = null; render(); }
   else if(a === 'enrolGo'){ const en = PRS.enr; if(!en || !en.photo) return; await busy('Empreinte…', async () => { try { const mid = en.mid || (S.mem ? S.mem.me.id : ''); let myId = mid; if(!myId){ myId = (await oapi('/org/me')).me.id; } const cred = await wcCreate(myId, en.name, !!en.kiosk); await oapi('/att/enrol', Object.assign({ mid: en.mid || undefined, photo: en.photo }, cred)); toast('Empreinte et photo enregistrées ✓'); stopCam(); sheet = null; PRS.ts = {}; PRS.people = null; render(); } catch(x){ PRS.lastErr = wcMsg(x); const m = document.getElementById('enrmsg'); if(m) m.textContent = PRS.lastErr; } }); }
   else if(a === 'justify'){ sheet = { k: 'justify', d: el.dataset.d }; render(); }
@@ -1900,9 +1906,27 @@ document.addEventListener('click', async e => {
 });
 /* ================= MISSIONS, GESTION BUDGÉTAIRE (factures filmées), ARCHIVAGE DÉFINITIF ================= */
 let CAMS = null;
-async function camOn(id, back){ camOff(); CAMS = await navigator.mediaDevices.getUserMedia({ video: { facingMode: back ? { ideal: 'environment' } : 'user', width: { ideal: 1600 } }, audio: false }); const v = document.getElementById(id); if(v){ v.srcObject = CAMS; await v.play().catch(() => {}); } }
+/* ---- QUALITÉ D'IMAGE : zéro image floue ---- */
+const BLUR_MIN = 38, DARK_MIN = 45;
+function sharpOfCanvas(cv){   // variance du laplacien sur la zone centrale, normalisée à 360 px
+  const W = 360, k = W / cv.width, H = Math.max(8, Math.round(cv.height * k)), t = document.createElement('canvas'); t.width = W; t.height = H; const x = t.getContext('2d', { willReadFrequently: true }); x.drawImage(cv, 0, 0, W, H);
+  const x0 = Math.round(W * .15), y0 = Math.round(H * .15), w = W - 2 * x0, h = H - 2 * y0, d = x.getImageData(x0, y0, w, h).data, g = new Float32Array(w * h); let br = 0;
+  for(let i = 0; i < w * h; i++){ g[i] = .299 * d[i * 4] + .587 * d[i * 4 + 1] + .114 * d[i * 4 + 2]; br += g[i]; } br /= w * h;
+  let s = 0, s2 = 0, n = 0; for(let j = 1; j < h - 1; j++) for(let i = 1; i < w - 1; i++){ const p = j * w + i, l = 4 * g[p] - g[p - 1] - g[p + 1] - g[p - w] - g[p + w]; s += l; s2 += l * l; n++; }
+  const m = s / n; return { s: Math.round((s2 / n - m * m) * 10) / 10, br: Math.round(br) };
+}
+function sharpOfVideo(v){ if(!v || !v.videoWidth) return null; const c = document.createElement('canvas'); c.width = Math.min(480, v.videoWidth); c.height = Math.round(v.videoHeight * c.width / v.videoWidth); c.getContext('2d').drawImage(v, 0, 0, c.width, c.height); return sharpOfCanvas(c); }
+const qualMsg = q => !q ? '' : q.br < DARK_MIN ? 'Trop sombre : éclairez la scène' : q.s < BLUR_MIN ? 'Image floue : stabilisez le téléphone' : '';
+async function grabBest(v, maxSide, n){   // prend plusieurs images et garde la plus nette ; null si aucune n'est nette
+  let best = null; for(let i = 0; i < (n || 4); i++){
+    const sc = Math.min(1, maxSide / Math.max(v.videoWidth, v.videoHeight)), c = document.createElement('canvas'); c.width = Math.round(v.videoWidth * sc); c.height = Math.round(v.videoHeight * sc); c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+    const q = sharpOfCanvas(c); if(!best || q.s > best.q.s) best = { c, q }; if(i < (n || 4) - 1) await new Promise(r => setTimeout(r, 110)); }
+  best.err = qualMsg(best.q); return best;
+}
+async function hdTrack(stream){ try { const t = stream.getVideoTracks()[0], cp = t.getCapabilities ? t.getCapabilities() : {}, adv = {}; if(cp.focusMode && cp.focusMode.includes('continuous')) adv.focusMode = 'continuous'; if(cp.exposureMode && cp.exposureMode.includes('continuous')) adv.exposureMode = 'continuous'; if(Object.keys(adv).length) await t.applyConstraints({ advanced: [adv] }); } catch(e){} }
+async function camOn(id, back){ camOff(); CAMS = await navigator.mediaDevices.getUserMedia({ video: { facingMode: back ? { ideal: 'environment' } : 'user', width: { ideal: 1920 }, height: { ideal: 1080 } }, audio: false }); await hdTrack(CAMS); const v = document.getElementById(id); if(v){ v.srcObject = CAMS; await v.play().catch(() => {}); } }
 function camOff(){ if(CAMS){ CAMS.getTracks().forEach(t => t.stop()); CAMS = null; } }
-function camShot(id, maxW){ const v = document.getElementById(id); if(!v || !v.videoWidth) return ''; const k = Math.min(1, (maxW || 1200) / v.videoWidth), c = document.createElement('canvas'); c.width = Math.round(v.videoWidth * k); c.height = Math.round(v.videoHeight * k); c.getContext('2d').drawImage(v, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .72); }
+async function camShot(id, maxW){ const v = document.getElementById(id); if(!v || !v.videoWidth) return ''; const b = await grabBest(v, maxW || 1600, 4); if(b.err){ toast(b.err + ' puis recommencez'); return ''; } return b.c.toDataURL('image/jpeg', .8); }
 const dFR = s => s ? s.split('-').reverse().join('/') : '';
 const lclToday = () => locNow().toISOString().slice(0, 10);
 /* ---------- MISSIONS ---------- */
@@ -1993,7 +2017,7 @@ document.addEventListener('click', async e => {
   else if(a === 'expNew'){ if(!navigator.onLine){ toast('Connexion internet requise pour le contrôle de la pièce'); return; } sheet = { k: 'exp', st: 'form', eid: 'x' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), d: { kind: 'facture', label: '', amount: '', cat: CATS[0], task: '' }, tries: 0 }; render(); }
   else if(a === 'expCam'){ if(sheet.st === 'form'){ const d = sheet.d; d.kind = val('ex_k'); d.label = val('ex_l').trim(); d.amount = parseFloat(val('ex_m').replace(/\s/g, '').replace(',', '.')); d.cat = val('ex_c'); d.task = val('ex_t'); if(!d.label || !(d.amount > 0)){ toast('Renseignez le libellé et le montant'); return; } }
     sheet.st = 'cam'; render(); setTimeout(async () => { try { await camOn('expv', true); } catch(x){ toast('Caméra refusée ou indisponible : elle est obligatoire pour valider une dépense.'); } }, 60); }
-  else if(a === 'expShot'){ const im = camShot('expv', 1200); if(!im){ toast('Caméra pas encore prête'); return; } camOff(); sheet.img = im; sheet.st = 'review'; render(); }
+  else if(a === 'expShot'){ const im = await camShot('expv', 1600); if(!im) return; camOff(); sheet.img = im; sheet.st = 'review'; render(); }
   else if(a === 'expBack'){ camOff(); sheet.st = 'form'; render(); }
   else if(a === 'expAbort'){ camOff(); sheet = null; render(); }
   else if(a === 'expSend'){ const s = sheet, d = s.d; s.st = 'sending'; render(); const gps = await getPosBest(2500);
@@ -2012,6 +2036,75 @@ document.addEventListener('click', async e => {
   else if(a === 'consentYes'){ await busy('…', async () => { await oapi('/arch/consent', { yes: true }); PRS.consent = true; toast('Merci : votre accord est enregistré'); render(); }); }
 });
 setInterval(() => { if(view !== 'reg' && !(view === 'pres' && PRS.tab === 'mis')) return; }, 5000);
+/* ================= NOTIFICATIONS (accusé de réception), ALERTES TÉLÉPHONE FERMÉ, NUMÉRO UNIQUE À VIE ================= */
+const NT = { items: [], unacked: 0, seen: -1, me: null, busy: false, push: 'idle' };
+const ntOn = () => !!(CFG.API && (S.mem || S.lic.srv) && !VIEWP);
+const ntFmt = ts => { const d = new Date(ts + 3600000 * 1 * 0); return d.toLocaleDateString('fr-FR', { day: '2-digit', month: '2-digit', year: 'numeric' }) + ' à ' + d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' }); };
+const PIDRX = /^PIL-?[A-Z2-9]{4}-?[A-Z2-9]{4}$/;
+const pidNorm = s => { const c = String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, ''); const m = c.replace(/^PIL/, ''); return m.length === 8 ? 'PIL-' + m.slice(0, 4) + '-' + m.slice(4) : ''; };
+function bellPaint(){
+  const b = document.getElementById('bell'), n = document.getElementById('bellb'); if(!b) return; b.hidden = !ntOn(); if(n){ n.textContent = NT.unacked > 99 ? '99+' : NT.unacked; n.hidden = !NT.unacked; }
+  b.classList.toggle('ring', NT.unacked > 0);
+}
+async function ntfPoll(){
+  if(!ntOn() || !navigator.onLine) { bellPaint(); return; }
+  try { const j = await oapi('/ntf/list'); NT.items = j.items || []; const prev = NT.unacked; NT.unacked = j.unacked || 0;
+    if(NT.seen >= 0 && NT.unacked > NT.seen){ const f = NT.items.find(x => !x.ack); toast('🔔 ' + (f ? f.title : 'Nouvelle notification')); try { navigator.vibrate && navigator.vibrate([120, 60, 120]); } catch(e){} }
+    NT.seen = NT.unacked; bellPaint(); if(sheet && sheet.k === 'ntf') renderSheet();
+    try { if(navigator.setAppBadge) navigator.setAppBadge(NT.unacked); } catch(e){}
+  } catch(e){ bellPaint(); }
+}
+async function ntfMe(){ try { NT.me = await oapi('/ntf/me'); } catch(e){} return NT.me; }
+const KINDL = { pid: 'Identifiant', disc: 'Dossier disciplinaire', mis: 'Mission', mt: 'Réunion', occ: 'Pointage', sum: 'Bilan', fraud: 'Alerte', msg: 'Message', ack: 'Accusé' };
+function ntfCard(x){
+  return `<div class="nt ${x.ack ? 'ok' : 'new'}"><div class="nth"><b>${esc(x.title)}</b><span class="tg ${x.ack ? 'g' : 'o'}">${x.ack ? 'Reçu' : 'À accuser'}</span></div><p>${esc(x.body)}</p><small class="muted">${esc(KINDL[x.kind] || 'Information')} · envoyé le ${ntFmt(x.at)}${x.chan ? ' · ' + esc(x.chan) : ''}</small>
+  ${x.ack ? `<div class="ntack">✓ Accusé de réception le <b>${ntFmt(x.ack)}</b><small>Date et heure conservées avec le dossier.</small></div>` : `<div class="btns"><button class="btn sm" data-act="ntfAck" data-k="${esc(x.key)}">J'accuse réception</button></div>`}</div>`;
+}
+function pushBox(){
+  const sup = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+  if(!sup) return `<p class="muted">Alertes téléphone fermé : indisponibles sur ce navigateur. Sur iPhone, ajoutez d'abord PILOTIA à l'écran d'accueil.</p>`;
+  const st = Notification.permission === 'denied' ? 'denied' : (NT.me && NT.me.push > 0 ? 'on' : NT.push);
+  return st === 'on' ? `<p class="muted">🔔 Alertes téléphone fermé : <b>activées</b> sur cet appareil.</p>` : st === 'denied' ? `<p class="muted">Alertes bloquées : autorisez les notifications pour PILOTIA dans les réglages de votre téléphone.</p>` : `<div class="al"><p><b>Recevez vos alertes même téléphone fermé.</b> Un message apparaîtra sur l'écran du téléphone dès qu'un document ou une information vous est adressé.</p><div class="btns"><button class="btn sm" data-act="pushOn">Activer les alertes</button></div></div>`;
+}
+function ntfSheet(){
+  const L = NT.items; return `<h2>Mes notifications</h2><p class="muted">Documents et informations qui vous sont adressés. Accusez réception : la date et l'heure sont conservées avec le dossier. Vous les recevez aussi par WhatsApp et par e-mail.</p>${pushBox()}
+  ${L.length ? L.map(ntfCard).join('') : '<p class="muted">Aucune notification pour le moment.</p>'}<div class="btns"><button class="btn ghost" data-act="meOpen">Mon numéro PILOTIA</button><button class="btn ghost" data-act="close">Fermer</button></div>`;
+}
+function careerLine(p){ return `<div class="cr"><b>${esc(p.title)}</b><small>${esc(p.poste || '')} · ${p.from ? dFR(p.from) : ''}${p.to ? ' → ' + dFR(p.to) : ' → en cours'}${typeof p.score === 'number' ? ' · conduite ' + p.score + '/20' : ''}${p.label ? ' (' + esc(p.label) + ')' : ''}</small>${(p.blames || []).map(b => `<small class="bad">${esc(b.t)} (${dFR(b.d)})${b.m ? ' : ' + esc(b.m) : ''}</small>`).join('')}</div>`; }
+function meSheet(){
+  const m = NT.me; if(!m) return `<h2>Mon numéro PILOTIA</h2><p class="muted">Chargement…</p><div class="btns"><button class="btn ghost" data-act="close">Fermer</button></div>`;
+  const pr = m.profile, url = CFG.APP_URL + 'competences.html?pid=' + encodeURIComponent(m.pid);
+  return `<h2>Mon numéro PILOTIA</h2><div class="pidbox"><small>Votre identifiant unique, à vie</small><b id="pidv">${esc(m.pid)}</b></div><p class="muted">Ce numéro vous suit de projet en projet. Votre profil se construit tout seul, sans que personne ne puisse le modifier. Mettez-le sur votre CV : un recruteur peut vérifier votre parcours en ligne à tout moment.</p>
+  <div class="btns"><button class="btn sm" data-act="pidCopy" data-v="${esc(m.pid)}">Copier</button><button class="btn sm" data-act="pidShare" data-v="${esc(m.pid)}" data-u="${esc(url)}">Partager</button><a class="btn sm ghost" target="_blank" rel="noopener" href="${esc(url)}">Voir mon profil public</a></div>
+  ${pr ? `<div class="sub">Mon parcours</div><div class="kpis">${kpi('Projets', pr.totals.projects)}${kpi('Retards', pr.totals.late)}${kpi('Absences', pr.totals.absent)}${kpi('Sanctions', pr.totals.blames)}</div>${(pr.current || []).map(careerLine).join('')}${(pr.projects || []).map(careerLine).join('') || ''}` : ''}
+  <div class="sub">Où l'on vous écrit</div><label class="fl" for="me_e"><span>Votre e-mail</span><input id="me_e" type="email" autocomplete="email" value="${esc(m.email || '')}"></label><p class="muted">WhatsApp : ${esc(m.phone || '')}</p>${pushBox()}
+  <div class="btns"><button class="btn" data-act="meSave">Enregistrer l'e-mail</button><button class="btn ghost" data-act="close">Fermer</button></div>`;
+}
+const _rosN = renderOrgSheets; renderOrgSheets = function(sh, P){ if(sheet && sheet.k === 'ntf') return ntfSheet(); if(sheet && sheet.k === 'me') return meSheet(); return _rosN(sh, P); };
+/* ---- Web Push : alertes téléphone fermé ---- */
+const b64uBytes = s => { const p = '='.repeat((4 - s.length % 4) % 4), r = atob((s + p).replace(/-/g, '+').replace(/_/g, '/')); return Uint8Array.from(r, c => c.charCodeAt(0)); };
+function idbPut(k, v){ return new Promise(ok => { try { const q = indexedDB.open('pilotia-sw', 1); q.onupgradeneeded = () => q.result.createObjectStore('kv'); q.onsuccess = () => { const t = q.result.transaction('kv', 'readwrite'); t.objectStore('kv').put(v, k); t.oncomplete = () => ok(true); t.onerror = () => ok(false); }; q.onerror = () => ok(false); } catch(e){ ok(false); } }); }
+async function pushEnable(){
+  if(!('serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window)) throw new Error('Alertes non prises en charge ici. Sur iPhone, ajoutez PILOTIA à l\'écran d\'accueil.');
+  const perm = await Notification.requestPermission(); if(perm !== 'granted') throw new Error('Autorisation refusée : activez les notifications dans les réglages du téléphone.');
+  const k = await (await fetch(CFG.API.replace(/\/+$/, '') + '/pub/pushkey', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' })).json();
+  const reg = await navigator.serviceWorker.ready; let sub = await reg.pushManager.getSubscription(); if(!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64uBytes(k.key) });
+  const r = await oapi('/ntf/sub', { sub: sub.toJSON() }); await idbPut('sid', r.sid); await idbPut('api', CFG.API.replace(/\/+$/, '')); return true;
+}
+async function ntfInit(){ if(!ntOn()) return; bellPaint(); ntfPoll(); try { const q = new URLSearchParams(location.search); if(q.get('ntf')){ history.replaceState(null, '', location.pathname); await ntfPoll(); sheet = { k: 'ntf' }; render(); } } catch(e){} }
+setInterval(ntfPoll, 20000); document.addEventListener('visibilitychange', () => { if(!document.hidden) ntfPoll(); }); setTimeout(ntfInit, 1200);
+document.addEventListener('click', async e => {
+  const el = e.target.closest('[data-act]'); if(!el) return; const a = el.dataset.act;
+  if(a === 'ntfOpen'){ sheet = { k: 'ntf' }; await ntfMe(); render(); ntfPoll(); }
+  else if(a === 'meOpen'){ sheet = { k: 'me' }; NT.me = null; render(); await ntfMe(); if(sheet && sheet.k === 'me') render(); }
+  else if(a === 'ntfAck'){ if(el.disabled) return; el.disabled = true; try { await oapi('/ntf/ack', { key: el.dataset.k }); toast('Accusé de réception enregistré ✓'); await ntfPoll(); orgPoll(); } catch(x){ toast(x.message || 'Impossible : vérifiez internet'); el.disabled = false; } }
+  else if(a === 'pushOn'){ try { await pushEnable(); NT.push = 'on'; await ntfMe(); toast('Alertes activées ✓'); render(); } catch(x){ toast(x.message || 'Activation impossible'); } }
+  else if(a === 'pidCopy'){ try { await navigator.clipboard.writeText(el.dataset.v); toast('Numéro copié'); } catch(x){ toast(el.dataset.v); } }
+  else if(a === 'pidShare'){ const t = 'Mon numéro PILOTIA : ' + el.dataset.v + '. Vérifiez mon parcours : ' + el.dataset.u; try { if(navigator.share) await navigator.share({ title: 'Mon numéro PILOTIA', text: t }); else { await navigator.clipboard.writeText(t); toast('Texte copié'); } } catch(x){} }
+  else if(a === 'meSave'){ const em = val('me_e').trim(); try { await oapi('/ntf/contact', { email: em }); toast('E-mail enregistré ✓'); await ntfMe(); } catch(x){ toast(x.message || 'Adresse invalide'); } }
+});
+
+try { navigator.serviceWorker && navigator.serviceWorker.addEventListener('message', async e => { if(e.data && e.data.ntf && ntOn()){ await ntfPoll(); sheet = { k: 'ntf' }; render(); } }); } catch(e){}
 /* ================= TERRAIN : séances, caméra authentifiée, galerie, assistant ================= */
 S.media = S.media || []; S.live = S.live || null;
 const pad2 = n => String(n).padStart(2, '0');
@@ -2073,7 +2166,7 @@ async function openCam(){
   gpsStart();
   let d = camEl(); if(!d){ d = document.createElement('div'); d.id = 'cam'; document.body.appendChild(d); }
   d.innerHTML = `<video id="cv" playsinline muted autoplay></video>
-    <div class="ctop"><span class="gpsb">${esc(gpsLabel())}</span><button class="cx" data-act="camClose" aria-label="Fermer">×</button></div>
+    <div class="ctop"><span class="gpsb">${esc(gpsLabel())}</span><span class="shp" id="shp">● …</span><button class="cx" data-act="camClose" aria-label="Fermer">×</button></div>
     <div class="cmsg" id="cmsg">Seules les photos et vidéos prises ici, avec GPS, date et heure, sont acceptées.</div>
     <div class="cbot"><div class="cmode"><button data-act="camMode" data-m="photo" class="on" id="mph">Photo</button><button data-act="camMode" data-m="video" id="mvi">Vidéo</button></div>
     <div class="crow"><span id="crec"></span><button class="shut" id="shut" data-act="camShoot" aria-label="Déclencher"></button><button class="flip" data-act="camFlip" aria-label="Changer de caméra">↺</button></div></div>`;
@@ -2082,13 +2175,13 @@ async function openCam(){
 }
 async function startStream(){
   if(CAM.stream) CAM.stream.getTracks().forEach(t => t.stop());
-  const base = { video: { facingMode: { ideal: CAM.facing }, width: { ideal: 1920 }, height: { ideal: 1080 } } };
+  const base = { video: { facingMode: { ideal: CAM.facing }, width: { ideal: 1920 }, height: { ideal: 1080 }, frameRate: { ideal: 30 } } };
   try { CAM.stream = await navigator.mediaDevices.getUserMedia(Object.assign({ audio: true }, base)); }
   catch(e){ CAM.stream = await navigator.mediaDevices.getUserMedia(base); }
-  const v = document.getElementById('cv'); v.srcObject = CAM.stream; await v.play().catch(() => {});
+  const v = document.getElementById('cv'); v.srcObject = CAM.stream; await v.play().catch(() => {}); await hdTrack(CAM.stream); clearInterval(CAM.qi); CAM.qi = setInterval(() => { const q = sharpOfVideo(document.getElementById('cv')), b = document.getElementById('shp'); if(!b || !q) return; const m = qualMsg(q); b.textContent = m ? '● ' + m : '● Image nette'; b.className = 'shp ' + (m ? 'bad' : 'ok'); CAM.ok = !m; }, 500);
 }
 function closeCam(){
-  clearInterval(CAM.iv); if(CAM.rec && CAM.rec.state !== 'inactive'){ CAM.rec.onstop = null; try { CAM.rec.stop(); } catch(e){} } CAM.rec = null;
+  clearInterval(CAM.iv); clearInterval(CAM.qi); if(CAM.rec && CAM.rec.state !== 'inactive'){ CAM.rec.onstop = null; try { CAM.rec.stop(); } catch(e){} } CAM.rec = null;
   if(CAM.stream){ CAM.stream.getTracks().forEach(t => t.stop()); CAM.stream = null; }
   const d = camEl(); if(d) d.remove(); if(!S.live) gpsStop(); render();
 }
@@ -2103,9 +2196,9 @@ async function shoot(){
   try {
     const v = document.getElementById('cv'); if(!v || !v.videoWidth) throw 'La caméra démarre, patientez';
     const p = await freshFix(), ts = Date.now();
-    const sc = Math.min(1, 1600 / Math.max(v.videoWidth, v.videoHeight)), w = Math.round(v.videoWidth * sc), h = Math.round(v.videoHeight * sc);
-    const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); x.drawImage(v, 0, 0, w, h); drawStamp(x, w, h, stampLines(p, ts));
-    const blob = await new Promise(ok => c.toBlob(ok, 'image/jpeg', 0.86));
+    const bf = await grabBest(v, 1920, 4); if(bf.err) throw bf.err + ', puis recommencez. Photo refusée.';
+    const c = bf.c, w = c.width, h = c.height, x = c.getContext('2d'); drawStamp(x, w, h, stampLines(p, ts));
+    const blob = await new Promise(ok => c.toBlob(ok, 'image/jpeg', 0.9));
     const th = document.createElement('canvas'); th.width = 120; th.height = Math.round(120 * h / w); th.getContext('2d').drawImage(c, 0, 0, th.width, th.height);
     await savePhotoVideo(blob, 'photo', p, ts, { w, h, th: th.toDataURL('image/jpeg', 0.6) });
     camMsg('Photo authentifiée enregistrée ✓');
@@ -2117,15 +2210,16 @@ async function recToggle(){
   try {
     const v = document.getElementById('cv'); if(!v || !v.videoWidth) throw 'La caméra démarre, patientez';
     if(typeof MediaRecorder === 'undefined') throw 'Enregistrement vidéo non pris en charge ici';
+    { const q0 = qualMsg(sharpOfVideo(v)); if(q0) throw q0 + ' : la vidéo ne démarre que sur une image nette.'; }
     let p = await freshFix(), ts0 = Date.now();
-    const sc = Math.min(1, 1280 / Math.max(v.videoWidth, v.videoHeight)), w = Math.round(v.videoWidth * sc), h = Math.round(v.videoHeight * sc);
+    const sc = Math.min(1, 1600 / Math.max(v.videoWidth, v.videoHeight)), w = Math.round(v.videoWidth * sc), h = Math.round(v.videoHeight * sc);
     const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d');
     const draw = () => { x.drawImage(v, 0, 0, w, h); drawStamp(x, w, h, stampLines(GPS.pos || p, Date.now())); };
     draw(); const th = document.createElement('canvas'); th.width = 120; th.height = Math.round(120 * h / w); th.getContext('2d').drawImage(c, 0, 0, th.width, th.height); const thumb = th.toDataURL('image/jpeg', 0.6);
     clearInterval(CAM.iv); CAM.iv = setInterval(draw, 40);
     const cs = c.captureStream(25); const at = CAM.stream.getAudioTracks()[0]; if(at) cs.addTrack(at);
     const mt = ['video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm', 'video/mp4'].find(t => MediaRecorder.isTypeSupported(t));
-    CAM.chunks = []; CAM.rec = new MediaRecorder(cs, mt ? { mimeType: mt, videoBitsPerSecond: 1500000 } : {}); CAM.t0 = ts0;
+    CAM.chunks = []; CAM.rec = new MediaRecorder(cs, mt ? { mimeType: mt, videoBitsPerSecond: 4000000 } : {}); CAM.t0 = ts0;
     CAM.rec.ondataavailable = e => { if(e.data && e.data.size) CAM.chunks.push(e.data); };
     CAM.rec.onstop = async () => {
       clearInterval(CAM.iv); const el = document.getElementById('shut'); if(el) el.classList.remove('rec'); const cr = document.getElementById('crec'); if(cr) cr.textContent = '';
@@ -2330,7 +2424,7 @@ async function apiFetch(path, opt){
   if(!r.ok){ const e = new Error(j.error || 'Erreur de connexion'); e.status = r.status; e.code = j.code; throw e; } return j;
 }
 const authH = () => ({ Authorization: 'Bearer ' + ((S.lic.srv || {}).token || '') });
-async function srvRegister(phone, name, edition){ const d = await apiFetch('/register', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ phone, name, edition, device: devId() }) }); srvSet(d); return d; }
+async function srvRegister(phone, name, edition, email){ const d = await apiFetch('/register', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ phone, name, edition, email: email || undefined, device: devId() }) }); srvSet(d); return d; }
 async function srvRefresh(){
   if(!API_ON() || !S.lic.srv) return false;
   try { srvSet(await apiFetch('/status', { method: 'POST', headers: authH() })); return true; }
@@ -2361,8 +2455,8 @@ function renderAiSheets(sh, P){
 document.addEventListener('click', async e => {
   const el = e.target.closest('[data-act]'); if(!el) return; const a = el.dataset.act, P = cur();
   if(a === 'regGo'){
-    const ph = (document.getElementById('rg_ph') || {}).value || '', nm = (document.getElementById('rg_nm') || {}).value || '';
-    await withBusy(el, 'Connexion…', async () => { try { await srvRegister(ph, nm.trim(), (document.querySelector('input[name=rg_ed]:checked') || {}).value || lkEd); render(); toast('Bienvenue dans PILOTIA'); } catch(x){ toast(x.message || 'Connexion impossible : vérifiez internet'); } });
+    const ph = (document.getElementById('rg_ph') || {}).value || '', nm = (document.getElementById('rg_nm') || {}).value || '', em = ((document.getElementById('rg_em') || {}).value || '').trim(); if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){ toast('Saisissez une adresse e-mail valide'); return; }
+    await withBusy(el, 'Connexion…', async () => { try { await srvRegister(ph, nm.trim(), (document.querySelector('input[name=rg_ed]:checked') || {}).value || lkEd, em); render(); toast('Bienvenue dans PILOTIA · votre numéro vous est envoyé'); ntfInit(); } catch(x){ toast(x.message || 'Connexion impossible : vérifiez internet'); } });
   }
   else if(a === 'lockRefresh'){ await withBusy(el, 'Vérification…', async () => { const ok = S.mem ? (await orgPoll(), !!S.mem && !S.mem.locked) : await srvRefresh(); render(); if(!ok) toast('Connexion impossible : vérifiez internet'); else if(licState().mode === 'locked') toast('Paiement pas encore enregistré. Contactez le vendeur.'); else toast('Abonnement actif. Merci !'); }); }
   else if(a === 'aiDocOpen'){ sheet = { k: 'aidoc' }; render(); }

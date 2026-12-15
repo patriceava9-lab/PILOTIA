@@ -1,4 +1,9 @@
-const C="pilotia-v4",F=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png"];
+const C="pilotia-v5",F=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener("fetch",e=>{if(e.request.method!=="GET")return;e.respondWith(fetch(e.request).then(r=>{const c=r.clone();caches.open(C).then(x=>x.put(e.request,c));return r}).catch(()=>caches.match(e.request).then(m=>m||caches.match("index.html"))))});
+const idb=k=>new Promise(ok=>{try{const q=indexedDB.open("pilotia-sw",1);q.onupgradeneeded=()=>q.result.createObjectStore("kv");q.onsuccess=()=>{const r=q.result.transaction("kv").objectStore("kv").get(k);r.onsuccess=()=>ok(r.result);r.onerror=()=>ok(null)};q.onerror=()=>ok(null)}catch(x){ok(null)}});
+self.addEventListener("push",e=>{e.waitUntil((async()=>{let t="PILOTIA",b="Un document ou une information vous est adressé. Ouvrez PILOTIA pour accuser réception.",n=1;try{const sid=await idb("sid"),api=await idb("api");if(sid&&api){const r=await fetch(api+"/pub/peek",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({sid})});const j=await r.json();if(j&&j.title){t="PILOTIA : "+j.title;n=j.n||1;if(n>1)b=n+" notifications à accuser. Ouvrez PILOTIA."}}}catch(x){}
+try{if(self.navigator.setAppBadge)self.navigator.setAppBadge(n)}catch(x){}
+await self.registration.showNotification(t,{body:b,icon:"icon-192.png",badge:"icon-192.png",tag:"pilotia",renotify:true,requireInteraction:true,vibrate:[200,100,200],data:{url:"./index.html?ntf=1"}})})())});
+self.addEventListener("notificationclick",e=>{e.notification.close();e.waitUntil((async()=>{const l=await clients.matchAll({type:"window",includeUncontrolled:true});for(const c of l){if("focus" in c){await c.focus();try{c.postMessage({ntf:1})}catch(x){}return}}return clients.openWindow("./index.html?ntf=1")})())});
