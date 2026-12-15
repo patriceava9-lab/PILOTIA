@@ -1,0 +1,27 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Annuaire des compétences · PILOTIA</title><link rel="icon" href="icon-192.png"><meta name="theme-color" content="#061A5E">
+<style>
+:root{--bg:#EEF2FA;--surface:#fff;--ink:#0A1740;--muted:#566486;--line:#DCE3F1;--navy:#061A5E;--amber:#FFA81C;--good:#16A163;--warn:#E8920A;--bad:#DC3F3A}
+@media(prefers-color-scheme:dark){:root{--bg:#0B1226;--surface:#131C38;--ink:#EAF0FF;--muted:#9BA9CC;--line:#243055}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:16px;display:flex;gap:12px;align-items:center}header img{width:44px;height:44px;border-radius:10px}header b{font-size:17px;display:block}header small{opacity:.8}
+main{max-width:760px;margin:0 auto;padding:16px}.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+input{width:100%;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:16px}
+button,.btn{border:0;background:var(--navy);color:#fff;padding:11px 16px;border-radius:12px;font-size:15px;cursor:pointer;text-decoration:none;display:inline-block}.btn.g{background:var(--line);color:var(--ink)}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center;cursor:pointer}.muted{color:var(--muted);font-size:14px}h2,h3{margin:.2em 0}
+.p{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line)}.ring{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:17px;border:5px solid var(--good)}.ring.o{border-color:var(--warn)}.ring.r{border-color:var(--bad)}
+.tag{display:inline-block;background:var(--line);padding:3px 9px;border-radius:99px;font-size:12px;margin-right:4px}.seal{color:var(--good);font-weight:700;font-size:13px}
+@media print{header button,#q,.noprint{display:none}body{background:#fff}.card{break-inside:avoid}}
+</style></head><body>
+<header><img src="icon-192.png" alt=""><div><b>Annuaire des compétences</b><small>PILOTIA · fiches définitives et non modifiables</small></div></header>
+<main><div id="app"></div></main>
+<script>
+const API="https://pilotia.patriceava9.workers.dev".replace(/\/+$/,"");const $=s=>document.querySelector(s);const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const post=async(p,b)=>{const r=await fetch(API+p,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b||{})});const j=await r.json();if(!r.ok)throw new Error(j.error||"Erreur");return j};
+const fr=s=>s?s.split("-").reverse().join("/"):"";let timer;
+async function list(q){$("#res").innerHTML='<p class="muted">Recherche…</p>';try{const j=await post("/pub/archives",{q});$("#res").innerHTML=j.items.length?j.items.map(x=>`<div class="card row" onclick="openA('${x.id}')"><div><b>${esc(x.title)}</b><div class="muted">${esc(x.org||"")} · ${esc(x.kind||"")} · ${fr(x.from)} → ${fr(x.to)}</div>${(x.who||[]).map(w=>`<span class="tag">${esc(w)}</span>`).join("")}</div><span class="tag">${x.count} pers.</span></div>`).join(""):'<p class="muted">Aucune archive trouvée.</p>'}catch(e){$("#res").innerHTML='<p class="muted">'+esc(e.message)+'</p>'}}
+function home(){history.replaceState(null,"",location.pathname);$("#app").innerHTML='<input id="q" placeholder="Rechercher un nom, un projet ou une institution" autocomplete="off"><div id="res"></div>';$("#q").oninput=e=>{clearTimeout(timer);timer=setTimeout(()=>list(e.target.value),350)};list("")}
+async function openA(id){history.replaceState(null,"","?id="+id);$("#app").innerHTML='<p class="muted">Chargement…</p>';try{const a=(await post("/pub/archive",{id})).archive;
+$("#app").innerHTML=`<button class="g btn noprint" onclick="home()">‹ Annuaire</button><div class="card"><h2>${esc(a.title)}</h2><div class="muted">${esc(a.orgName||"")} · ${esc(a.kind)} · du ${fr(a.from)} au ${fr(a.to)}</div><p class="seal">✔ Archive scellée le ${new Date(a.closedAt).toLocaleDateString("fr-FR")} : non modifiable</p>${(a.projects||[]).map(p=>`<span class="tag">${esc(p.name)} · ${p.progress} %</span>`).join("")}<p class="muted">Appréciations générées automatiquement par PILOTIA d'après le rôle et le comportement quotidien de chacun (présence, ponctualité, missions, sanctions, encadrement).${a.hidden?" "+a.hidden+" personne(s) non publiée(s) faute d'accord.":""}</p><button class="noprint" onclick="print()">Imprimer / PDF</button></div>
+<div class="card"><h3>Équipe (${a.people.length})</h3>${a.people.map(p=>{const s=p.score;const c=s==null?"":s>=15?"":s>=10?"o":"r";return`<div class="p"><div class="ring ${c}">${s==null?"—":s}</div><div><b>${esc(p.name)}</b><div><span class="tag">${esc(p.poste)}</span><span class="tag">${esc(p.label)}</span></div><p class="muted" style="margin:6px 0 0">${esc(p.text)}</p></div></div>`}).join("")}</div>`}catch(e){$("#app").innerHTML='<div class="card"><p>'+esc(e.message)+'</p></div><button class="btn g" onclick="home()">Retour</button>'}}
+const id=new URLSearchParams(location.search).get("id");id?openA(id):home();
+</script></body></html>
